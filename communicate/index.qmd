@@ -77,7 +77,7 @@ the relevant developers need the most, and most importantly, it differs in
 fairly predictable ways and for understandable reasons.  Here's one I filed for
 the duplicate file finder reviewed in [%x git-team %]:
 
-<!--nc bug-report.txt -->
+{{< inc communicate/bug-report.txt >}}
 
 The ID on the first line is assigned by the issue tracker, an often serves as a
 shorthand name for the issue in conversation. ("Hey, is anyone working on number
@@ -263,11 +263,11 @@ itself will explain what it's doing when someone reads it aloud; the comments
 should therefore explain *why*, just as you would in an email.  For example,
 this is not a useful comment:
 
-<!--nc useless_comment.py -->
+{{< inc communicate/useless_comment.py >}}
 
 This, on the other hand, tells the next person why we're doing it:
 
-<!--nc useful_comment.py -->
+{{< inc communicate/useful_comment.py >}}
 </div>
 
 ## Reporting Up

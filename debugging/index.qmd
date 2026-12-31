@@ -231,7 +231,7 @@ Symbolic execution.
     combined with the modeling tools discussed in [%x tooling %], this
     approach can find bugs that would otherwise escape detection for years.
 
-<!--nc find_longest.py -->
+{{< inc debugging/find_longest.py >}}
 
 Most [program repair tools](@program-repair) are still research prototypes, but
 one particularly interesting use case is repairing student programs as a way of
@@ -260,8 +260,8 @@ compile or run your program with specific options to make it debuggable.)
 
 {{<g breakpoint "Breakpoints" >}}<!-- "breakpoint" "debugger!breakpoint" -->.
 :   You can tell the debugger to pause the program whenever it reaches a certain
-    line.  You can also create a [%g conditional_breakpoint "conditional
-    breakpoint" %] that only pauses on that line if some test is true, e.g.,
+    line.  You can also create a {{<g conditional_breakpoint "conditional
+    breakpoint" >}} that only pauses on that line if some test is true, e.g.,
     if a list is empty or a loop index is zero.
 
 Inspection.

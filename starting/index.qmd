@@ -394,11 +394,11 @@ diverse, which in turn makes it more productive [@Zhan2020]:
     participants from different backgrounds, making the rules explicit avoids
     angry arguments starting with, "But *I* thought that…"
 
--   It prevents people who misbehave from [%g feigning_ignorance "feigning
-    ignorance" %], i.e., claiming after they say or do something offensive
+-   It prevents people who misbehave from {{<g feigning_ignorance "feigning
+    ignorance" >}}, i.e., claiming after they say or do something offensive
     that they didn't realize it was out of bounds or that they were "just
-    kidding". (See also [%g schrodingers_asshole "Schrödinger's
-    asshole" %].)
+    kidding". (See also {{<g schrodingers_asshole "Schrödinger's
+    asshole" >}}.)
 
 Having a Code of Conduct is an empty gesture if you don't also have a way to
 respond to violation.  [@Aurora2018] describes how, and learning the

@@ -21,7 +21,7 @@ some modules depended on others. To use it, you create a Makefile that specifies
 the dependencies between the files in your project and the commands needed to
 update them. For example:
 
-<!--nc example_makefile.txt -->
+{{< inc automation/example_makefile.txt >}}
 
 tells Make that `game.exe` can't be built until `game.bc`, `graphics.bc`, and
 `utils.bc` exist, and that once they do, the way to create `game.exe` is to run
@@ -55,7 +55,7 @@ file—as the example below shows, some of its entries describe the package or
 its dependencies, while others store commands that can be re-run by typing
 things like `npm run test`:
 
-<!--nc example_npm.json -->
+{{< inc automation/example_npm.json >}}
 
 `package.json` files have two flaws: there is no standard way to write comments
 (since {{<g json "JSON" >}} itself doesn't have this) and there is no way
@@ -166,7 +166,7 @@ For example, we can check every attempt to push changes to the repository for a
 Python project, and every pull request created for that repository, by putting
 these commands in a file called `.github/workflows/check.yml`:
 
-<!--nc check.yml -->
+{{< inc automation/check.yml >}}
 
 From top to bottom:
 

@@ -61,7 +61,19 @@ tracker!Jira" --> can have a couple of dozen fields<!-- "issue!fields" --> for e
 </ul>
 <p>This is a lot more information than student projects require. In addition, students are almost always working on several courses at once, and it’s common for students to have to put their team project aside for a few days to work on assignments for other courses. For these reasons, I’ve found that most student teams won’t actually use anything more sophisticated than a web-base to-do list unless they’re forced to by the grading scheme. In that case, most come away with the impression that issues are something you only use when you have to.</p>
 <p>So what does a good issue look like? <span class="citation" data-cites="Bettenburg2008">(<a href="../bibliography/index.html#ref-Bettenburg2008" role="doc-biblioref">Bettenburg et al. 2008</a>)</span> found that the information users supply when they file a bug report tends not to be that which the relevant developers need the most, and most importantly, it differs in fairly predictable ways and for understandable reasons. Here’s one I filed for the duplicate file finder reviewed in [%x git-team %]:</p>
-<!--nc bug-report.txt -->
+<pre data-file="communicate/bug-report.txt"><code>id: 47                                                      # 01
+date: 2021-02-19T09:30:20+0500                              # 02
+title: Binary files are read as text files                  # 03
+type: bug                                                   # 04
+severity: low                                               # 05
+labels: utilities                                           # 06
+                                                            # 07
+The `dup.py` utility opens all files using `'r'` (for       # 08
+text) instead of `'rb'` (for binary), so any carriage       # 09
+return/newline pairs are converted to newlines only before  # 10
+the hash is calculated. This doesn't break the matching,    # 11
+since it is done consistently, but probably slows the       # 12
+program down a little.                                      # 13</code></pre>
 <p>The ID on the first line is assigned by the issue tracker, an often serves as a shorthand name for the issue in conversation. (“Hey, is anyone working on number fifty-five yet?”) The date is in <a href="../glossary/index.html#utc">UTC</a><!-- "issue!timestamps" --> so that it is unambiguous: while your team may all be in one place, it’s increasingly likely that you are scattered across several time zones.</p>
 <p>The title<!-- "issue!good titles" --> on line 3 is probably the most important part of the issue. Projects will accumulate hundreds of issues over time; a good subject line makes it much easier to find the ones you need. The <code>type</code>, <code>severity</code>, and <code>labels</code> fields also improve <a href="../glossary/index.html#discoverability">discoverability</a><!-- "discoverability!of issues" -->; while <code>type</code> and <code>severity</code> could be labels, having them in fields of their own makes it easier to sort and filter issues.</p>
 <p>Finally, the description<!-- "issue!description of" --> briefly summarizes the problem. If the author hadn’t already identified the cause, it should include a <a href="../glossary/index.html#reprex">reproducible example</a><!-- "reproducible example (reprex)" --> (also called a reprex). This helps the person understand what the issue is much more than, “The program crashes when I open strange files,” but experience shows that if people are required to come up with a reprex when filing an issue, they will often solve their own problem along the way. We’ll talk more about the value of minimal reproducible examples in [%x debugging %].</p>
@@ -147,9 +159,9 @@ communication)" -->, which has been used to run projects since the 1970s. It bri
 <blockquote>
 <p><strong>Comments as communication</strong></p>
 <p>People don’t usually think of comments<!-- "comments!as communication" "communication!comments" --> as a form of communication like email or instant messaging, but if they are used properly, the only significant difference is that the comments are right there in the code where the recipients can’t miss them rather than in an archive somewhere that they’ll have to go and search. If you choose names for functions and variables carefully, the code itself will explain what it’s doing when someone reads it aloud; the comments should therefore explain <em>why</em>, just as you would in an email. For example, this is not a useful comment:</p>
-<!--nc useless_comment.py -->
+<div class="sourceCode" id="cb2" data-file="communicate/useless_comment.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> x[<span class="dv">1</span>:] <span class="co"># take all but first element of list</span></span></code></pre></div>
 <p>This, on the other hand, tells the next person why we’re doing it:</p>
-<!--nc useful_comment.py -->
+<div class="sourceCode" id="cb3" data-file="communicate/useful_comment.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>threads <span class="op">=</span> threads[<span class="dv">1</span>:] <span class="co"># We are already running the first thread, so save the others.</span></span></code></pre></div>
 </blockquote>
 </div>
 <h2 data-number="9.4" id="reporting-up"><span class="header-section-number">9.4</span> Reporting Up</h2>

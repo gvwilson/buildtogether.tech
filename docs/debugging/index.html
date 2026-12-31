@@ -139,7 +139,10 @@ Given a large enough set of bugs and bug fixes to learn from, machine learning a
 Rather than a program on a particular set of inputs, a tool can simulate execution to build constraints, then check if those constraints can be satisfied. For example, if a program contains the statements shown below, then symbolic execution can determine that the final value of <code>longest</code> is either the empty string or the first string in the list that belongs to the set containing the longest strings in the list. The complexity of that sentence is a sign of how complex symbolic execution can be, but when combined with the modeling tools discussed in [%x tooling %], this approach can find bugs that would otherwise escape detection for years.
 </dd>
 </dl>
-<!--nc find_longest.py -->
+<div class="sourceCode" id="cb1" data-file="debugging/find_longest.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>    longest <span class="op">=</span> <span class="st">''</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> name <span class="kw">in</span> all_names:</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">len</span>(name) <span class="op">&gt;</span> <span class="bu">len</span>(longest):</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>            longest <span class="op">=</span> name</span></code></pre></div>
 <p>Most <a href="https://program-repair.org/">program repair tools</a> are still research prototypes, but one particularly interesting use case is repairing student programs as a way of giving feedback on assignments <span class="citation" data-cites="Hu2019">(<a href="../bibliography/index.html#ref-Hu2019" role="doc-biblioref">Hu et al. 2019</a>)</span>. If you are looking for an ambitious course project that might lead to graduate research, this is a good place to start.</p>
 <p>Another semi-automated technique for finding bugs is <a href="../glossary/index.html#delta_debugging">delta debugging</a><!-- "delta debugging" --> <span class="citation" data-cites="Zeller2009 Zeller2021">(<a href="../bibliography/index.html#ref-Zeller2009" role="doc-biblioref">Zeller 2009</a>, <a href="../bibliography/index.html#ref-Zeller2021" role="doc-biblioref">2021</a>)</span>. Fuzz testing<!-- "fuzz testing" --> can automatically generate inputs that make programs fail ([%x testing %]), but since those inputs are partly or entirely random, and can be quite long, it is sometimes hard to figure out why they make the software fail. Delta debugging repeatedly tests subsets of the original fixture, then subsets of those subsets, to produce a minimal reprex<!-- "reproducible example (reprex)" -->.</p>
 <h2 data-number="14.3" id="using-a-debugger"><span class="header-section-number">14.3</span> Using a Debugger</h2>
@@ -147,7 +150,7 @@ Rather than a program on a particular set of inputs, a tool can simulate executi
 <dl>
 <dt><a href="../glossary/index.html#breakpoint">Breakpoints</a><!-- "breakpoint" "debugger!breakpoint" -->.</dt>
 <dd>
-You can tell the debugger to pause the program whenever it reaches a certain line. You can also create a [%g conditional_breakpoint “conditional breakpoint” %] that only pauses on that line if some test is true, e.g., if a list is empty or a loop index is zero.
+You can tell the debugger to pause the program whenever it reaches a certain line. You can also create a <a href="../glossary/index.html#conditional_breakpoint">conditional breakpoint</a> that only pauses on that line if some test is true, e.g., if a list is empty or a loop index is zero.
 </dd>
 <dt>Inspection.</dt>
 <dd>

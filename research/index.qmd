@@ -189,7 +189,7 @@ interpretation flow graph<!-- "flow graph!abstract interpretation" --> (which is
 data values are taken into account).  To make this more concrete, the control
 flow graph for:
 
-<!--nc flow_graph.py -->
+{{< inc research/flow_graph.py >}}
 
 includes the statement on line 3, but the abstract interpretation flow graph
 doesn't, because there's no way it could ever be executed given the possible
@@ -427,8 +427,8 @@ the interview process, ask them if they would like a horoscope as well.
 
 Myers-Briggs has given the whole notion of personality profiling a bad
 reputation, but there are models of personality that have a scientific basis and
-are repeatable and cross-cultural.  For example, the [%g ocean_model "OCEAN
-model" %] has five dimensions: Openness to experience, Conscientiousness,
+are repeatable and cross-cultural.  For example, the {{<g ocean_model "OCEAN
+model" >}} has five dimensions: Openness to experience, Conscientiousness,
 Extraversion, Agreeableness, and Neuroticism. Studies of twins and other
 research has found that about half of personality variation comes from genetics
 and about half from environment, and work like [@Hannay2010] has used

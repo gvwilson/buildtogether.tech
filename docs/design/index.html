@@ -138,17 +138,43 @@ These can be fairly literal pictures of the tables in a database, possibly augme
 <h2 data-number="11.3" id="design-for-evolution"><span class="header-section-number">11.3</span> Design for Evolution</h2>
 <p>How easily we can swap one component for another in order to test a system is one way to tell how well designed that system is ([%x testing %]). Another is how easily we can modify or extend<!-- "software design!evolution" --> the system to do new things. If our design is perfect, we can implement changes by adding code without modifying what’s already there. This is called the <a href="../glossary/index.html#open_closed_principle">Open-Closed Principle</a><!-- "Open-Closed Principle" -->: systems should be open for extension, but closed for modification.</p>
 <p>For example, suppose that we are simulating a hospital emergency room. We could write the function that simulates someone’s response to a cardiac arrest like this:</p>
-<!--nc switch.py -->
+<div class="sourceCode" id="cb1" data-file="design/switch.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> handle_cardiac_arrest(all_actors):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> actor <span class="kw">in</span> all_actors:</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> actor.kind <span class="op">==</span> <span class="st">'nurse'</span>:</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>            ...do something...</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> actor.kind <span class="op">==</span> <span class="st">'doctor'</span>:</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>            ...do something <span class="cf">else</span>...</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>            ...do some default action...</span></code></pre></div>
 <p>(The term <a href="../glossary/index.html#actor">actor</a> is often used in simulations to mean “anything that can take actions”.) If we want to add another kind of actor, we need to modify this code to add another <code>elif</code> clause, and if we want to add another kind of event, we have to write another function <em>and</em> make sure we have an <code>if</code> or <code>elif</code> for kind of actor.</p>
 <p>A better design is to create a base class that defines a generic behavior for all actors:</p>
-<!--nc actor_base.py -->
+<div class="sourceCode" id="cb2" data-file="design/actor_base.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Actor:</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(...):</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>        ...do generic setup...</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> handle_cardiac_arrest(<span class="va">self</span>):</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">pass</span> <span class="co"># by default, don't do anything</span></span></code></pre></div>
 <p>and then derive one class for each type of actor:</p>
-<!--nc actor_concrete.py -->
+<div class="sourceCode" id="cb3" data-file="design/actor_concrete.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Nurse(Actor):</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> handle_cardiac_arrest(<span class="va">self</span>):</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        ...do something...</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Doctor(Actor):</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> handle_cardiac_arrest(<span class="va">self</span>):</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>        ...do something <span class="cf">else</span>...</span></code></pre></div>
 <p>We can then ask each actor to handle the cardiac arrest however they’re supposed to:</p>
-<!--nc switch_class.py -->
+<div class="sourceCode" id="cb4" data-file="design/switch_class.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> handle_cardiac_arrest(all_actors):</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> actor <span class="kw">in</span> all_actors:</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>        actor.handle_cardiac_arrest()</span></code></pre></div>
 <p>If we want to add another kind of actor, we derive another class from <code>Actor</code> and override methods to give it the behaviors we want: the general <code>handle_cardiac_arrest</code> function doesn’t need to change.</p>
 <p>This design isn’t perfect, though. If we want to add another kind of event, we need to define a default response to it by adding a method to <code>Actor</code>, then override that method for the specific kinds of actors that have different behaviors. A more sophisticated design would define classes to represent events and select a method to call based on the event:</p>
-<!--nc handle_event.py -->
+<div class="sourceCode" id="cb5" data-file="design/handle_event.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Actor:</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(...):</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>        ...do generic setup...</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> handle_event(<span class="va">self</span>, event):</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">self</span>.has_handler_for(event):</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>            handler <span class="op">=</span> <span class="va">self</span>.get_handler_for(event)</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>            handler(event)</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.default_action(event)</span></code></pre></div>
 <p>This design makes it harder to figure out exactly who’s doing what, but ensures that we can add new actors <em>and</em> new events without having to go back and change old code.</p>
 <p>But how can we be sure that our new code is going to do what the old code expects? The answer is a technique called <a href="../glossary/index.html#design_by_contract">design by contract</a><!-- "design by contract" -->. Every function or method specifies <a href="../glossary/index.html#pre_condition">pre-conditions</a><!-- "pre-condition" --> that must be true of its inputs in order for it to run successfully and <a href="../glossary/index.html#post_condition">post-conditions</a><!-- "post-condition" --> that are guaranteed to be true of its results. <a href="../glossary/index.html#type_declaration">Type declarations</a><!-- "type declaration!use in software design" --> are the most common kind of pre-condition and post-condition: they say things like, “The input must be a list of strings,” and, “The output is a single string.” More sophisticated pre-conditions and post-conditions can be written as assertions that (for example) check that all the input strings are at least one character long or that the output is one of the input strings.</p>
 <p>Design by contract gets its name from the fact that a function’s pre-conditions and post-conditions work like a business contract: if the caller guarantees that the inputs meet the pre-conditions, then the function guarantees that the output meets the post-conditions. Contracts like these are particularly useful when overriding methods or when software evolves:</p>
@@ -195,11 +221,21 @@ If the application is written as a set of libraries, each with its own API, then
 <p>The other way to script something is through an external interface. Most web applications these days provide some sort of <a href="../glossary/index.html#rest">REST</a><!-- "Representational State Transfer" "REST" --> API so that programs can send requests or post data via HTTP to control the app’s behavior. Many of these require programs to authenticate in order to prove that they have a right to do what they want to; as soon as we’re thinking about that, we need to think about the topic of the next chapter: security.</p>
 <h2 data-number="11.6" id="design-for-packaging"><span class="header-section-number">11.6</span> Design for Packaging</h2>
 <p>Every language and operating system has its own rules for building packages<!-- "packaging" "package!building" -->; designing software with these rules in mind makes packaging a lot easier. In Python, for example, a package consists of one or more Python source files in a specific directory structure like this:</p>
-<!--nc package_structure.txt -->
+<pre data-file="design/package_structure.txt"><code>pkg_name
++-- pkg_name
+|   +-- module1.py
+|   +-- module2.py
++-- README.md
++-- setup.py</code></pre>
 <p>The top-level directory is named after the package. It contains a directory that is also named after the package, which contains the package’s source files. To turn this into an installable package, we put the following in <code>setup.py</code>:</p>
-<!--nc setup.py -->
+<div class="sourceCode" id="cb7" data-file="design/setup.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> setuptools <span class="im">import</span> setup</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>setup(</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    name<span class="op">=</span><span class="st">'pkg_name'</span>,</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>    author<span class="op">=</span><span class="st">'Some Name'</span>,</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>    version<span class="op">=</span><span class="st">'0.1.0'</span>,</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    packages<span class="op">=</span>[<span class="st">'pkg_name'</span>])</span></code></pre></div>
 <p>The <code>name</code> and <code>author</code> fields are self-explanatory; the <code>packages</code> field lists the sub-directories containing packages (there may actually be several), and we’ll talk about versioning in [%x delivery %]. Once you have this in place, you can run:</p>
-<!--nc pip_install_dot.sh -->
+<div class="sourceCode" id="cb8" data-file="design/pip_install_dot.sh"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">$</span> pip install .</span></code></pre></div>
 <p>to create a package.</p>
 <h2 data-number="11.7" id="find-your-current-comfort-zone"><span class="header-section-number">11.7</span> Find Your Current Comfort Zone</h2>
 <p>When we use a low-level language, we incur the cognitive load of assembling micro-steps into something more meaningful ([%x thinking %]) When we use a high-level language, we incur a similar load translating functions of functions of functions (or meta-classes templated on object factories) into actual operations on actual data.</p>

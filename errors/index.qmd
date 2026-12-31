@@ -38,22 +38,25 @@ We often want to know exactly what went wrong, so Python and other languages
 store information about the error in an object (which is also called an
 exception).  We can {{<g catch_exception "catch" >}}<!-- "exception!handling" "catch exception" --> an exception and inspect it as follows:
 
-<!--nc catch_exception.py -->
-<!--nc catch_exception.out -->
+{{< inc errors/catch_exception.py >}}
+
+{{< inc errors/catch_exception.out >}}
 
 Most languages also allow us to specify what kind of exception we want to catch.
 For example, we can write code to handle out-of-range indexing and division by
 zero in Python separately:
 
-<!--nc specify_exception.py -->
-<!--nc specify_exception.out -->
+{{< inc errors/specify_exception.py >}}
+
+{{< inc errors/specify_exception.out >}}
 
 So where do exceptions come from?
 The answer is that programmers can {{<g raise_exception "raise" >}}<!-- "exception!raise" "raise exception" --> them
 explicitly:
 
-<!--nc raise_exception.py -->
-<!--nc raise_exception.out -->
+{{< inc errors/raise_exception.py >}}
+
+{{< inc errors/raise_exception.out >}}
 
 We can define our own exception types, and many libraries do, but the built-in
 types are enough to cover common cases.
@@ -105,7 +108,7 @@ true, the program does nothing; if it's false, it halts and prints a
 user-defined error message.  For example, this Python code halts as soon as the
 loop encounters a negative word frequency:
 
-<!--nc assert.py -->
+{{< inc errors/assert.py >}}
 
 Programs intended for widespread use are typically full of assertions: 10--20%
 of the code they contain is there to check that the other 80--90% is working
@@ -115,12 +118,12 @@ correctly.
 
 This is not a useful error message:
 
-<!--nc useless_error_msg.txt -->
+{{< inc errors/useless_error_msg.txt >}}
 
 It doesn't provide any information on what went wrong, so it is difficult for
 the user to know what to change next time.  A slightly better message is:
 
-<!--nc better_error_msg.txt -->
+{{< inc errors/better_error_msg.txt >}}
 
 This message tells us the problem is with the type of file we're trying to
 process, but it still doesn't tell us what file types are supported, which means
@@ -131,7 +134,7 @@ the file, this message could confuse someone who has comma-separated values
 saved in a `.txt` file.  An even better
 message<!-- "error message!writing helpful" --> would therefore be:
 
-<!--nc helpful_error_msg.txt -->
+{{< inc errors/helpful_error_msg.txt >}}
 
 This message tells us exactly what the criteria are to avoid the error.
 
@@ -175,25 +178,25 @@ Use a consistent vocabulary.
 That last suggestion deserves a little elaboration.  Most people write error
 messages directly in their code:
 
-<!--nc error_msg_in_code.py -->
+{{< inc errors/error_msg_in_code.py >}}
 
 A better approach is to put all the error messages in a dictionary<!-- "error
 message!internationalizing" -->:
 
-<!--nc error_msg_in_dict.py -->
+{{< inc errors/error_msg_in_dict.py >}}
 
 and then only use messages from that dictionary:
 
-<!--nc error_msg_use_dict.py -->
+{{< inc errors/error_msg_use_dict.py >}}
 
 Doing this makes it much easier to ensure that messages are consistent.  It also
 makes it much easier to give messages in the user's preferred language:
 
-<!--nc error_msg_dictionary.py -->
+{{< inc errors/error_msg_dictionary.py >}}
 
 The error report is then looked up and formatted as:
 
-<!--nc error_msg_fmt.py -->
+{{< inc errors/error_msg_fmt.py >}}
 
 where `user_language` is a two-letter code for the user's preferred language.
 
@@ -203,17 +206,17 @@ Something else you can design into your system to make your life easier later on
 is {{<g logging "logging" >}}<!-- "logging" -->. Instead of writing `print`
 statements like this:
 
-<!--nc print_msg.py -->
+{{< inc errors/print_msg.py >}}
 
 you use your language's logging library:
 
-<!--nc log_msg.py -->
+{{< inc errors/log_msg.py >}}
 
 At first glance this is just more verbose. The benefit, though, is that your
 messages are now divided into categories. If you want to get all the messages
 you put:
 
-<!--nc log_config.py -->
+{{< inc errors/log_config.py >}}
 
 somewhere near the start of your program. The `DEBUG` option identifies the
 lowest-level messages in your program—the ones you probably only want to see
@@ -222,7 +225,7 @@ levels<!-- "logging!levels" --> in most logging libraries are `INFO`,
 `WARNING`, `ERROR`, and `CRITICAL`. If you only want messages at the `WARNING`
 level and above, you change the configuration to:
 
-<!--nc log_warning.py -->
+{{< inc errors/log_warning.py >}}
 
 so that `DEBUG` and `INFO` messages aren't printed.
 
@@ -240,7 +243,7 @@ They also let you control where your messages are sent. By default, they go to
 the screen, but you can send them to a file instead simply by changing the
 configuration:
 
-<!--nc log_basic_config.py -->
+{{< inc errors/log_basic_config.py >}}
 
 This is handy if it takes your program a while to get to the point where the
 error occurs. It's also handy if you don't know whether your program contains an

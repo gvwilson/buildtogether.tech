@@ -44,8 +44,8 @@ their password than to break into their devices digitally.  The defense against
 this is to pay attention to what's happening and respond accordingly.  However,
 being on guard all the time is exhausting; Edward
 Snowden<!-- "Snowden, Edward" --> and the journalists who worked with him took extraordinary
-measures to safeguard themselves against [%g state_level_actor "state-level
-actors" %] [@Snowden2019], but most of us aren't involved in issues
+measures to safeguard themselves against {{<g state_level_actor "state-level
+actors" >}} [@Snowden2019], but most of us aren't involved in issues
 of national security and don't need to take those kinds of precautions.
 Instead, we typically face one of three kinds of threat:
 
@@ -396,16 +396,16 @@ you at least one software exploit that's unfortunately still quite common.
 Suppose your application lets the user type in their ID, then uses that to look
 up their account details in a database:
 
-<!--nc get_account.py -->
+{{< inc security/get_account.py >}}
 
 It's simple, and the programmer has even remembered to wrap the username in
 quotes. But suppose a malicious user enters this as their username:
 
-<!--nc malicious_input.txt -->
+{{< inc security/malicious_input.txt >}}
 
 Once this is inserted, the query becomes:
 
-<!--nc get_account_query.py -->
+{{< inc security/get_account_query.py >}}
 
 which looks up a user without a name, erases all of the data in the `User`
 table, and then returns an empty string (the final `select`).  This is called an
@@ -415,7 +415,7 @@ and with a few modifications, it can be used to exfiltrate<!-- "exfiltrate" --> 
 You defend against this by always {{<g sanitizing_data "sanitizing user input" >}}<!-- "sanitizing data" --> before using it. In this case, the query can
 be written as:
 
-<!--nc sanitize_input.py -->
+{{< inc security/sanitize_input.py >}}
 
 The database connection library will escape special characters like the quotes
 and semi-colons in the user's input and then use the result in place of the

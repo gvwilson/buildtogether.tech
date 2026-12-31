@@ -95,7 +95,7 @@ Git as a file backup system.
 The first step is to make sure that Git knows who
 we<!-- "Git!configuring" --> are by telling it our name and email address:
 
-<!--nc git_config.sh -->
+{{< inc git-solo/git_config.sh >}}
 
 Breaking this down:
 
@@ -141,7 +141,7 @@ project's URL to get a local copy called a {{<g clone_git "clone" >}}<!-- "Git!c
 For example, if you want a clone of this book, you can do
 this:
 
-<!--nc git_clone.sh -->
+{{< inc git-solo/git_clone.sh >}}
 
 This will create a directory with the same name as the project, create a `.git`
 sub-directory inside it, and download the project's history so that you can
@@ -151,8 +151,9 @@ Regardless of how you create your repository, you can use `git log` to look at
 its history<!-- "Git!history" -->. If I run this command right now for
 this book, I get:
 
-<!--nc git_log.sh -->
-<!--nc git_log.out -->
+{{< inc git-solo/git_log.sh >}}
+
+{{< inc git-solo/git_log.out >}}
 
 Each entry has:
 
@@ -179,7 +180,7 @@ All right: what are {{<g commit "commits" >}}<!-- "commit (version control)" "Gi
 of the project at a particular moment in time; we create them using a command
 like:
 
-<!--nc git_commit_with_message.sh -->
+{{< inc git-solo/git_commit_with_message.sh >}}
 
 Here, `commit` is the verb and the `-m` (short for "message") option is followed
 by the comment we want to save in the log.
@@ -202,7 +203,7 @@ One of the many reasons you should interact with Git through a GUI is to avoid t
 Before we run `git commit`, though, we need to tell Git which files we want to
 save in the commit, which we do using `git add`:
 
-<!--nc git_add.sh -->
+{{< inc git-solo/git_add.sh >}}
 
 One way to think about
 this<!-- "Git!difference between add and commit" --> is that `git add` puts things in a box to be shipped, while `git
@@ -222,10 +223,10 @@ files<!-- "Git!ignoring files" --> by putting their names, or patterns that matc
 file called `.gitignore`.  For example, the `.gitignore` file for this project
 includes:
 
-<!--nc git_ignore.txt -->
+{{< inc git-solo/git_ignore.txt >}}
 
-Be careful not to put files containing passwords or [%g api_key "API
-keys" %] for web services into version control: even if the repository is
+Be careful not to put files containing passwords or {{<g api_key "API
+keys" >}} for web services into version control: even if the repository is
 private now, it might be public in future, or the team might grow to include
 someone who shouldn't have access ([%x security %]).
 </div>
@@ -234,8 +235,9 @@ We can keep track of which changes haven't yet been added and which ones have
 using `git status`<!-- "Git!showing status" -->. If I run this command
 right now in this book's project I get:
 
-<!--nc git_status.sh -->
-<!--nc git_status.out -->
+{{< inc git-solo/git_status.sh >}}
+
+{{< inc git-solo/git_status.out >}}
 
 The first paragraph titled "Changes to be committed" tells me which files I have
 asked Git to save using `git add`. The second paragraph, "Changes not staged for
@@ -251,7 +253,7 @@ reasons people use them. For example, if I want to get the version of this file
 from two days ago, I can use `git log` to find the commit ID `2be70844`, and
 then run:
 
-<!--nc git_restore.sh -->
+{{< inc git-solo/git_restore.sh >}}
 
 I can also count backward from where I am now.  The most recent commit has the
 special symbolic name `HEAD`<!-- "Git!HEAD" -->; the expression `HEAD~1`
@@ -267,8 +269,9 @@ automatically have created a bookmark called a
 {{<g remote_git "remote" >}}<!-- "Git!remote" "remote (in Git)" --> that points
 at the original repository. I can get a list of remotes like this:
 
-<!--nc git_remote.sh -->
-<!--nc git_remote.out -->
+{{< inc git-solo/git_remote.sh >}}
+
+{{< inc git-solo/git_remote.out >}}
 
 The `-v` option (short for "verbose") tells Git to print more than just the
 remote's name. The remote itself is called `origin`, and Git lists two URLs for
@@ -281,7 +284,7 @@ backup tool like [Dropbox](@dropbox) is that Git *doesn't* automatically
 synchronize local changes to the remote repository.  If I want to save<!-- "Git!saving changes remotely" --> everything I've done locally on
 GitHub, I have to push them explicitly:
 
-<!--nc git_push_origin_main.sh -->
+{{< inc git-solo/git_push_origin_main.sh >}}
 
 The verb is `push`; the word `origin` identifies where I want to send things,
 and the word `main` identifies the branch I'm on.  We'll discuss branches in the
@@ -291,7 +294,7 @@ and which one you're working in.
 The counterpart of `git push` is `git pull`. It downloads changes from the
 remote repository and merges them into your local copy:
 
-<!--nc git_pull_origin_main.sh -->
+{{< inc git-solo/git_pull_origin_main.sh >}}
 
 Pushing and pulling changes allows you and your teammates to synchronize your
 work. They're also very useful operations if you're working on your own and
@@ -322,13 +325,14 @@ them.
 
 We can see what branches exist in a repository like this:
 
-<!--nc git_branch.sh -->
-<!--nc git_branch.out -->
+{{< inc git-solo/git_branch.sh >}}
+
+{{< inc git-solo/git_branch.out >}}
 
 When we initialize a repository, Git automatically creates a branch called
 `master`; most people now rename this to `main` by running:
 
-<!--nc git_branch_rename.sh -->
+{{< inc git-solo/git_branch_rename.sh >}}
 
 immediately after running `git init`.  The `main`
 branch<!-- "Git!branch names" --> is usually considered the "official" version of the repository,
@@ -338,20 +342,22 @@ that all changes we make will take place in this branch by default.
 
 To create a new branch called `homework3` we run:
 
-<!--nc git_branch_create.sh -->
+{{< inc git-solo/git_branch_create.sh >}}
 
 The name of the branch should indicate what it's for, just like the names of
 files and variables.  We can check that the branch exists by running `git
 branch` again:
 
-<!--nc git_branch_2.sh -->
-<!--nc git_branch_2.out -->
+{{< inc git-solo/git_branch_2.sh >}}
+
+{{< inc git-solo/git_branch_2.out >}}
 
 Our branch is there, but the `*` shows that we are still in the `main` branch.
 To switch to our new branch we use the `checkout` command:
 
-<!--nc git_checkout.sh -->
-<!--nc git_checkout.out -->
+{{< inc git-solo/git_checkout.sh >}}
+
+{{< inc git-solo/git_checkout.out >}}
 
 We haven't made any changes since switching to the `homework3` branch, so at
 this point `main` and `homework3` are at the same point in the repository's
@@ -379,13 +385,14 @@ there are in the destination branch.
 
 To see what the differences are between two branches, we use `git diff`<!-- "Git!viewing differences" --> with those branches' names:
 
-<!--nc git_diff_branch.sh -->
+{{< inc git-solo/git_diff_branch.sh >}}
 
 More generally, we can use `git diff` to compare any two states of the
 repository, including old versions with current ones:
 
-<!--nc git_diff_head.sh -->
-<!--nc git_diff_head.out -->
+{{< inc git-solo/git_diff_head.sh >}}
+
+{{< inc git-solo/git_diff_head.out >}}
 
 The output marks additions with a `+` and deletions with a `-`. A line that has
 changed is shown as a deletion followed by an addition, and the lines marked
@@ -406,7 +413,7 @@ would be good ones.
 
 Once we're sure we actually want to merge changes, we do so like this:
 
-<!--nc git_merge.sh -->
+{{< inc git-solo/git_merge.sh >}}
 
 Git automatically creates a new commit to represent the merge.  If we now run
 `git diff main..homework3`, Git doesn't print anything because there aren't any
@@ -415,8 +422,9 @@ differences to show.
 After we merge the changes from `homework3` into `main` there is no need to keep
 the `homework3` branch, so we can delete it:
 
-<!--nc git_branch_delete.sh -->
-<!--nc git_branch_delete.out -->
+{{< inc git-solo/git_branch_delete.sh >}}
+
+{{< inc git-solo/git_branch_delete.out >}}
 
 Merging `homework3` into `main` went smoothly, but if we are going to use
 branches, we must learn how to merge {{<g conflict_git "conflicts" >}}<!-- "conflict (in Git)" "Git!conflict" -->.  These occur when a line has been changed
@@ -426,17 +434,17 @@ but edited in the other.
 If the file `README.md` has been changed in both `main` and `homework4`,
 `git diff` will show the conflict:
 
-<!--nc git_diff_conflict.sh -->
+{{< inc git-solo/git_diff_conflict.sh >}}
 
 When we try to merge `homework4` into `main`, Git doesn't know which of these
 changes to keep:
 
-<!--nc git_merge_conflict.sh -->
+{{< inc git-solo/git_merge_conflict.sh >}}
 
 After we run this command, Git has put both sets of changes into `README.md`,
 but has marked which came from where:
 
-<!--nc cat_readme.sh -->
+{{< inc git-solo/cat_readme.sh >}}
 
 The lines from `<<<<<<< HEAD` to `=======` are what was in `main`, while the
 lines from there to `>>>>>>> docs` show what was in `homework4`.  If there were
@@ -450,16 +458,16 @@ We have to decide what to do next: keep the `main` changes, keep those from
 Whatever we do, we must remove the `>>>`, `===`, and `<<<` markers.  Once we are
 done, we can add the file and commit the change like we would any other edit:
 
-<!--nc git_resolve.sh -->
+{{< inc git-solo/git_resolve.sh >}}
 
 Our branch's history will now show a single sequence of commits with the `main`
 changes on top of the earlier `homework4` changes:
 
-<!--nc git_log_oneline.sh -->
+{{< inc git-solo/git_log_oneline.sh >}}
 
 If we want to see what happened, we can add the `--graph` option to `git log`:
 
-<!--nc git_log_graph.sh -->
+{{< inc git-solo/git_log_graph.sh >}}
 
 At this point we can delete the `homework` branch or switch back to it and do
 some more work.  Each time we switch to it, we merge changes *from* `main`
@@ -475,7 +483,7 @@ consecutive commits into one.  This is called
 {{<g "rebase_git" "rebasing" >}}<!-- "Git!rebase; rebasing (in version control)" -->,
 and can be done using:
 
-<!--nc git_rebase.sh -->
+{{< inc git-solo/git_rebase.sh >}}
 
 where `START` identifies the commit *before* the ones you want to start merging
 (i.e., the last one *not* to modify). Rebasing can go wrong in a lot of
