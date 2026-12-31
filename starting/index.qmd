@@ -98,7 +98,7 @@ are, so you know which way to kick the ball.  If you're an academic, this means
 finding something that is interesting and challenging enough to be publishable,
 but not intractable.  In a startup, it means figuring out what you can build
 that people will pay for.  If you're working for someone else, your boss should
-tell you what you're responsible for and the [%g hr "HR department" %]
+tell you what you're responsible for and the {{<g hr "HR department" >}}
 should tell you what the criteria are for performance evaluation and bonuses.
 Again, you don't have to do only those things, but if you're going to drop any
 or put time elsewhere, you should do it with your eyes open.
@@ -263,7 +263,7 @@ that it would actually work.
 
 Once you know where the goalposts are, the next thing is to get everyone to
 agree on what you're supposed to accomplish.  The best way to do this is write
-an [%g elevator_pitch "elevator pitch" %][%i "elevator pitch" %] like the
+an {{<g elevator_pitch "elevator pitch" >}}[%i "elevator pitch" %] like the
 one shown below to figure out what problem you're trying to solve, who it
 affects, and why your solution is a good one.
 

@@ -15,22 +15,22 @@ was the workhorse of the open source world for many years; it was replaced by
 [Subversion](@subversion)[%i "version control!Subversion" "Subversion (version
 control)" %], which fixed many of its predecessor's
 flaws while introducing a few minor ones of its own.
-Both of these were [%g centralized_system "centralized systems" %][%i "version control!centralized" %]:
+Both of these were {{<g centralized_system "centralized systems" >}}[%i "version control!centralized" %]:
 
-1.  One [%g repository "repository" %][%i "version control!repository" "repository (version control)" %]
+1.  One {{<g repository "repository" >}}[%i "version control!repository" "repository (version control)" %]
     stored the definitive copy of the project's files.
 
 1.  Nobody ever edited the contents of the main repository directly. Instead,
     everyone worked in a local copy.
 
 1.  In order to share files with other people (or to create a backup, which is
-    really just a way to share files with your future self) people would [%g push_git "push" %]
+    really just a way to share files with your future self) people would {{<g push_git "push" >}}
     the contents of their copy to the main repository.
-    To get other people's work, they would [%g pull_git "pull" %]
+    To get other people's work, they would {{<g pull_git "pull" >}}
     changes from the main repository and combine them with their own work.
 
 Centralized version control systems have largely been replaced by
-[%g decentralized_system "decentralized" %][%i "version control!decentralized" %]
+{{<g decentralized_system "decentralized" >}}[%i "version control!decentralized" %]
 ones, and in particular by [Git](@git)[%i "version control!Git" "Git" %].
 In theory, Git doesn't need a main
 repository: developers can merge the contents of any repository into any other.
@@ -39,7 +39,7 @@ so that people know where to look to find the current state of the project.
 
 Unfortunately, Git has a needlessly complicated interface.
 [@PerezDeRosso2013] found that even experienced users have
-a [%g mental_model "mental model" %][%i "mental model!Git" %] of how it works that
+a {{<g mental_model "mental model" >}}[%i "mental model!Git" %] of how it works that
 contradicts its actual operation in important ways, and each of those
 contradictions produces a steady stream of "what the hell?"  moments. Other
 distributed version control systems like [Mercurial](@mercurial)[%i "version control!Mercurial" "Mercurial (version control)" %]
@@ -54,7 +54,7 @@ answer these days is, "Because it's the tax they have to pay in order to use
 [GitHub](@github)." At the time of writing, GitHub has over 40 million users and
 hosts over 28 million public repositories, including those for many well-known
 open source projects. It is easily the most popular
-[%g software_portal "software portal" %][%i "software portal!GitHub" %] in existence, and
+{{<g software_portal "software portal" >}}[%i "software portal!GitHub" %] in existence, and
 offers all of the tools a small software team needs. Other portals exist, such
 as [Bitbucket](@bitbucket)[%i "Bitbucket" "software portal!Bitbucket" %]
 and [GitLab](@gitlab)[%i "GitLab" "software portal!GitLab" %], but
@@ -137,7 +137,7 @@ please see [@Chacon2014] or [@Cook2019].
 
 If your instructor or one of your teammates has already created a project, you
 won't use `git init`. Instead, you will use `git clone` followed by the
-project's URL to get a local copy called a [%g clone_git "clone" %][%i "Git!cloning project" %].
+project's URL to get a local copy called a {{<g clone_git "clone" >}}[%i "Git!cloning project" %].
 For example, if you want a clone of this book, you can do
 this:
 
@@ -164,18 +164,18 @@ Each entry has:
 
 -   Two lines showing who saved the state of the project and when. The name and
     email address in the `Author` field are the ones we set up with `git
-    config`; the [%g timestamp "timestamp" %][%i "timestamp!of Git commit" %] is accurate to the second, and includes time zone
+    config`; the {{<g timestamp "timestamp" >}}[%i "timestamp!of Git commit" %] is accurate to the second, and includes time zone
     information like the `-0500` showing that I'm in Eastern time so that anyone
     in the world can tell exactly when these files were saved.
 
--   A short comment called a [%g commit_message "commit message" %][%i "commit message (version control)" "Git!commit message" %] that tells us what this
+-   A short comment called a {{<g commit_message "commit message" >}}[%i "commit message (version control)" "Git!commit message" %] that tells us what this
     change is all about. We will take a look in [%x git-team %] at how to
     write a good commit message; for now, just remember that if you and your
     teammates have made a hundred changes to the project over the course of ten
     or twelve weeks, you're going to want something more informative than "Fixed
     stuff."
 
-All right: what are [%g commit "commits" %][%i "commit (version control)" "Git!commit" %] and where do they come from? A commit is a snapshot
+All right: what are {{<g commit "commits" >}}[%i "commit (version control)" "Git!commit" %] and where do they come from? A commit is a snapshot
 of the project at a particular moment in time; we create them using a command
 like:
 
@@ -264,7 +264,7 @@ Finally, I should make sure there's a second physical copy of my work so that if
 my drive fails or my laptop is stolen I don't lose everything I've done. If I
 created the repository by cloning something on GitHub, then Git will
 automatically have created a bookmark called a
-[%g remote_git "remote" %][%i "Git!remote" "remote (in Git)" %] that points
+{{<g remote_git "remote" >}}[%i "Git!remote" "remote (in Git)" %] that points
 at the original repository. I can get a list of remotes like this:
 
 [%inc git_remote.sh %]
@@ -315,7 +315,7 @@ changes; we'll explore this in [%x tooling %].
 So far we have only used a sequential timeline with Git: each change builds on
 the one before, and *only* on the one before.  However, there are times when we
 want to work on several things at once.  To do this, we can use
-[%g branch_git "branches" %][%i "branch (in Git)" "Git!branch" %] to work on
+{{<g branch_git "branches" >}}[%i "branch (in Git)" "Git!branch" %] to work on
 separate tasks in parallel.  Each branch is like a parallel timeline: changes made
 to one branch have no effect on other branches unless and until we explicitly merge
 them.
@@ -373,7 +373,7 @@ and classes allows us to ignore the details of *this* when we're working on
 early start on homework 4, we can create a new branch from `main` called
 `homework4` and start setting things up in there.
 
-When we are done, we can [%g merge_git "merge" %][%i "merge (in Git)" "Git!merge" %] the state of one branch back into another. Merging
+When we are done, we can {{<g merge_git "merge" >}}[%i "merge (in Git)" "Git!merge" %] the state of one branch back into another. Merging
 doesn't change the source branch, but once it's done, all of the changes made
 there are in the destination branch.
 
@@ -419,7 +419,7 @@ the `homework3` branch, so we can delete it:
 [%inc git_branch_delete.out %]
 
 Merging `homework3` into `main` went smoothly, but if we are going to use
-branches, we must learn how to merge [%g conflict_git "conflicts" %][%i "conflict (in Git)" "Git!conflict" %].  These occur when a line has been changed
+branches, we must learn how to merge {{<g conflict_git "conflicts" >}}[%i "conflict (in Git)" "Git!conflict" %].  These occur when a line has been changed
 in different ways in two branches or when a file has been deleted in one branch
 but edited in the other.
 
@@ -472,7 +472,7 @@ branches as needed to work on the code), and then merge *from* `homework4` *to*
 
 One way to make the history of a repository easier to read is to squash several
 consecutive commits into one.  This is called
-[%g "rebase_git" "rebasing" %][%i "Git!rebase; rebasing (in version control)" %],
+{{<g "rebase_git" "rebasing" >}}[%i "Git!rebase; rebasing (in version control)" %],
 and can be done using:
 
 [%inc git_rebase.sh %]
@@ -508,7 +508,7 @@ Git)" %] will help you keep track of what you are doing:
     your changes into `main`.  You should not have any conflicts, and all of
     your tests should pass.
 
-Most developers use this [%g branch_per_feature_workflow "branch-per-feature workflow" %], but what
+Most developers use this {{<g branch_per_feature_workflow "branch-per-feature workflow" >}}, but what
 exactly is a "feature"?  These rules make sense for small projects:
 
 1.  Anything cosmetic that is only one or two lines long can be done in `main`

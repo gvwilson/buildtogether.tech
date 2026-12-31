@@ -10,7 +10,7 @@ Git repository in one of two ways [@Irving2021]:
 
 2.  Everyone can read from the project's main repository, but only a few people
     can commit changes to it.  The project's other contributors
-    [%g fork_git "fork" %][%i "version control!using forked repositories" %]
+    {{<g fork_git "fork" >}}[%i "version control!using forked repositories" %]
     the main repository to create one that they own,
     do their work in that, and then submit their changes to the main repository.
 
@@ -69,7 +69,7 @@ not on Sami's laptop. They can get them by running:
 But what if Sami is working on some changes to homework 4 (which homework 5
 builds on)? She could just make her changes and push, but that would lead to a
 lot of merge conflicts.  Instead, almost everyone uses
-[%g pull_request "pull requests" %][%i "pull request" "Git!pull request" %] (PR).
+{{<g pull_request "pull requests" >}}[%i "pull request" "Git!pull request" %] (PR).
 A PR is essentially a note saying, "Someone would like to merge branch A into branch B".
 The PR does not contain the changes, but instead points at two particular
 branches.  That way, the difference displayed is always up to date if either
@@ -167,7 +167,7 @@ or not.
 ## Code Reviews
 
 There's no point creating PRs if they are all merged as-is. The reason they
-exist is to allow [%g code_review "code review" %][%i "code review!effectiveness of" %].  One study after another since the mid-1970s has proven that code
+exist is to allow {{<g code_review "code review" >}}[%i "code review!effectiveness of" %].  One study after another since the mid-1970s has proven that code
 review is the most cost-effective way to find bugs in software
 [@Cohen2010]. It is also the most effective way to share knowledge
 between team members: if you read someone else's code, you have a chance to
@@ -240,7 +240,7 @@ Offer alternatives.
 :   Telling authors that something is wrong is helpful; telling them what they
     might do instead is more so.
 
-Don't [%g feigning_surprise "feign surprise" %] or pass judgment.
+Don't {{<g feigning_surprise "feign surprise" >}} or pass judgment.
 :   "Gosh, didn't you know [some obscure fact]?" isn't helpful; neither is,
     "Geez, why don't you [some clever trick] here?"
 

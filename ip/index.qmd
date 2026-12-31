@@ -49,7 +49,7 @@ you and other people have.
 
 ## Intellectual Property
 
-[%g intellectual_property "Intellectual property" %][%i "intellectual property" %] (IP) is a catch-all term that covers four separate kinds of
+{{<g intellectual_property "Intellectual property" >}}[%i "intellectual property" %] (IP) is a catch-all term that covers four separate kinds of
 rights: copyrights, patents, trade secrets, and trademarks. Each of these has
 evolved over several centuries to address the economic and moral concerns of
 people powerful enough to influence law-making. What ties them together is that,
@@ -58,14 +58,14 @@ copy. IP exists to ensure that creators can earn enough from producing
 intangible goods that they can keep doing it. Each kind of IP therefore gives
 its holder a limited monopoly over some kind of information.
 
-[%g copyright "Copyrights" %][%i "copyright" "intellectual property!copyright" %] apply to any original expression that
+{{<g copyright "Copyrights" >}}[%i "copyright" "intellectual property!copyright" %] apply to any original expression that
 anyone creates. While people can't (yet) own facts, they *can* own any
 representation of those facts that contains an element of creativity.  As a
 result of this broad scope, there are several exceptions to copyright, making it
 the weakest protection available. When placed in the proper context, however,
 copyright is a powerful tool for IP protection.
 
-[%g patent "Patents" %][%i "patent" "intellectual property!patent" %] apply
+{{<g patent "Patents" >}}[%i "patent" "intellectual property!patent" %] apply
 to inventions, technological improvements, certain designs, business methods,
 and a few other things. They grant a monopoly—the right to exclude others from
 using the patented idea—for a fixed period of time (usually twenty years).
@@ -77,12 +77,12 @@ Patents are intended to be a bargain between the inventor and the public: the
 inventor discloses how the invention works (so that other people can learn from)
 and in exchange society ensures that she is the only one who can profit from it
 for a reasonable time. If an inventor doesn't want anyone to know how her
-invention works she can treat it as a [%g trade_secret "trade secret" %][%i "trade secret" "intellectual property!trade secret" %].  This isn't a property
-right as such, but rather the practice of relying on things like [%g non_disclosure_agreement "non-disclosure agreements" %][%i "non-disclosure agreement" %] (NDA) to keep something secret. There is less risk of someone
+invention works she can treat it as a {{<g trade_secret "trade secret" >}}[%i "trade secret" "intellectual property!trade secret" %].  This isn't a property
+right as such, but rather the practice of relying on things like {{<g non_disclosure_agreement "non-disclosure agreements" >}}[%i "non-disclosure agreement" %] (NDA) to keep something secret. There is less risk of someone
 being inspired by your idea to create something better, but if the idea *does*
 leak, the inventor has less legal protection.
 
-Finally, [%g trademark "trademarks" %][%i "trademark" "intellectual property!trademark" %] allow people to tell whether a product is
+Finally, {{<g trademark "trademarks" >}}[%i "trademark" "intellectual property!trademark" %] allow people to tell whether a product is
 authentic or not. Given that everyone has limited time in which to make
 decisions, a brand name acts as a form of mental shorthand: if company XYZ has a
 reputation for high quality or low prices, or if a particular medication has
@@ -91,7 +91,7 @@ itself has commercial value.
 
 ## Software Licenses
 
-A [%g license "license" %][%i "license!software" "software license" %]
+A {{<g license "license" >}}[%i "license!software" "software license" %]
 dictates how project materials can be used and redistributed.  If the license or
 a publication agreement makes it difficult for people to contribute, the project
 is less likely to attract new members, so the choice of license is crucial to
@@ -134,12 +134,12 @@ when creating a repository.  Unfortunately, their list does not include common
 licenses for data or written works like papers and reports.
 
 The [Open Source Initiative](@osi)[%i "Open Source Initiative" %]
-maintains [a list](@osi-license-list) of [%g open_license "open licenses" %][%i "software license!open" %], and [choosealicense.com](@choose-license)
+maintains [a list](@osi-license-list) of {{<g open_license "open licenses" >}}[%i "software license!open" %], and [choosealicense.com](@choose-license)
 will help us find a license that suits our needs.  In order to choose the right
 one, we need to understand the difference between two kinds of license.  The
-[%g mit_license "MIT License" %][%i "MIT License" "software license!MIT License" %] and its close sibling the [%g bsd_license "BSD License" %][%i "BSD License" "software license!BSD License" %] say that people can do whatever
+{{<g mit_license "MIT License" >}}[%i "MIT License" "software license!MIT License" %] and its close sibling the {{<g bsd_license "BSD License" >}}[%i "BSD License" "software license!BSD License" %] say that people can do whatever
 they want to with the software as long as they cite the original source, and
-that the authors accept no responsibility if things go wrong.  The [%g gpl "GNU Public License" %][%i "GNU Public License (GPL)" "software license!GNU Public License (GPL)" %] (GPL) gives people similar rights, but requires them to
+that the authors accept no responsibility if things go wrong.  The {{<g gpl "GNU Public License" >}}[%i "GNU Public License (GPL)" "software license!GNU Public License (GPL)" %] (GPL) gives people similar rights, but requires them to
 share their own work on the same terms:
 
 > You may copy, distribute and modify the software as long as you track
@@ -160,7 +160,7 @@ this safeguard.  We therefore recommend[%i "software license!why to use the MIT
 License" %] that projects choose the MIT license, as it places the
 fewest restrictions on future action.
 
-The [%g hippocratic_license "Hippocratic License" %][%i "Hippocratic License" "software license!Hippocratic License" %] is a newer license;
+The {{<g hippocratic_license "Hippocratic License" >}}[%i "Hippocratic License" "software license!Hippocratic License" %] is a newer license;
 where the GPL requires people to share their work, the Hippocratic License
 requires them to do no harm.  More precisely, it forbids people from using the
 software in ways that violate the
@@ -191,14 +191,14 @@ licenses are those produced by [Creative
 Commons][creative-commons][%i "Creative Commons" %].  These have been written and checked by
 lawyers and are well understood by the community.
 
-The most liberal option is referred to as [%g cc0 "CC0" %][%i "Creative Commons!CC0 license" "CC0 license" %] where the "0" stands for "zero restrictions".
+The most liberal option is referred to as {{<g cc0 "CC0" >}}[%i "Creative Commons!CC0 license" "CC0 license" %] where the "0" stands for "zero restrictions".
 This puts work in the public domain, i.e., allows anyone who wants to use it to
 do so however they want with no restrictions.  CC0 is usually the best choice
 for data, since it simplifies aggregate analysis involving datasets from
 different sources.
 
 The next step up is the Creative Commons--Attribution license, usually referred
-to as [%g cc_by "CC-BY" %][%i "Creative Commons!CC-BY license" "CC-BY license" %]. This allows people to do whatever they want to with the
+to as {{<g cc_by "CC-BY" >}}[%i "Creative Commons!CC-BY license" "CC-BY license" %]. This allows people to do whatever they want to with the
 work as long as they cite the original source.  This is the best license to use
 for papers and report, since you want people to share them widely but also want
 to get credit for your work.

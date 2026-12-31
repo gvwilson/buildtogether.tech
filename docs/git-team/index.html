@@ -36,7 +36,7 @@
 <p>Version control[%i “version control!collaboration” %] really comes into its own when we are working with other people. People can share work through a Git repository in one of two ways <span class="citation" data-cites="Irving2021">(<a href="../bibliography/index.html#ref-Irving2021" role="doc-biblioref">Irving et al. 2019</a>)</span>:</p>
 <ol type="1">
 <li><p>Everyone has read and write access to a single shared repository[%i “version control!using a shared repository” %].</p></li>
-<li><p>Everyone can read from the project’s main repository, but only a few people can commit changes to it. The project’s other contributors [%g fork_git “fork” %][%i “version control!using forked repositories” %] the main repository to create one that they own, do their work in that, and then submit their changes to the main repository.</p></li>
+<li><p>Everyone can read from the project’s main repository, but only a few people can commit changes to it. The project’s other contributors <a href="../glossary/index.html#fork_git">fork</a>[%i “version control!using forked repositories” %] the main repository to create one that they own, do their work in that, and then submit their changes to the main repository.</p></li>
 </ol>
 <p>The first approach works well for teams of up to half a dozen people, so we will focus on it. If the project is larger, or if contributors are worried that they might make a mess in the <code>main</code> branch, the second approach is safer.</p>
 <div>
@@ -56,7 +56,7 @@
 <p>And no, Git’s output[%i “Git!interface (indistinguishable from hoax)” %] here isn’t particularly useful to anyone except people who are debugging Git’s internals.</p>
 <p>Amira’s changes are now on her desktop computer and in the GitHub repository but not on Sami’s laptop. They can get them by running:</p>
 <p>[%inc second_pull.sh %]</p>
-<p>But what if Sami is working on some changes to homework 4 (which homework 5 builds on)? She could just make her changes and push, but that would lead to a lot of merge conflicts. Instead, almost everyone uses [%g pull_request “pull requests” %][%i “pull request” “Git!pull request” %] (PR). A PR is essentially a note saying, “Someone would like to merge branch A into branch B”. The PR does not contain the changes, but instead points at two particular branches. That way, the difference displayed is always up to date if either branch changes.</p>
+<p>But what if Sami is working on some changes to homework 4 (which homework 5 builds on)? She could just make her changes and push, but that would lead to a lot of merge conflicts. Instead, almost everyone uses <a href="../glossary/index.html#pull_request">pull requests</a>[%i “pull request” “Git!pull request” %] (PR). A PR is essentially a note saying, “Someone would like to merge branch A into branch B”. The PR does not contain the changes, but instead points at two particular branches. That way, the difference displayed is always up to date if either branch changes.</p>
 <p>But a PR can store more than just the source and destination branches: it can also store comments[%i “Git!comments” %] people have made about the proposed merge. Users can comment on the PR as a whole, or on particular lines, and mark comments as out of date if the author of the PR updates the code that the comment is attached to. Complex changes can go through several rounds of review and revision before being merged, which makes PRs the review system we all wish journals actually had.</p>
 <p>To see this in action, suppose Sami wants to add their email address to <code>README.md</code>. They create a new branch and switch to it:</p>
 <p>[%inc create_branch.sh %]</p>
@@ -82,7 +82,7 @@
 <p>[%inc commit_message.txt %]</p>
 <p>The most important thing to remember when writing a commit message is that its purpose is to make work easier to find and understand in the future. You shouldn’t transcribe large chunks of code or duplicate whatever documentation or tests you wrote for the feature you added; instead, you should give people enough information to figure out whether this is the commit they’re looking for or not.</p>
 <h2 data-number="7.3" id="code-reviews"><span class="header-section-number">7.3</span> Code Reviews</h2>
-<p>There’s no point creating PRs if they are all merged as-is. The reason they exist is to allow [%g code_review “code review” %][%i “code review!effectiveness of” %]. One study after another since the mid-1970s has proven that code review is the most cost-effective way to find bugs in software <span class="citation" data-cites="Cohen2010">(<a href="../bibliography/index.html#ref-Cohen2010" role="doc-biblioref">Cohen 2010</a>)</span>. It is also the most effective way to share knowledge between team members: if you read someone else’s code, you have a chance to learn all the things that you didn’t know to ask and they didn’t realize they should tell you.</p>
+<p>There’s no point creating PRs if they are all merged as-is. The reason they exist is to allow <a href="../glossary/index.html#code_review">code review</a>[%i “code review!effectiveness of” %]. One study after another since the mid-1970s has proven that code review is the most cost-effective way to find bugs in software <span class="citation" data-cites="Cohen2010">(<a href="../bibliography/index.html#ref-Cohen2010" role="doc-biblioref">Cohen 2010</a>)</span>. It is also the most effective way to share knowledge between team members: if you read someone else’s code, you have a chance to learn all the things that you didn’t know to ask and they didn’t realize they should tell you.</p>
 <div>
 <blockquote>
 <p><strong>Do more eyes make for fewer bugs?</strong></p>
@@ -115,7 +115,7 @@ Code review isn’t just (or even primarily) about style: its real purpose is to
 <dd>
 Telling authors that something is wrong is helpful; telling them what they might do instead is more so.
 </dd>
-<dt>Don’t [%g feigning_surprise “feign surprise” %] or pass judgment.</dt>
+<dt>Don’t <a href="../glossary/index.html#feigning_surprise">feign surprise</a> or pass judgment.</dt>
 <dd>
 “Gosh, didn’t you know [some obscure fact]?” isn’t helpful; neither is, “Geez, why don’t you [some clever trick] here?”
 </dd>
