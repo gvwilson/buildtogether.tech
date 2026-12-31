@@ -127,7 +127,7 @@ comprehend parts of the code quite rapidly independent of style.  In
 particular…beacons and program plans play a large role in comprehension."  It
 also found that experienced developers are relatively unaffected by identifier
 style, so just to use consistent style in all examples.  Since most languages
-have style guides (e.g., [PEP8][pep8][%i "PEP8" "Python!PEP8 style
+have style guides (e.g., [PEP8](@pep8)[%i "PEP8" "Python!PEP8 style
 guide" %] for Python) and tools to check that code follows
 these guidelines.  In contrast, [%b Schankin2018 %] found that:
 

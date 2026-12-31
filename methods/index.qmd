@@ -1,6 +1,6 @@
 # Research Methods
 
-Back in 2016 [I tweeted][excel-tweet], "If anyone has data showing Excel[%i "Excel" %] is *more* error-prone than MATLAB[%i "MATLAB" %]/Python[%i "Python" %]/R[%i "R (programming
+Back in 2016 [I tweeted](@excel-tweet), "If anyone has data showing Excel[%i "Excel" %] is *more* error-prone than MATLAB[%i "MATLAB" %]/Python[%i "Python" %]/R[%i "R (programming
 language)" %] once you normalize for hours spent learning it, please
 post."  It was clear from the responses and from other discussion online that
 most programmers believe this, but I'm not really sure what "this" is:
@@ -102,7 +102,7 @@ does that difference skew the results?
 Quasi-experiments blend into the second major research approach, which uses
 statistics and machine learning to find patterns in whatever data the researcher
 can get her hands on. Doing this is called [%g data_mining "data mining" %][%i "data mining" %], and most studies of this kind make use of the wealth
-of information available online at sites like [GitHub]][github] and [Stack
+of information available online at sites like [GitHub]](@github) and [Stack
 Overflow][stack-overflow] or from millions of crash reports collected online
 [%b Glerum2009 %].  Data mining has produced many valuable insights, but
 has challenges of its own.  The largest of these is that people who work in the

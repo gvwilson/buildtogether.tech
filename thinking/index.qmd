@@ -247,7 +247,7 @@ significant.
    caption="Reducing germane load while increasing extraneous load."
 %]
 
-Cognitive load theory explains why tools like [Scratch][scratch][%i "Scratch" %] work so well: they reduce germane load by
+Cognitive load theory explains why tools like [Scratch](@scratch)[%i "Scratch" %] work so well: they reduce germane load by
 getting rid of the commas, curly braces, and other distractions so that learners
 can focus on mastering concepts like assignment and loops. It also explains why
 working with code written in a mix of styles is so painful: each minor

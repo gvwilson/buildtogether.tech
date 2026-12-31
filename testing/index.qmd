@@ -180,7 +180,7 @@ test runs is slow.  We can solve this by moving the database into memory. Most
 applications rely on an external database server, which is a long-lived process
 that manages data on disk. An alternative is an [%g embedded_database "embedded database" %][%i "embedded database!use in testing" %], in which the
 database manipulation code runs inside the user's application as a normal
-library; [SQLite][sqlite] is probably the best known of these.
+library; [SQLite](@sqlite) is probably the best known of these.
 
 The advantage of using an embedded database from a testing point of view is that
 it can be told to store data in memory, rather than on disk. This would be a
@@ -226,7 +226,7 @@ pressed, the back end will respond the right way. But how do we test that the
 browser will call the right function with the right parameters when the button
 is clicked?
 
-The answer is to use a tool like [Selenium][selenium] to automate the browser's
+The answer is to use a tool like [Selenium](@selenium) to automate the browser's
 actions[%i "browser
 automation!for testing" "unit test!browser automation" %]. Similar tools exist for desktop and mobile applications; all of
 them rely on the fact that the browser or the screen manager is just another

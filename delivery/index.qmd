@@ -221,7 +221,7 @@ use a static site generator[%i "static site generator" %]
 ([%x communicate %]) to turn them into a report. That solves the problem of
 multiple authors (Markdown is a text format, so diff and merge will work), and
 if you know a little CSS, you can make it look as pretty as you want. Diagrams
-and screenshots work well, and you can embed [MathML][mathml][%i "MathML" %] for equations if you need to.  The downside
+and screenshots work well, and you can embed [MathML](@mathml)[%i "MathML" %] for equations if you need to.  The downside
 is that you can't actually see what your document is going to look like until
 you compile it, and doing that breaks your flow[%i "flow" %].
 

@@ -149,7 +149,7 @@ pass, so the team can ensure that the software is always as good as its tests.
 
 ## Commit Messages
 
-A [DuckDuckGo][duckduckgo] search for "how to write a good commit message[%i "Git!commit
+A [DuckDuckGo](@duckduckgo) search for "how to write a good commit message[%i "Git!commit
 message" %]" turns up several thousand articles. Most are
 variations on the sample shown below; as with programming style
 ([%x research %]), the most important thing is being consistent rather than the

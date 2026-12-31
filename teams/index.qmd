@@ -126,8 +126,8 @@ importantly, how do you do this fairly?
 Some jobs have higher social
 status[%i "allocating work!effect of social status" %] than others, and what is or isn't considered important usually
 reflects racial and gender divides within society—so much so that sociologists
-use the phrase "[women's work][womens-work]" to describe the phenomenon. It is
-also known as "[quarterback syndrome][quarterback-syndrome]": two thirds of NFL
+use the phrase "[women's work](@womens-work)" to describe the phenomenon. It is
+also known as "[quarterback syndrome](@quarterback-syndrome)": two thirds of NFL
 players overall in the United States are Black, but only 17% of quarterbacks,
 which is the position on a team with the highest social status.
 

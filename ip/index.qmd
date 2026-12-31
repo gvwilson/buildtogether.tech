@@ -32,7 +32,7 @@ royalties?
 
 Who owns what is just one of the rights that societies recognize.  Others
 guaranteed by the
-[Universal Declaration of Human Rights][udhr][%i "Universal Declaration of Human Rights" "human rights" %]
+[Universal Declaration of Human Rights](@udhr)[%i "Universal Declaration of Human Rights" "human rights" %]
 include the right to say what you want, the right to live free from fear, and
 the right to be treated the same way as everyone else regardless of your race,
 sex, orientation, religion, or disability.  Most countries have signed this
@@ -133,8 +133,8 @@ possible, GitHub allows us to select one of several common software licenses
 when creating a repository.  Unfortunately, their list does not include common
 licenses for data or written works like papers and reports.
 
-The [Open Source Initiative][osi][%i "Open Source Initiative" %]
-maintains [a list][osi-license-list] of [%g open_license "open licenses" %][%i "software license!open" %], and [choosealicense.com][choose-license]
+The [Open Source Initiative](@osi)[%i "Open Source Initiative" %]
+maintains [a list](@osi-license-list) of [%g open_license "open licenses" %][%i "software license!open" %], and [choosealicense.com](@choose-license)
 will help us find a license that suits our needs.  In order to choose the right
 one, we need to understand the difference between two kinds of license.  The
 [%g mit_license "MIT License" %][%i "MIT License" "software license!MIT License" %] and its close sibling the [%g bsd_license "BSD License" %][%i "BSD License" "software license!BSD License" %] say that people can do whatever
@@ -147,7 +147,7 @@ share their own work on the same terms:
 > (via compiler) GPL-licensed code must also be made available under the GPL
 > along with build and install instructions.
 >
-> — [tl;dr][tldr-gpl]
+> — [tl;dr](@tldr-gpl)
 
 In other words, if someone modifies GPL-licensed software or incorporates it
 into their own project, and then distributes what they have created, they have

@@ -79,7 +79,7 @@ Learn how to run meetings.
     if you don't know how to run a meeting [%x important %].
 
 Celebrate when you can, grieve when you need to.
-:   [Burnout][thirdbit-burnout] is an occupational hazard for everyone trying to
+:   [Burnout](@thirdbit-burnout) is an occupational hazard for everyone trying to
     make meaningful change, in part because we get so used to doing things on
     our own at the start that we don't share the load even when there are people
     to share it with.  Not all of your allies will become your friends, but

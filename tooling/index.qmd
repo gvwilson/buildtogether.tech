@@ -51,8 +51,8 @@ Some languages are easier to learn[%i "programming language!ease of learning" %]
     different languages. They found that [%g curly_brace_language "curly-brace languages" %] like Java[%i "Java" %] and Perl[%i "Perl" %] were as hard for people
     to learn as a language with a randomly designed syntax. (They rolled
     *Dungeons & Dragons* dice to pick random names and characters for a made-up
-    language.) Other languages like [Ruby][ruby][%i "Ruby" %] and [Python][python][%i "Python" %] were significantly easier to learn, and
-    they are now building a language called [Quorum][quorum][%i "Quorum" %] by testing the usability of every
+    language.) Other languages like [Ruby](@ruby)[%i "Ruby" %] and [Python](@python)[%i "Python" %] were significantly easier to learn, and
+    they are now building a language called [Quorum](@quorum)[%i "Quorum" %] by testing the usability of every
     language feature.
 
 Static typing helps, but only a little.
@@ -92,17 +92,17 @@ how they depend on each other.  Package managers became popular out of necessity
 in the 1990s along with Linux: so many distributions were being updated so often
 that people needed tools to keep track of what they had.
 
-Some package managers, like [APT][apt][%i "APT" "package manager!APT" %]
-for Linux[%i "Linux" %] and [Homebrew][homebrew][%i "Homebrew" "package
+Some package managers, like [APT](@apt)[%i "APT" "package manager!APT" %]
+for Linux[%i "Linux" %] and [Homebrew](@homebrew)[%i "Homebrew" "package
 manager!Homebrew" %] for MacOS[%i "MacOS" %],
-can handle many languages. Others, like [pip][pip][%i "pip" "package
-manager!pip" %] for Python[%i "Python" %] and [NPM][npm][%i "NPM" "package manager!NPM" %] for JavaScript[%i "JavaScript" %], are language-specific. No matter which one you
+can handle many languages. Others, like [pip](@pip)[%i "pip" "package
+manager!pip" %] for Python[%i "Python" %] and [NPM](@npm)[%i "NPM" "package manager!NPM" %] for JavaScript[%i "JavaScript" %], are language-specific. No matter which one you
 use, the biggest challenge you'll face is finding the packages you need: at the
-time of writing, [this search][npm-xml-search] turns up over 700 XML parsers for
+time of writing, [this search](@npm-xml-search) turns up over 700 XML parsers for
 a JavaScript. To help narrow the search, NPM allows the results to be sorted by
 popularity, quality, and maintenance. This obviously creates a feedback
 loop—if NPM labels a package "more popular" then more people will find it,
-which raises its popularity score even further—but [NPMS][npms][%i "NPMS" "package
+which raises its popularity score even further—but [NPMS](@npms)[%i "NPMS" "package
 manager!package ratings" %] is open about how these scores are
 calculated, so package authors can find out what they need to do in order to
 improve their scores.
@@ -133,7 +133,7 @@ Keep an eye on security updates.
 <div class="callout" markdown="1">
 ### Docker
 
-[Docker][docker][%i "Docker" %] uses some clever tricks to run one
+[Docker](@docker)[%i "Docker" %] uses some clever tricks to run one
 operating system on top of another to create a
 [%g "virtual_machine" "virtual machine" %][%i "virtual machine" %]
 (VM) that is isolated from everything
@@ -192,7 +192,7 @@ in the 1980s.  They usually include these tools:
     ([%x testing %]), just as graphical interfaces for version control are usually
     built on top of the command-line tools.
 
-The most popular IDE today is probably [Microsoft Visual Studio Code][vs-code][%i "VS Code" "Microsoft Visual Studio
+The most popular IDE today is probably [Microsoft Visual Studio Code](@vs-code)[%i "VS Code" "Microsoft Visual Studio
 Code" "IDE!VS Code" %], often
 referred to simply as "VS Code".  Along with all the tools above, it has
 hundreds of [%g plugin "plugins" %][%i "plugin!for IDE" %] of varying
@@ -245,7 +245,7 @@ productive. Some aren't part of the standard undergraduate curriculum yet, even
 though good developers have been relying on them for a decade or more. Others
 may be touched on, but only briefly, so a quick recap won't hurt.
 
-The first is a [%g doc_generator "documentation generator" %][%i "documentation generator" %] like [JSDoc][jsdoc][%i "JSDoc" "documentation
+The first is a [%g doc_generator "documentation generator" %][%i "documentation generator" %] like [JSDoc](@jsdoc)[%i "JSDoc" "documentation
 generator!JSDoc" %]. This is a compiler of a sort, but
 instead of translating source code into something executable, it extracts
 information from specially-formatted comments and strings, and turns it into
@@ -280,7 +280,7 @@ A lot of open source projects and commercial products began with one programmer
 solving a problem for themselves and then discovering that other people found it
 useful as well. [Grand
 Perspective][grand-perspective][%i "Grand Perspective" %] displays a tree map to show what's using
-disk space on a Mac; [Carnac][carnac][%i "Carnac" %] shows what special
+disk space on a Mac; [Carnac](@carnac)[%i "Carnac" %] shows what special
 keys you're pressing on Windows so that if you're doing a demo, people can see
 the keyboard shortcuts you're using, and so on.  Building one small thing well
 is a lot more useful, and a lot more likely to be used, than building half of
@@ -291,8 +291,8 @@ something larger.
 ## Modeling
 
 If you want to go one big step further, you can start using modeling tools like
-[Alloy][alloy][%i "Alloy" "modeling tools!Alloy" %]
-[%b Jackson2016 %] and [TLA+][tla-plus][%i "TLA+" "modeling tools!TLA+" %] [%b Wayne2018 %].
+[Alloy](@alloy)[%i "Alloy" "modeling tools!Alloy" %]
+[%b Jackson2016 %] and [TLA+](@tla-plus)[%i "TLA+" "modeling tools!TLA+" %] [%b Wayne2018 %].
 Instead of analyzing source code,
 you use these tools to build and analyze a [%g model "model" %] of what the code is supposed to do
 so that you can look for flaws in your algorithms.
@@ -302,7 +302,7 @@ structures; TLA+ is designed to help you reason about sequences of concurrent
 actions, such as the different ways microservices can exchange messages. Both of
 them can find counter-examples, i.e., situations that break the rules you have
 described, but both have interfaces that make Git look simple.
-[These][gritter-alloy] [articles][gritter-tla-plus] give an idea of what they
+[These](@gritter-alloy) [articles](@gritter-tla-plus) give an idea of what they
 can do; you probably won't have time to learn them along the way while working
 on a project, but if your school offers a course devoted to them, it will
 probably change your view of programming just as much as it changed mine.

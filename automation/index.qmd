@@ -15,7 +15,7 @@ stretched thin.
 The foundation for almost all automation in software development is a
 [%g build_manager "build manager" %][%i "build manager" %]—a tool that will
 transform what you've typed into what you want to deliver. The origin build
-manager is [Make][make][%i "Make" "build manager!Make" %], which was
+manager is [Make](@make)[%i "Make" "build manager!Make" %], which was
 invented in 1975 by a summer intern at Bell Labs to compile programs in which
 some modules depended on others. To use it, you create a Makefile that specifies
 the dependencies between the files in your project and the commands needed to
@@ -50,7 +50,7 @@ Thinking of it as a "configuration" file is a mistake: you *have* to approach bu
 
 The current generation of build managers dispense with custom configuration file
 syntax, but most still don't have debuggers. The `package.json` file used by
-[Node.js][nodejs] serves as both a [%g package_manifest "package manifest" %][%i "package manifest" "Node.js!package.json file" %] and a build
+[Node.js](@nodejs) serves as both a [%g package_manifest "package manifest" %][%i "package manifest" "Node.js!package.json file" %] and a build
 file—as the example below shows, some of its entries describe the package or
 its dependencies, while others store commands that can be re-run by typing
 things like `npm run test`:
@@ -62,8 +62,8 @@ things like `npm run test`:
 to express dependencies between tasks, i.e., there's no way to say, "A depends
 on B which depends on C".
 
-[Snakemake][snakemake][%i "build manager!Snakemake" "Snakemake" %] and
-[Rake][rake][%i "build manager!Rake" "Rake" %] take the idea of "build
+[Snakemake](@snakemake)[%i "build manager!Snakemake" "Snakemake" %] and
+[Rake](@rake)[%i "build manager!Rake" "Rake" %] take the idea of "build
 file as data structure" one step further. Their users describe dependencies as
 small Python or Ruby programs respectively, making use of an extensive support
 library that handles dependencies, invokes appropriate compilers, and so on.
@@ -77,7 +77,7 @@ using" %]:
 
 Pick something that plays nicely with your other tools.
 :   For example, most Java editors and IDEs integrate with a build tool called
-    [Ant][ant][%i "build manager!Ant" "Ant" "Java!build manager" %],
+    [Ant](@ant)[%i "build manager!Ant" "Ant" "Java!build manager" %],
     which means they can jump directly to compilation errors when they occur.
 
 Be very cautious about adding dependencies.
@@ -127,11 +127,11 @@ is something that runs a [%g style_checker "style checker" %][%i "style checker"
 (Style checkers are often called [%g linter "linters" %][%i "linter" %]
 because an early one called `lint` looked for problems in C programs.)  Some of
 these rules are as simple as "no method can be longer than 100 lines" or "class
-names must be written in CamelCase".  Modern tools like [ESLint][eslint][%i "style
+names must be written in CamelCase".  Modern tools like [ESLint](@eslint)[%i "style
 checker!ESLint" "ESLint" %] for JavaScript[%i "JavaScript!style
-checker" %], [Checkstyle][checkstyle][%i "Checkstyle" "style
+checker" %], [Checkstyle](@checkstyle)[%i "Checkstyle" "style
 checker!Checkstyle" %] for Java[%i "Java!style
-checker" %], or [Black][black][%i "style checker!Black" "Black" %] for Python[%i "Python!style checker" %]
+checker" %], or [Black](@black)[%i "style checker!Black" "Black" %] for Python[%i "Python!style checker" %]
 can do a lot more: they can find code that is never called, parameters that are
 never used, duplicated code that could be refactored, and a lot more.  Code
 reviews are much more straightforward when the code you're looking at is
@@ -147,7 +147,7 @@ definitions in code helps programmers understand software as well.
 
 ## Continuous Integration
 
-Build tools will do a lot more for you if you adopt some kind of [%g ci "continuous integration" %][%i "continuous integration" %] system such as [Travis CI][travis-ci][%i "Travis CI" "continuous integration!Travis CI" %] or
+Build tools will do a lot more for you if you adopt some kind of [%g ci "continuous integration" %][%i "continuous integration" %] system such as [Travis CI](@travis-ci)[%i "Travis CI" "continuous integration!Travis CI" %] or
 [GitHub
 Actions][github-actions][%i "GitHub Actions" "continuous integration!GitHub Actions" %].  These can be set up to run either at regular
 intervals (e.g., every hour or at three a.m.), or every time someone checks into

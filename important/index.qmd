@@ -283,7 +283,7 @@ anything that requires more time is deferred to a discussion meeting
 <div class="callout" markdown="1">
 ### Are you a blowfish or a clam?
 
-[NOAA's guide][noaa-disruptive] to dealing with disruptive behaviors
+[NOAA's guide](@noaa-disruptive) to dealing with disruptive behaviors
 has useful labels and even more useful advice
 for handling people who may send meetings off course.
 </div>
@@ -455,7 +455,7 @@ so that the moderator can group related questions together.
 
 ## Making Decisions
 
-The first release of GitHub's [Minimum Viable Governance][github-mvg] guidelines
+The first release of GitHub's [Minimum Viable Governance](@github-mvg) guidelines
 included this:
 
 > **2.1. Consensus-Based Decision Making**
@@ -570,7 +570,7 @@ people of different heights need different desks and seating to be comfortable,
 there is still a lot of stigma[%i "neurodivergence (stigma associated with)" %]
 associated with differences in mental function,
 which are often classified according to
-[how inconvenient they are to other people][adhd-thread].
+[how inconvenient they are to other people](@adhd-thread).
 One example is how tests for
 [%g "adhd" "attention-deficit/hyperactivity disorder" %][%i "ADHD" %]
 (ADHD) are phrased.

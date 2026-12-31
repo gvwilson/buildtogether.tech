@@ -38,7 +38,7 @@ avoid making it necessary.
 An internal study at Facebook in 2021 found that [just over 100 people were the
 source of almost half of harmful disinformation about COVID-19
 vaccination][wapost-facebook-vaccine]. Similarly, one of the designers of the
-game *Ultima Online* [reported][ultima-online-players], "…we asked players what
+game *Ultima Online* [reported](@ultima-online-players), "…we asked players what
 percentage of the player base were degenerate player killers.  Players responded
 with 10%.  The metrics told us the answer was closer to 0.1%." These findings
 and many others tell us that a small number of
@@ -173,8 +173,8 @@ becomes more personal and heated?
     don't call someone stupid when what we really mean is that they're racist or
     homophobic.
 
-[Captain Awkward][captain-awkward] has useful advice for discussions like these,
-and [Charles' Rules of Argument][charles-rules] are very useful online.
+[Captain Awkward](@captain-awkward) has useful advice for discussions like these,
+and [Charles' Rules of Argument](@charles-rules) are very useful online.
 
 Sometimes, though, it isn't just one person on the team who's a problem.
 Sometimes, the whole team is dysfunctional. In the mid-1990s, for example, I

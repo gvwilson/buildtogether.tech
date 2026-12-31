@@ -233,7 +233,7 @@ Symbolic execution.
 
 [%inc find_longest.py %]
 
-Most [program repair tools][program-repair] are still research prototypes, but
+Most [program repair tools](@program-repair) are still research prototypes, but
 one particularly interesting use case is repairing student programs as a way of
 giving feedback on assignments [%b Hu2019 %].  If you are looking for an
 ambitious course project that might lead to graduate research, this is a good
@@ -253,7 +253,7 @@ The tools described above will make you more productive, but sooner or later
 you're going to have to track a bug down yourself.
 A [%g symbolic_debugger "symbolic debugger" %][%i "debugging!symbolic debugger" "symbolic debugger" %]
 is a program that allows you to
-control and inspect the execution of another program. Some, like [GDB][gdb], are
+control and inspect the execution of another program. Some, like [GDB](@gdb), are
 standalone programs; others are built into IDEs, but they all have the same
 basic capabilities.  (Depending on the language you're using, you may have to
 compile or run your program with specific options to make it debuggable.)
@@ -296,7 +296,7 @@ debugging" %] library to give yourself more control.
 Over the years I've been surprised by how few programmers know how to use a
 debugger [%b Beller2018 %]. The reason can't be the five or ten minutes it
 takes to learn how to use one—that pays for itself almost immediately.  The
-best explanation I've been able to come up with relates to [Goodhart's Law][goodhart-law][%i "Goodhart's
+best explanation I've been able to come up with relates to [Goodhart's Law](@goodhart-law)[%i "Goodhart's
 Law" %], which says that as soon as you use
 some measure to evaluate people it ceases to be a good measure because people
 will start to game the system.

@@ -59,8 +59,8 @@ design come from the tools programmers use in their own work.
 [%b Kernighan1979 Kernighan1981 Kernighan1983 %] introduced the Unix
 philosophy to an entire generation of programmers;
 [%b Brown2011 Brown2012 Brown2016 %] and [Mary Rose
-Cook][cook-mary-rose]'s [Gitlet][gitlet] take this approach as well.  There is
-also *[Software Design by Example][stjs]*, which was developed in tandem with
+Cook][cook-mary-rose]'s [Gitlet](@gitlet) take this approach as well.  There is
+also *[Software Design by Example](@stjs)*, which was developed in tandem with
 this material and can be used as a starting point for many different class
 projects.
 
@@ -161,7 +161,7 @@ it. Unlike blueprints in architecture or flow diagrams in chemical engineering,
 UML doesn't actually seem to help practitioners very much
 [%b Petre2013 %].
 
-If you have to use UML because it's a course requirement, [PlantUML][plantuml]
+If you have to use UML because it's a course requirement, [PlantUML](@plantuml)
 will convert specially-formatted text into diagrams for you, and the former are
 much easier for version control systems to work with.  In my opinion, though,
 you'll get more out of investing time in the modeling tools described at the end
@@ -336,7 +336,7 @@ Post-conditions can only be made stronger[%i "post-condition!strengthening" %].
     function's output will be able to handle everything the new version gives
     it.
 
-A programming language called [Eiffel][eiffel][%i "Eiffel" %]
+A programming language called [Eiffel](@eiffel)[%i "Eiffel" %]
 demonstrated how powerful design by contract can be. Most other languages don't
 support it directly; we can emulate it by putting assertions at the start and
 end of our functions and methods, but there's no guarantee they'll be checked or
@@ -361,7 +361,7 @@ from the UK Home Office][uk-home-office-a11y]. Each one lays out a few simple
 do's and don'ts that will help make your software accessible to people who are
 neurodivergent, use screen readers, are dyslexic, have physical or motor
 challenges, or are hard of hearing. You can also use tools like
-[WebAIM WAVE][wave][%i "accessibility!WebAIM WAVE" "WebAIM WAVE" %] to
+[WebAIM WAVE](@wave)[%i "accessibility!WebAIM WAVE" "WebAIM WAVE" %] to
 check for common problems, most of which are easy to fix. It only takes a few
 minutes, it's the compassionate thing to do, and almost every change you make
 will also make the software easier to test and maintain.
@@ -407,8 +407,8 @@ A programming interface.
 
 The last of these is what we mean by saying that something is [%g scriptable "scriptable" %][%i "scriptability" "software design!scriptability" %].  One of the things that made Microsoft
 Office so popular was users' ability to write scripts for Word, Excel, and other
-tools in [Visual Basic][visual-basic][%i "Visual Basic" %].  Today,
-many games include a scripting language like [Lua][lua][%i "Lua" %] so
+tools in [Visual Basic](@visual-basic)[%i "Visual Basic" %].  Today,
+many games include a scripting language like [Lua](@lua)[%i "Lua" %] so
 that users can write modifications right then and there.  Scripting is
 particularly helpful when you want to test a user interface, since it allows you
 to write short programs that trigger events like "click this button" or "enter

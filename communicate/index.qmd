@@ -46,7 +46,7 @@ final report.
 Of course, a issue tracker is only as useful as what you put into it.  If you're
 describing a bug in a large application, you should include enough information
 to allow someone to reproduce the problem. This is why industrial-strength
-systems like [Jira][jira][%i "Jira (issue tracker)" "issue
+systems like [Jira](@jira)[%i "Jira (issue tracker)" "issue
 tracker!Jira" %] can have a couple of dozen fields[%i "issue!fields" %] for each issue, including:
 
 -   what version of the software you were using;
@@ -247,7 +247,7 @@ allows the project's members to see changes scroll by in their usual blog
 reader, which is a handy way to keep track of what their teammates are doing.
 
 If you are going to create a blog, use a [%g static_site_generator "static site generator" %][%i "static site generator" %] to format and publish
-content consistently.  On GitHub, for example, you can create a site with [GitHub Pages][ghp][%i "GitHub Pages" %] using a tool called [Jekyll][jekyll][%i "Jekyll" "static site generator!Jekyll" %]; lots of
+content consistently.  On GitHub, for example, you can create a site with [GitHub Pages](@ghp)[%i "GitHub Pages" %] using a tool called [Jekyll](@jekyll)[%i "Jekyll" "static site generator!Jekyll" %]; lots of
 different themes are available, and there are many good tutorials online.
 
 <div class="callout" markdown="1">
@@ -295,9 +295,9 @@ know][evans-manager], all of which apply to student teams:
 1.  How compensation/promotions work at the company.  (For students, this one
     translates to, "How grading actually works.")
 
-[Jacob Kaplan-Moss][kaplan-moss-jacob][%i "Kaplan-Moss, Jacob" %] has a
-similar guide to [giving a status update to executives][kaplan-moss-executives],
-and [Ask a Manager][ask-a-manager] is full of good advice and discussion as
+[Jacob Kaplan-Moss](@kaplan-moss-jacob)[%i "Kaplan-Moss, Jacob" %] has a
+similar guide to [giving a status update to executives](@kaplan-moss-executives),
+and [Ask a Manager](@ask-a-manager) is full of good advice and discussion as
 well. If you follow those guidelines, you get briefs like this:
 
 > Project X is running smoothly. We're making steady progress: we've delivered a
@@ -415,7 +415,7 @@ Creating and maintaining an FAQ is a lot of work, and unless the community is
 large and active, a lot of that effort may turn out to be wasted, because it's
 hard for the authors or maintainers of a piece of software to anticipate what
 newcomers will be mystified by.  A better approach is to leverage sites like
-[Stack Overflow][stack-overflow][%i "Stack Overflow" %], which is where
+[Stack Overflow](@stack-overflow)[%i "Stack Overflow" %], which is where
 most programmers are going to look for answers anyway.
 
 The Stack Overflow guide to [asking a good

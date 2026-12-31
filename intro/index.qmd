@@ -45,7 +45,7 @@ We have included other material as well,
 since there is a lot of variation between project courses
 and even more between the people doing them.
 Throughout,
-we are guided by a modified version of [Dobzhansky's Rule][dobzhansky]:
+we are guided by a modified version of [Dobzhansky's Rule](@dobzhansky):
 
 > Nothing in software engineering makes sense except in the light of psychology.
 
@@ -59,7 +59,7 @@ which means projects will be more successful if we take motivation into account.
 ## Audience
 
 Every lesson should be written with specific learners in mind.
-These [personas][t3-personas][%i "learner persona" %] describe ours:
+These [personas](@t3-personas)[%i "learner persona" %] describe ours:
 
 -   Yanina is in the third year of a computer science degree.
     She worked on several volunteer projects in high school and through her mosque,
@@ -98,9 +98,9 @@ Like these personas, readers should:
 
 -   Know how to create directories, delete files, and find things with the Unix shell.
 
--   Have used [Git][git] on individual projects.
+-   Have used [Git](@git) on individual projects.
 
-This book can be read on its own or as a companion to *[Software Design by Example][stjs]*,
+This book can be read on its own or as a companion to *[Software Design by Example](@stjs)*,
 which teaches the basics of software design
 by showing you how to build the tools you program with.
 If you are looking for a project to do in a course,
@@ -109,9 +109,9 @@ adding a tool to those covered there would be fun as well as educational.
 ## Using and Contributing
 
 All of the written material on this site is made available
-under the [Creative Commons - Attribution - NonCommercial 4.0 International license][cc-by-nc]
+under the [Creative Commons - Attribution - NonCommercial 4.0 International license](@cc-by-nc)
 (CC-BY-NC-4.0),
-while the software is made available under the [Hippocratic License][hippocratic-license].
+while the software is made available under the [Hippocratic License](@hippocratic-license).
 The first allows you to use and remix this material for non-commercial purposes,
 as-is or in adapted form,
 provided you cite its original source;
@@ -123,7 +123,7 @@ If you would like to improve what we have or add new material,
 please see the Code of Conduct in [%x conduct %]
 and the contributor guidelines in [%x contrib %].
 If you have questions or would like to chat about using this material in a course,
-please file an issue in [this site's GitHub repository][bst-repo] or [send us email][email].
+please file an issue in [this site's GitHub repository](@bst-repo) or [send us email](@email).
 
 ## Acknowledgments
 
@@ -137,9 +137,9 @@ Any errors, omissions, or misunderstandings that remain are entirely our fault.
 
 Some of this material originally appeared in 
 [%b Sholler2019 Wilson2019 Irving2021 Smalls2021 %];
-I'm grateful to [Taylor & Francis][taylor-francis][%i "Taylor & Francis" %],
-[PLoS][plos][%i "PLoS" %],
+I'm grateful to [Taylor & Francis](@taylor-francis)[%i "Taylor & Francis" %],
+[PLoS](@plos)[%i "PLoS" %],
 and my co-authors for making available under open licenses.
-I would also like to thank David Graf[%i "Graf, David" %] for [doi2bib][doi2bib][%i "doi2bib" %]
-and Alexandra Elbakyan[%i "Elbakyan, Alexander" %] for [Sci-Hub][sci-hub][%i "Sci-Hub" %]:
+I would also like to thank David Graf[%i "Graf, David" %] for [doi2bib](@doi2bib)[%i "doi2bib" %]
+and Alexandra Elbakyan[%i "Elbakyan, Alexander" %] for [Sci-Hub](@sci-hub)[%i "Sci-Hub" %]:
 this book would have been much harder to write without their idealism and hard work.
