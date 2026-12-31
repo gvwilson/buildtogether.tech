@@ -1,4 +1,4 @@
-# Wrapping Up
+# Wrapping Up {#sec-delivery}
 
 In most courses you never have to work on an assignment again once you submit
 it.  Most project courses are different:
@@ -24,7 +24,7 @@ At a minimum, your finished project should have:
 
 1.  An architectural overview, including a block diagram of the major components
     and a walkthrough of how it behaves.  (I prefer the use-case maps<!-- "use-case
-    map" --> introduced in [%x design %] for this.)
+    map" --> introduced in @sec-design for this.)
 
 1.  An installation guide.
 
@@ -35,7 +35,7 @@ At a minimum, your finished project should have:
 
 Another possible deliverable is a package<!-- "package!as course
 deliverable" --> that other people can download and install
-([%x design %]). It isn't an either/or choice: every good package has a home page,
+(@sec-design). It isn't an either/or choice: every good package has a home page,
 installation instructions, and so on.
 
 <div class="callout" markdown="1">
@@ -155,10 +155,10 @@ An introduction that orients the reader.
 
 A summary of what was accomplished.
 :   This should not just summarize the analysis & estimation
-    ([%x process %]), although that's a good place to start. Instead, it should
+    (@sec-process), although that's a good place to start. Instead, it should
     describe the system's architecture, any features of its data formats, class
     structure, or UI that won't immediately make sense to a knowledgeable
-    observer, and so on ([%x "design" %]). As with the introduction, the
+    observer, and so on (@sec-design). As with the introduction, the
     target audience is the next team to work on the project.
 
 A summary of the current state of the project.
@@ -172,8 +172,8 @@ An evaluation of the project.
     never do again?  Don't bother including generic statements about the
     importance of version control; instead, conduct a proper post mortem (as
     described below) and present as honest a summary of its findings as
-    possible.  (The checklists in [%x eval-project %] and
-    [%x eval-personal %] may be useful starting points.)
+    possible.  (The checklists in @sec-eval-project and
+    @sec-eval-personal may be useful starting points.)
 
 References.
 :   Include books, papers, and links the team found helpful so that whoever
@@ -218,7 +218,7 @@ as much as they help:
 
 For these reasons, most teams format their reports as a set of Markdown<!-- "Markdown!for final report" --> pages under version control and
 use a static site generator<!-- "static site generator" -->
-([%x communicate %]) to turn them into a report. That solves the problem of
+(@sec-communicate) to turn them into a report. That solves the problem of
 multiple authors (Markdown is a text format, so diff and merge will work), and
 if you know a little CSS, you can make it look as pretty as you want. Diagrams
 and screenshots work well, and you can embed [MathML](@mathml)<!-- "MathML" --> for equations if you need to.  The downside
@@ -248,7 +248,7 @@ by giving everyone a chance to reflect on what they've just accomplished. It is
 *not* to shame people, but it can be hard to critique someone's work without
 them taking it personally, so post mortems add a few extra rules to the ones
 introduced for meetings<!-- "meetings!extra rules for post mortems" -->
-in [%x important %]:
+in @sec-important:
 
 Get a moderator who wasn't part of the project.
 :   Someone who doesn't have a stake in the project should run the meeting.

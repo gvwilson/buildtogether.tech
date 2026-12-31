@@ -1,7 +1,7 @@
-# Fair Play
+# Fair Play {#sec-fairness}
 
 This book is about course projects, which are often designed to prepare you for
-real jobs ([%x starting %]).  Since the transition from being a student to
+real jobs (@sec-starting).  Since the transition from being a student to
 working full time is one of the most important in your career, this chapter
 looks at the hiring process<!-- "hiring process" --> and what happens
 afterward.
@@ -104,7 +104,7 @@ Post a public description of the hiring process.
 Use blinded screening.
 :   Everyone has {{<g implicit_bias "implicit biases" >}}<!-- "implicit bias" -->, and many of the rules scientists follow when running
     experiments are designed to prevent their biases contaminating their results
-    ([%x research %]).  The same is true of hiring, and so is the
+    (@sec-research).  The same is true of hiring, and so is the
     solution. For example, my first-round interview with Automattic was done
     over Slack so that my appearance, my accent, or the fact that I sometimes
     need a couple of moments to collect my thoughts wouldn't bias the
@@ -171,13 +171,13 @@ Share data on how well the company has been doing recently.
     that data or won't share it, you've just learned something.
 
 Have an org chart<!-- "org chart!importance of" -->.
-:   As we said in [%x important %], every organization has a power
+:   As we said in @sec-important, every organization has a power
     structure: the only question is whether it's public and accountable, or
     whether the organization runs on who you know and how willing people are to
     barge in on strangers.
 
 Have written criteria for performance reviews<!-- "performance review!importance of written criteria for" -->.
-:   The ones shown in [%x eval-personal %] are a good model, and these
+:   The ones shown in @sec-eval-personal are a good model, and these
     *are* something a company can share before hiring you. If a company doesn't
     have criteria, or if performance reviews are only done when an employee asks
     for one, the system is once again biased toward extroverts and the
@@ -217,7 +217,7 @@ of my humanity and right to exist."
 Another reason to care about these issues is that discussion of fair play stops
 being theoretical as soon as we talk about your rights as an employee.  Until
 recently there has been less discussion of this in tech than of intellectual
-property rights ([%x ip %]), but in the wake of incidents like [Google's
+property rights (@sec-ip), but in the wake of incidents like [Google's
 decision to fire the AI researcher Timnit Gebru][gebru-firing], programmers are
 belatedly realizing that the industry they have created will treat them just as
 callously as it treats everyone else.
@@ -271,7 +271,7 @@ Other reviewers have pointed out that telling people they should support fair
 play because it will benefit *them* implies that they would have no reason to do
 so if it didn't.  The idea that people should only act out of self-interest is
 also political, and one I strongly disagree with.  However, people like Brad
-(whom we met in [%x intro %]) have been conditioned to believe that
+(whom we met in @sec-intro) have been conditioned to believe that
 being cynical is the same thing as being smart; I have found out the hard way
 that if I say, "Do the right thing because it's the right thing," the people
 whose behavior most needs to change won't listen.
@@ -290,7 +290,7 @@ defuse situations and defend people who are being attacked.
 <div class="callout" markdown="1">
 ### Not acting is a choice as well
 
-[%x rules-newcomers %] said that an organization's culture is defined by
+@sec-rules-newcomers said that an organization's culture is defined by
 the worst behavior it tolerates [@Gruenert2015]; I believe that who we
 are as individuals is defined in the same way.
 </div>
@@ -307,7 +307,7 @@ was showing people how to intervene, since this made them more likely to do so
 (in the same way that having some first aid training makes you more likely to
 take action in a crisis).  An example of this kind of training is the guidelines
 in [@Aurora2018] for responding to Code of Conduct violations<!-- "Code of Conduct!responding
-to violations" --> ([%x starting %]). On a
+to violations" --> (@sec-starting). On a
 smaller scale, your instructor can have you work through scenarios like this one
 with your teammates and the rest of your class:
 
@@ -459,7 +459,7 @@ report on one of these books for part of your project grade:
 
 The first and biggest mistake many programmers make is building the wrong thing;
 I hope this book and the ones listed above will help you avoid that trap.
-[%x reading %] lists other books that aren't as specific to tech but which helped
+@sec-reading lists other books that aren't as specific to tech but which helped
 me understand the world our programs are used in.  Since you probably differ
 from me in age, geography, and other significant respects, you may find others
 that help you more.  No matter what, the most compassionate thing you can do is
@@ -473,7 +473,7 @@ It's time for a confession.  This chapter is the reason I wrote this book.
 After the 2016 election in the United States, I organized a group of people to
 write a guide for programmers to stuff that actually matters—the stuff that's
 in this chapter.  That project fizzled out, in part because someone like Brad
-([%x intro %]) wouldn't read something that said, "Programmers are
+(@sec-intro) wouldn't read something that said, "Programmers are
 doing harm and maybe you're part of the problem."
 [@Bullock2021;@Cohen2021;@Ferreira2021;@Gordon2021;@Prioleau2021;@Rankin2021]
 are a sign that these bigger issues might finally be added to the curriculum,

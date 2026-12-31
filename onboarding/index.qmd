@@ -1,4 +1,4 @@
-# Onboarding Checklist
+# Onboarding Checklist {#sec-onboarding}
 
 This onboarding checklist<!-- "onboarding checklist" --> was
 [shared](@pryce-onboarding) by [Nat Pryce](@pryce-nat), and is a checklist of

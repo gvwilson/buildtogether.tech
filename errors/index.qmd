@@ -1,4 +1,4 @@
-# Error Handling
+# Error Handling {#sec-errors}
 
 > When Mister Safety Catch Is Not On, Mister Crossbow Is Not Your Friend.
 >
@@ -6,7 +6,7 @@
 
 We are imperfect people living in an imperfect world.  People will misunderstand
 how to use our programs, and even if we test thoroughly as described in
-[%x testing %], those programs will probably still contain bugs.  We should
+@sec-testing, those programs will probably still contain bugs.  We should
 therefore plan from the start to detect and handle errors.
 
 ## Handling Errors
@@ -254,7 +254,7 @@ some idea of what it was doing beforehand.
 <div class="callout" markdown="1">
 ### Logging for security
 
-One of the recommendations in [%x security %] was to log actions<!-- "logging!for
+One of the recommendations in @sec-security was to log actions<!-- "logging!for
 security" --> to help you find suspicious activity.  When you do
 this, make sure the log records who, what, and when; in particular, make sure
 you have a record of every time permissions were changed or new accounts were

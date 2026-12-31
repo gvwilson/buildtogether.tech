@@ -1,3 +1,3 @@
-# Code of Conduct
+# Code of Conduct {#sec-conduct}
 
 {{< inc-noh1 CODE_OF_CONDUCT.md >}}

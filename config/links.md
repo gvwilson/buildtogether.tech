@@ -18,7 +18,7 @@
 [block-party]: https://www.blockpartyapp.com/
 [brown-neil]: https://twistedsquare.com/
 [bs4]: https://pypi.org/project/beautifulsoup4/
-[bst-repo]: https://github.com/gvwilson/buildtogether.tech/
+[btt-repo]: https://github.com/gvwilson/buildtogether.tech/
 [burns-privacy-quote]: https://webdevlaw.uk/2021/03/21/privacy-curriculum-developers/
 [buzzfeed-datacamp]: http://third-bit.com/2019/04/22/datacamp-clarifications/
 [captain-awkward]: https://www.buzzfeednews.com/article/daveyalba/datacamp-sexual-harassment-metoo-tech-startup

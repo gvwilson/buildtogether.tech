@@ -3,7 +3,7 @@ nocite: |
   @*
 ---
 
-# Bibliography
+# Bibliography {#sec-bibliography}
 
 ::: {#refs}
 :::

@@ -1,4 +1,4 @@
-# Introduction
+# Introduction {#sec-intro}
 
 If you are an undergraduate embarking on a team software project,
 this book will give you the tools you need to succeed.
@@ -117,18 +117,18 @@ as-is or in adapted form,
 provided you cite its original source;
 the second allows you to use and remix the software on this site
 provided you do not violate international agreements governing human rights.
-Please see [%x license %] for details.
+Please see @sec-license for details.
 
 If you would like to improve what we have or add new material,
-please see the Code of Conduct in [%x conduct %]
-and the contributor guidelines in [%x contrib %].
+please see the Code of Conduct in @sec-conduct
+and the contributor guidelines in @sec-contributing.
 If you have questions or would like to chat about using this material in a course,
-please file an issue in [this site's GitHub repository](@bst-repo) or [send us email](@email).
+please file an issue in [this site's GitHub repository](@btt-repo) or [send us email](@email).
 
 ## Acknowledgments
 
-I have tried to base recommendations on empirical software engineering research ([%x research %])
-and on the science of teaching and learning ([%x thinking %]).
+I have tried to base recommendations on empirical software engineering research (@sec-research)
+and on the science of teaching and learning (@sec-thinking).
 Where those don't have answers,
 I have drawn on the experience of the students and programmers mentioned below.
 Any errors, omissions, or misunderstandings that remain are entirely our fault.

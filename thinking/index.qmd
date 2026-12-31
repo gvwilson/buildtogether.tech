@@ -1,4 +1,4 @@
-# Thinking
+# Thinking {#sec-thinking}
 
 We know as much about teaching and learning as we do about public health. The
 problem is, while university professors are experts in their own fields, many of
@@ -68,7 +68,7 @@ otherwise using language. It's bullshit: while lots of companies make and sell
 materials based on this myth, no one has ever shown that tuning what or how we
 teach to match people's preferences has any impact on outcomes
 [@DeBruyckere2015]. Like Myers-Briggs personality types<!-- "Myers-Briggs Type
-Indicator" --> ([%x fairness %]),
+Indicator" --> (@sec-fairness),
 learning styles belong with healing crystals and astrology.
 
 </div>
@@ -393,7 +393,7 @@ Self-efficacy<!-- "self-efficacy" "motivation!self-efficacy" -->.
 Utility.
 :   Students will learn more if they think the material is useful, but it has to
     be useful to *them*.  One reason to create learner
-    personas<!-- "learner persona" --> like the ones in [%x intro %] is to remind
+    personas<!-- "learner persona" --> like the ones in @sec-intro is to remind
     instructors of the second rule of teaching: "You are not your learners."
     (The first is, "Be kind.")
 

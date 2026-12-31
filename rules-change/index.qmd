@@ -1,4 +1,4 @@
-# How to Change the World
+# How to Change the World {#sec-rules-change}
 
 Tech gurus like Musk, Bezos, and Zuckerberg don't actually want to
 change the world: they just want to own more of it
@@ -76,7 +76,7 @@ Collect data but tell stories.
 
 Learn how to run meetings.
 :   You don't have to be a great public speaker, but you won't accomplish much
-    if you don't know how to run a meeting [%x important %].
+    if you don't know how to run a meeting @sec-important.
 
 Celebrate when you can, grieve when you need to.
 :   [Burnout](@thirdbit-burnout) is an occupational hazard for everyone trying to

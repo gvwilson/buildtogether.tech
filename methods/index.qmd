@@ -1,4 +1,4 @@
-# Research Methods
+# Research Methods {#sec-methods}
 
 Back in 2016 [I tweeted](@excel-tweet), "If anyone has data showing Excel<!-- "Excel" --> is *more* error-prone than MATLAB<!-- "MATLAB" -->/Python<!-- "Python" -->/R<!-- "R (programming
 language)" --> once you normalize for hours spent learning it, please
@@ -121,7 +121,7 @@ One reason for this is that the web ranges from unwelcoming to actively hostile
 for people from under-represented groups [@Ford2016;@May2019].
 Unfortunately, in-person workplaces are often no better: many are filled with
 small signs that make many people feel out of place [@Cheryan2009].
-[%x fairness %] takes a closer look at these issues.
+@sec-fairness takes a closer look at these issues.
 
 <div class="callout" markdown="1">
 ### A cautionary tale
@@ -206,6 +206,6 @@ view<!-- "humanist tradition in computing" --> is just as important, though not 
 humanities and social sciences to explore questions like, "Who does this help?",
 "Who does this hurt?", and, "Who decides?"  Just as the most interesting
 software engineering research these days is look at how the way we think
-interacts with the way we program ([%x research %]), the most interesting
+interacts with the way we program (@sec-research), the most interesting
 thinking about computing as a whole is coming from people who have outgrown the
 "Wernher von Braun" mentality of Lehrer's song.

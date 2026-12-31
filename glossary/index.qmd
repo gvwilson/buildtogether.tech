@@ -1,4 +1,4 @@
-# Glossary
+# Glossary {#sec-glossary}
 
 <span id="90_9_1_rule">90-9-1 rule</span>
 :   90% of people will watch, 9% will speak up, and 1% will actually do things.

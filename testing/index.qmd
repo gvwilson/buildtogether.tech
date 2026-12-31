@@ -1,4 +1,4 @@
-# Testing
+# Testing {#sec-testing}
 
 A friend of mine once told me that she could write any application I wanted in
 under a minute, as long as I didn't insist that it actually work. Her point was
@@ -23,7 +23,7 @@ A unit test will typically have:
 -   A {{<g fixture "fixture" >}}<!-- "fixture (in unit test)" "unit test!fixture" -->, which is the thing being tested (e.g., an
     array of numbers). The fixture is typically a subset or smaller version of
     the data the function will typically process. In fact, it should be a reprex
-    ([%x communicate %]), i.e., exactly the same kind of minimal example
+    (@sec-communicate), i.e., exactly the same kind of minimal example
     you would post online if you were asking for help.
 
 -   An {{<g actual_result "actual result" >}}<!-- "actual result (in unit test)" "unit test!actual result" -->, which is what the code produces when given the
@@ -33,7 +33,7 @@ A unit test will typically have:
     compared to.
 
 Good programmers often run informal unit tests interactively when debugging
-([%x tooling %]), but they are much more valuable when they can be re-run
+(@sec-tooling), but they are much more valuable when they can be re-run
 at a moment's notice to make sure that the most recent changes haven't broken
 anything that was working a few minutes ago.  To do this, you can use a {{<g test_framework "test framework" >}}<!-- "test framework" "unit test!test framework" --> (also called a {{<g test_runner "test runner" >}}<!-- "test runner" -->).  Dozens of these have been built for almost every language you
 can think of; most are very similar because they were inspired by the same
@@ -49,7 +49,7 @@ The `pytest` library comes with a command-line tool that is also called
 directory whose names match the pattern `test_*.py`.  It then runs the test
 functions it finds in these files and summarizes their results.
 
-If running all the tests is taking so long that it's disrupting your flow<!-- "flow" --> ([%x important %]), you can give `pytest` (and other
+If running all the tests is taking so long that it's disrupting your flow<!-- "flow" --> (@sec-important), you can give `pytest` (and other
 test runners) arguments to specify which subset of tests to run. This speeds up
 development, but you should always re-run the entire {{<g test_suite "test suite" >}}<!-- "test suite" "unit test!test suite" --> before committing your
 changes to version control. If the tests reveal that the change you have just
@@ -72,7 +72,7 @@ sparked interest in {{<g fuzz_testing "fuzz testing" >}}<!-- "fuzz testing" "uni
 (or "fuzzing" for short), which is now a
 standard part of most testers' repertoire [@Zeller2019].  Despite
 this, [@Miller2020] found that thirty years later, programs are still
-failing at about the same rate and for the same reasons.  [%x debugging %]
+failing at about the same rate and for the same reasons.  @sec-debugging
 discusses a technique for making fuzz testing even more useful.
 </div>
 

@@ -1,4 +1,4 @@
-# Process
+# Process {#sec-process}
 
 A {{<g development_process "development process" >}}<!-- "development process" --> defines who does what, when, in order to build a piece of
 software.  Many have been described over the last fifty-odd years; most have
@@ -65,7 +65,7 @@ Unit testing.
     versa [@Fucci2017].
 
 Continuous integration<!-- "continuous integration" -->.
-:   As discussed in [%x tooling %]), building the software and running
+:   As discussed in @sec-tooling), building the software and running
     tests every time someone creates a pull request or commits to the main
     branch gives the whole team feedback about what state the software is in.
     This is particularly important when other people or pairs are working on it:
@@ -73,10 +73,10 @@ Continuous integration<!-- "continuous integration" -->.
     if someone hasn't been careful about doing merges.
 
 Code review<!-- "code review" -->.
-:   [%x git-team %] explained when, why, and how to do this.
+:   @sec-git-team explained when, why, and how to do this.
 
 The other practices—stand-up meetings, sprints, analysis & estimation—are
-covered below, while delivering releases is covered in [%x delivery %].
+covered below, while delivering releases is covered in @sec-delivery.
 Before we explore them, though, let's take a look at a typical afternoon in the
 life of a student programmer.
 
@@ -103,7 +103,7 @@ example:
     ones, three of which are assigned to you.  It looks like the file parser you
     wrote last week doesn't handle the "clarification" the prof posted on
     Monday.  You create a new branch and start writing unit tests to isolate the
-    things that are breaking ([%x design %]).
+    things that are breaking (@sec-design).
 
 3:25 p.m.
 :   You have added twelve new tests, each between three and ten lines long.
@@ -341,7 +341,7 @@ up the build", and "upgrade to the latest version of Node".
 So, it's Monday morning.  Version N shipped last Thursday; the team has had a
 weekend to catch its collective breath and is ready to start work once again.
 (If people are so burned out from the previous round that they need a whole week
-to recover, go back and re-read [%x important %].)  At this
+to recover, go back and re-read @sec-important.)  At this
 point the product manager divides up the list of desired features and assigns
 them to the developers.  Each developer then has some time—typically a few
 days to a couple of weeks—to do a little research, write some throwaway
@@ -366,7 +366,7 @@ the next release has to be available in May.  This is normal: there is *never*
 enough time to add everything that everyone wants to a piece of software, and
 even if there was, it probably shouldn't be done anyway.
 
-FIXME: back ref to [%x important %].
+FIXME: back ref to @sec-important.
 
 It can take several
 sessions to sort this out; the most important thing is that people don't start
@@ -406,7 +406,7 @@ Denial.
 
 Start working evenings and weekends.
 :   This is also very popular, but is quickly self-defeating.  As
-    [%x important %] explained, the quality of your work goes down when
+    @sec-important explained, the quality of your work goes down when
     you're tired, so any ground you gain by working until three a.m.  you lose
     to extra debugging and rewriting.
 
@@ -462,7 +462,7 @@ immediate treatment, who won't even with treatment, and who can only be saved if
 they are treated right away.  Similarly, one of a project manager's main
 responsibilities is to {{<g triage "triage" >}}<!-- "triage" --> the issues in a
 project's issue tracker<!-- "issue tracker!helping triage" "triage!using issue
-tracker" --> ([%x communicate %]) periodically and adjust
+tracker" --> (@sec-communicate) periodically and adjust
 the schedule accordingly. The effort-importance grid<!-- "effort-importance grid!helping
 triage" --> that you drew at the start will help with
 this: by the time you are a few weeks into your project, you should be able to

@@ -1,4 +1,4 @@
-# Using Git Together
+# Using Git Together {#sec-git-team}
 
 Version control<!-- "version control!collaboration" --> really comes into
 its own when we are working with other people.  People can share work through a
@@ -27,7 +27,7 @@ managed to accomplish when you wrap up for the day. You need to break this habit
 when you become part of a team. Instead, you should commit<!-- "version control!when to
 commit" --> when you finish a chunk of work that moves the
 project forward or is fit for someone else to review. A good rule is "never
-break the build" ([%x automation %]), i.e., never commit anything that
+break the build" (@sec-automation), i.e., never commit anything that
 doesn't run well enough to pass all existing tests.
 </div>
 
@@ -145,7 +145,7 @@ contents so that they aren't stepping on each other's toes.
 <div class="callout" markdown="1">
 ### Trust but verify
 
-[%x automation %] describes how to configure Git to run tests each time
+@sec-automation describes how to configure Git to run tests each time
 someone tries to commit a change.  The commit only takes effect if those tests
 pass, so the team can ensure that the software is always as good as its tests.
 </div>
@@ -155,7 +155,7 @@ pass, so the team can ensure that the software is always as good as its tests.
 A [DuckDuckGo](@duckduckgo) search for "how to write a good commit message<!-- "Git!commit
 message" -->" turns up several thousand articles. Most are
 variations on the sample shown below; as with programming style
-([%x research %]), the most important thing is being consistent rather than the
+(@sec-research), the most important thing is being consistent rather than the
 particular rules you follow.
 
 {{< inc git-team/commit_message.txt >}}
@@ -205,7 +205,7 @@ Have the instructor do a demonstration review.
 Authors should clean up code before review.
 :   If the person creating the PR goes through and adds some more comments,
     cleans up some variable names, and does a bit of refactoring<!-- "refactoring!for
-    code review" --> ([%x design %]), they won't just make
+    code review" --> (@sec-design), they won't just make
     reviewing easier: the odds are very good that they will find and fix a few
     problems on their own.
 
@@ -215,7 +215,7 @@ Review at most 200 lines of a code at a time.
     our experience it's better to start with something smaller and work up to
     that.  A corollary of this rule is that no PR should be more than 200 lines
     long.  If one is, the odds are that reviewers won't be able to hold it all
-    in their head at once ([%x thinking %]) and so will miss things.
+    in their head at once (@sec-thinking) and so will miss things.
 
 Use checklists.
 :   [@Gawande2011] popularized the idea that using
@@ -271,7 +271,7 @@ Don't tolerate rudeness.
     two works alone won't change your behavior. What *will* is teammates
     defending the victims of rudeness by telling the offender, "That's not how
     we speak to each other."  We'll talk about this more in
-    [%x fairness %].
+    @sec-fairness.
 
 How we respond<!-- "code review!responding to" --> to reviews is just as
 important:

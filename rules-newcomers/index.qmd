@@ -1,4 +1,4 @@
-# How to Welcome Newcomers
+# How to Welcome Newcomers {#sec-rules-newcomers}
 
 To survive and thrive, a community must attract and retain new members and help
 them be productive. These rules, taken from [@Sholler2019], describe
@@ -42,7 +42,7 @@ Make governance explicit.
     as non-profits are required to promulgate bylaws; smaller projects should
     have some explicit governance<!-- "governance" --> that explains who
     gets a say in what and how to become someone whose vote counts
-    ([%x important %]).
+    (@sec-important).
 
 Keep knowledge up to date and findable.
 :   A single project may use wikis, files in GitHub, shared Google Docs, old
@@ -56,7 +56,7 @@ Keep knowledge up to date and findable.
     mark outdated information.
 
 Have and enforce a Code of Conduct<!-- "Code of Conduct" -->.
-:   We discussed this rule in [%x starting %], but it bears repeating here.
+:   We discussed this rule in @sec-starting, but it bears repeating here.
     Your project's culture is defined by the worst behavior it tolerates
     [@Gruenert2015], and every instance of bad behavior will drive
     current and potential contributors away.

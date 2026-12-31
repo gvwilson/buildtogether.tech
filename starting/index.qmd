@@ -1,4 +1,4 @@
-# Starting
+# Starting {#sec-starting}
 
 Let's take a closer look at what you're supposed to be doing.
 On one side are homework assignments related to recently-taught material
@@ -49,7 +49,7 @@ One goal of project courses is to move learners from left to right in
 [%f four-models-of-instruction %].
 The instructor's job is to mentor rather than to lecture;
 most of the learning will take place in the team or on your own.
-Using the terms of [%x thinking %],
+Using the terms of @sec-thinking,
 a project course is where your school starts treating you like a competent practitioner
 rather than like a novice.
 
@@ -220,7 +220,7 @@ Testing (10%)
     tested.  And it's no good saying, "But I can't write unit tests for my GUI"
     because it's simply not true: you can always test the core functionality,
     and if you design your program the right way you can test a lot more of your
-    front end than you might think ([%x testing %]).
+    front end than you might think (@sec-testing).
 
 Demos (10%)
 :   I used to require students to prepare a 20-minute lecture on a topic of
@@ -343,7 +343,7 @@ website like this one, for example, the layout is:
 
 If your project's goal is to build a package, on the other hand, you will have
 to organize your files according to the packaging system's rules;
-[%x design %] gives an example.  In all cases, learning what goes where is like
+@sec-design gives an example.  In all cases, learning what goes where is like
 learning when to signal when driving a car: the rules may vary from place to
 place, but everywhere *has* rules, and knowing them will help prevent you from
 crashing.
@@ -363,7 +363,7 @@ without an extension, or may be plain text (`.txt)` or Markdown (`.md`) files.
     a question, email a list, or post something on chat, and if so, where?  What
     code formatting conventions does the project use?  Research shows that clear
     contribution guidelines increase the odds of people contributing
-    ([%x fairness %]); in my experience, they also reduce friction between team
+    (@sec-fairness); in my experience, they also reduce friction between team
     members.
 
 `CONDUCT`<!-- "CONDUCT file" -->
@@ -403,7 +403,7 @@ diverse, which in turn makes it more productive [@Zhan2020]:
 Having a Code of Conduct is an empty gesture if you don't also have a way to
 respond to violation.  [@Aurora2018] describes how, and learning the
 basics is a good first step toward becoming an ally<!-- "ally" -->
-([%x fairness %]).
+(@sec-fairness).
 
 <div class="callout" markdown="1">
 ### What they really mean

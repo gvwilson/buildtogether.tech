@@ -1,4 +1,4 @@
-# Debugging
+# Debugging {#sec-debugging}
 
 Finding errors is good; fixing them is better, so learning how to debug is as
 important as learning how to program in the first place.  However, while most
@@ -14,7 +14,7 @@ way known to find bugs [@Basili1987;@Kemerer2009;@Bacchelli2013].
 However, most schools don't offer courses on that either, and of the thousands
 of books that have been written about writing code, only a handful have been
 written about how to read<!-- "reading code" --> it
-([@Spinellis2003] being my favorite).  As [%x rules-joining %]
+([@Spinellis2003] being my favorite).  As @sec-rules-joining
 says, reading other people's code is one of the best ways to learn how to be a
 better programmer; tracking down a bug may not be when you want to broaden your
 knowledge, but if you're there anyway, you might as well.
@@ -55,7 +55,7 @@ Make sure you understand what the bug actually is.
 
 Make it fail.
 :   You can only debug things when you can see them going wrong, so as we
-    discussed in [%x communicate %], you should try to create a minimal
+    discussed in @sec-communicate, you should try to create a minimal
     reproducible example<!-- "reproducible example (reprex)" --> or
     reprex.  Doing this finds the problem in a surprising number of cases, since
     each time you throw out part of the original program or dataset because the
@@ -103,10 +103,10 @@ that the order of events is unpredictable; it's often not repeatable, so
 creating a reliable reprex may be impossible.  What's worse, the act of
 observing can hide the bug: a `print` statement or a breakpoint can change
 timing in a way that makes the bug disappear.  Modeling tools can help
-([%x tooling %]), as can the use of immutable data structures, but the best
+(@sec-tooling), as can the use of immutable data structures, but the best
 solutions are to test components in isolation using mock
 objects<!-- "mock object" --> in place of the things they communicate with
-([%x testing %]) and to add *lots* of assertions to check the consistency
+(@sec-testing) and to add *lots* of assertions to check the consistency
 of data structures.  In particular, giving every class a method called `isOK` to check
 that it's in good shape can save hours of later debugging, as well as helping
 the next programmer understand what the data is supposed to look like.
@@ -173,7 +173,7 @@ Trees and graphs
     self-referential (head points to head); circular sub-structure; depth
     greater than one.
 
-As [%x git-team %] said, the longer list in
+As @sec-git-team said, the longer list in
 [@Stegeman2014;@Stegeman2016] can be adapted for more advanced
 students' programs.
 
@@ -228,7 +228,7 @@ Symbolic execution.
     either the empty string or the first string in the list that belongs to the
     set containing the longest strings in the list.  The complexity of that
     sentence is a sign of how complex symbolic execution can be, but when
-    combined with the modeling tools discussed in [%x tooling %], this
+    combined with the modeling tools discussed in @sec-tooling, this
     approach can find bugs that would otherwise escape detection for years.
 
 {{< inc debugging/find_longest.py >}}
@@ -241,7 +241,7 @@ place to start.
 
 Another semi-automated technique for finding bugs is {{<g delta_debugging "delta debugging" >}}<!-- "delta debugging" --> [@Zeller2009;@Zeller2021].
 Fuzz testing<!-- "fuzz testing" --> can automatically generate inputs
-that make programs fail ([%x testing %]), but since those inputs are partly
+that make programs fail (@sec-testing), but since those inputs are partly
 or entirely random, and can be quite long, it is sometimes hard to figure out
 why they make the software fail.  Delta debugging repeatedly tests subsets of
 the original fixture, then subsets of those subsets, to produce a minimal

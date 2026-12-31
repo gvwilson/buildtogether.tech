@@ -1,4 +1,4 @@
-# The Important Stuff
+# The Important Stuff {#sec-important}
 
 The worst mistakes people make are related to people, not software,
 so before we look at version control or testing,
@@ -15,7 +15,7 @@ building the wrong feature or product,
 mismanaging the backlog,
 rework,
 unnecessarily complex solutions,
-extraneous cognitive load<!-- "cognitive load" --> ([%x thinking %]),
+extraneous cognitive load<!-- "cognitive load" --> (@sec-thinking),
 psychological distress,
 waiting and multitasking<!-- "multitasking" -->,
 knowledge loss,
@@ -544,7 +544,7 @@ Rules that people don't know about can't help them.
 Once your team agrees on a decision-making procedure,
 document it for newcomers
 (and to prevent disputes among people already in the team).
-You can put this in the project's `README`<!-- "README file" --> file ([%x starting %])
+You can put this in the project's `README`<!-- "README file" --> file (@sec-starting)
 or in a separate file called `CONTRIBUTING`<!-- "CONTRIBUTING file" -->.
 Wherever it goes,
 remember that the easier it is for people to figure out how to contribute,
