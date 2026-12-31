@@ -134,10 +134,17 @@ A final exam.
 Just like real development projects, course projects can and should produce a
 lot more than just code.  For example, [@Spinellis2007] looked at how
 much content of different kinds went into the FreeBSD project in 2006.
-[%t starting-spinellis-stats %] doesn't divide "source code" into
+@tbl-starting-spinellis-stats doesn't divide "source code" into
 "application code" and "tests", but it's still an eye-opener.
 
-[% table slug=starting-spinellis-stats tbl=spinellis-stats.tbl caption="FreeBSD 2006" %]
+| Asset | Source | Size (KB) | Percentage |
+| ----- | ------ | --------- | ---------- |
+| Issues database | GNATS | 711783 | 30.5% |
+| Source code | C/C++ | 431519 | 18.5% |
+| Documentation | troff, DocBook | 114450 | 5.0% |
+| Version history | CVS | 1076762 | 46.0% |
+
+: FreeBSD 2006 {#tbl-starting-spinellis-stats}
 
 Here are some of the things that you might be required to produce:
 

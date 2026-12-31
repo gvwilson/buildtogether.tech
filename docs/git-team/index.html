@@ -184,7 +184,7 @@ If someone has suggested a better variable name, you can probably simply fix it.
 If someone has taken the time to read your code carefully, thank them for doing it.
 </dd>
 </dl>
-<p>So what does a code review actually look like? Here’s a Python program that searches for duplicated files. [%t collaborate-code-review %] shows the comments I left when reviewing it.</p>
+<p>So what does a code review actually look like? Here’s a Python program that searches for duplicated files. <a href="#tbl-collaborate-code-review" class="quarto-xref">Table&nbsp;<span>7.1</span></a> shows the comments I left when reviewing it.</p>
 <div class="sourceCode" id="cb12" data-file="git-team/dup.py"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co">#!/usr/bin/env python                                       # 01</span></span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="co"># 02</span></span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> hashlib  <span class="co"># 05</span></span>
@@ -257,7 +257,89 @@ If someone has taken the time to read your code carefully, thank them for doing 
 <span id="cb12-70"><a href="#cb12-70" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 64</span></span>
 <span id="cb12-71"><a href="#cb12-71" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="va">__name__</span> <span class="op">==</span> <span class="st">"__main__"</span>:  <span class="co"># 65</span></span>
 <span id="cb12-72"><a href="#cb12-72" aria-hidden="true" tabindex="-1"></a>    main()  <span class="co"># 66</span></span></code></pre></div>
-<p>[% table slug=collaborate-code-review tbl=code-review.tbl caption=“Code Review” %]</p>
+<div id="tbl-collaborate-code-review" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-collaborate-code-review-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;7.1: Code Review
+</figcaption>
+<div aria-describedby="tbl-collaborate-code-review-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Line(s)</th>
+<th>Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>02</td>
+<td>Add a [%g docstring “docstring” %] describing the program.</td>
+</tr>
+<tr class="even">
+<td>03</td>
+<td>Put imports in alphabetical order.</td>
+</tr>
+<tr class="odd">
+<td>07</td>
+<td>Use a set instead of a list for faster lookup.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>One entry per line will be easier to read.</td>
+</tr>
+<tr class="odd">
+<td>09</td>
+<td><code>SENSES</code> isn’t used anywhere: delete.</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Add a docstring describing this function.</td>
+</tr>
+<tr class="odd">
+<td>12-22</td>
+<td>Use <code>argparse</code> to handle options.</td>
+</tr>
+<tr class="even">
+<td>12-22</td>
+<td>Put option handling in its own function.</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>Print error message to <code>sys.stderr</code>.</td>
+</tr>
+<tr class="even">
+<td>33</td>
+<td>Add a docstring describing this function.</td>
+</tr>
+<tr class="odd">
+<td>34-39</td>
+<td>Use <code>any</code> instead of a loop to check this.</td>
+</tr>
+<tr class="even">
+<td>41</td>
+<td>[%g magic_number “Magic number” %] 10.</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>Provide option to control progress reporting.</td>
+</tr>
+<tr class="even">
+<td>47</td>
+<td>Use <code>'rb'</code> to read files as binary.</td>
+</tr>
+<tr class="odd">
+<td>57</td>
+<td>Add a docstring describing this function.</td>
+</tr>
+<tr class="even">
+<td>60</td>
+<td>Why <code>paths.pop()</code>?</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
 <div id="ref-Cohen2010" class="csl-entry" role="listitem">
