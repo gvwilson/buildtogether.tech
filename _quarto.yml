@@ -1,0 +1,51 @@
+metadata-files:
+  - mccole/mccole.yml
+
+book:
+  title: "Building Tech Together"
+  repo-url: "https://github.com/gvwilson/buildtogether.tech"
+  chapters:
+    - index.qmd
+    - intro/index.qmd
+    - important/index.qmd
+    - starting/index.qmd
+    - teams/index.qmd
+    - conflict/index.qmd
+    - git-solo/index.qmd
+    - git-team/index.qmd
+    - ip/index.qmd
+    - communicate/index.qmd
+    - testing/index.qmd
+    - design/index.qmd
+    - security/index.qmd
+    - errors/index.qmd
+    - debugging/index.qmd
+    - automation/index.qmd
+    - tooling/index.qmd
+    - process/index.qmd
+    - research/index.qmd
+    - fairness/index.qmd
+    - delivery/index.qmd
+    - finale/index.qmd
+  appendices:
+    - thinking/index.qmd
+    - methods/index.qmd
+    - onboarding/index.qmd
+    - eval-project/index.qmd
+    - eval-personal/index.qmd
+    - reading/index.qmd
+    - rules-persuade/index.qmd
+    - rules-comfortable/index.qmd
+    - rules-joining/index.qmd
+    - rules-newcomers/index.qmd
+    - rules-research/index.qmd
+    - rules-fired/index.qmd
+    - rules-handover/index.qmd
+    - rules-freelance/index.qmd
+    - rules-change/index.qmd
+    - license/index.qmd
+    - conduct/index.qmd
+    - contributing/index.qmd
+    - bibliography/index.qmd
+    - glossary/index.qmd
+    - contents/index.qmd
