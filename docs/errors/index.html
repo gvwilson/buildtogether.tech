@@ -18,7 +18,7 @@
     </details>
     <details class="topnav-dropdown">
       <summary class="topnav-item">Appendices</summary>
-      <div class="topnav-menu"><ul class="topnav-list"><li><a href="../thinking/index.html">Thinking</a></li><li><a href="../methods/index.html">Research Methods</a></li><li><a href="../onboarding/index.html">Onboarding Checklist</a></li><li><a href="../eval-project/index.html">Project Evaluation</a></li><li><a href="../eval-personal/index.html">Personal Evaluation</a></li><li><a href="../reading/index.html">Recommended Reading</a></li><li><a href="../rules-persuade/index.html">How to Talk People Into Things</a></li><li><a href="../rules-comfortable/index.html">How to Make Yourself Comfortable</a></li><li><a href="../rules-joining/index.html">How to Join an Existing Project</a></li><li><a href="../rules-newcomers/index.html">How to Welcome Newcomers</a></li><li><a href="../rules-research/index.html">How to be a Good Research Partner</a></li><li><a href="../rules-fired/index.html">How to Handle Being Fired</a></li><li><a href="../rules-handover/index.html">ow to Hand Over and Move O</a></li><li><a href="../rules-freelance/index.html">How to Get Started Freelancing</a></li><li><a href="../rules-change/index.html">How to Change the World</a></li><li><a href="../license/index.html">License</a></li><li><a href="../conduct/index.html">Code of Conduct</a></li><li><a href="../contributing/index.html">Contributing</a></li><li><a href="../bibliography/index.html">Bibliography</a></li><li><a href="../glossary/index.html">Glossary</a></li><li><a href="../contents/index.html">Index</a></li></ul></div>
+      <div class="topnav-menu"><ul class="topnav-list"><li><a href="../thinking/index.html">Thinking</a></li><li><a href="../methods/index.html">Research Methods</a></li><li><a href="../onboarding/index.html">Onboarding Checklist</a></li><li><a href="../eval-project/index.html">Project Evaluation</a></li><li><a href="../eval-personal/index.html">Personal Evaluation</a></li><li><a href="../reading/index.html">Recommended Reading</a></li><li><a href="../rules-persuade/index.html">How to Talk People Into Things</a></li><li><a href="../rules-comfortable/index.html">How to Make Yourself Comfortable</a></li><li><a href="../rules-joining/index.html">How to Join an Existing Project</a></li><li><a href="../rules-newcomers/index.html">How to Welcome Newcomers</a></li><li><a href="../rules-research/index.html">How to be a Good Research Partner</a></li><li><a href="../rules-fired/index.html">How to Handle Being Fired</a></li><li><a href="../rules-handover/index.html">ow to Hand Over and Move O</a></li><li><a href="../rules-freelance/index.html">How to Get Started Freelancing</a></li><li><a href="../rules-change/index.html">How to Change the World</a></li><li><a href="../license/index.html">License</a></li><li><a href="../conduct/index.html">Code of Conduct</a></li><li><a href="../contributing/index.html">Contributing</a></li><li><a href="../bibliography/index.html">Bibliography</a></li><li><a href="../glossary/index.html">Glossary</a></li></ul></div>
     </details>
     <details class="topnav-dropdown">
       <summary class="topnav-item">Contents</summary>
@@ -36,40 +36,44 @@
 <h1 class="title">Error Handling</h1>
 <blockquote>
 <p>When Mister Safety Catch Is Not On, Mister Crossbow Is Not Your Friend.</p>
-<p>— Terry Pratchett[%i “Pratchett, Terry” %]</p>
+<p>— Terry Pratchett<!-- "Pratchett, Terry" --></p>
 </blockquote>
 <p>We are imperfect people living in an imperfect world. People will misunderstand how to use our programs, and even if we test thoroughly as described in [%x testing %], those programs will probably still contain bugs. We should therefore plan from the start to detect and handle errors.</p>
 <h2 data-number="13.1" id="handling-errors"><span class="header-section-number">13.1</span> Handling Errors</h2>
-<p><a href="../glossary/index.html#internal_error">Internal errors</a>[%i “internal error” “error!internal” %] are mistakes in the program itself, such as calling a function with <code>None</code> instead of a list. <a href="../glossary/index.html#external_error">External errors</a>[%i “external error” “error!external” %] are usually caused by interactions between the program and the outside world: a user may mis-type a filename, the network might be down, and so on.</p>
+<p><a href="../glossary/index.html#internal_error">Internal errors</a><!-- "internal error" "error!internal" --> are mistakes in the program itself, such as calling a function with <code>None</code> instead of a list. <a href="../glossary/index.html#external_error">External errors</a><!-- "external error" "error!external" --> are usually caused by interactions between the program and the outside world: a user may mis-type a filename, the network might be down, and so on.</p>
 <p>When an internal error occurs, the only thing we can do in most cases is report it and halt the program. If a function has been passed <code>None</code> instead of a valid list, for example, the odds are good that one of our data structures is corrupted. We can try to guess what the problem is and take corrective action, but our guess will often be wrong and our attempt to correct the problem might actually make things worse. When an external error occurs, on the other hand, we don’t always want the program to stop: if a user mis-types her password, prompting her to try again is friendlier than halting and requiring her to restart the program.</p>
-<p>Most modern programming languages use <a href="../glossary/index.html#exception">exceptions</a>[%i “exception” %] for error handling. In Python, for example, exceptions are handled using the keywords <code>try</code> and <code>except</code>. If nothing unexpected happens inside the <code>try</code> block, the <code>except</code> block isn’t run, but if something does go wrong, the program jumps immediately to the body of the <code>except</code>.</p>
-<p>We often want to know exactly what went wrong, so Python and other languages store information about the error in an object (which is also called an exception). We can <a href="../glossary/index.html#catch_exception">catch</a>[%i “exception!handling” “catch exception” %] an exception and inspect it as follows:</p>
-<p>[%inc catch_exception.py %] [%inc catch_exception.out %]</p>
+<p>Most modern programming languages use <a href="../glossary/index.html#exception">exceptions</a><!-- "exception" --> for error handling. In Python, for example, exceptions are handled using the keywords <code>try</code> and <code>except</code>. If nothing unexpected happens inside the <code>try</code> block, the <code>except</code> block isn’t run, but if something does go wrong, the program jumps immediately to the body of the <code>except</code>.</p>
+<p>We often want to know exactly what went wrong, so Python and other languages store information about the error in an object (which is also called an exception). We can <a href="../glossary/index.html#catch_exception">catch</a><!-- "exception!handling" "catch exception" --> an exception and inspect it as follows:</p>
+<!--nc catch_exception.py -->
+<!--nc catch_exception.out -->
 <p>Most languages also allow us to specify what kind of exception we want to catch. For example, we can write code to handle out-of-range indexing and division by zero in Python separately:</p>
-<p>[%inc specify_exception.py %] [%inc specify_exception.out %]</p>
-<p>So where do exceptions come from? The answer is that programmers can <a href="../glossary/index.html#raise_exception">raise</a>[%i “exception!raise” “raise exception” %] them explicitly:</p>
-<p>[%inc raise_exception.py %] [%inc raise_exception.out %]</p>
+<!--nc specify_exception.py -->
+<!--nc specify_exception.out -->
+<p>So where do exceptions come from? The answer is that programmers can <a href="../glossary/index.html#raise_exception">raise</a><!-- "exception!raise" "raise exception" --> them explicitly:</p>
+<!--nc raise_exception.py -->
+<!--nc raise_exception.out -->
 <p>We can define our own exception types, and many libraries do, but the built-in types are enough to cover common cases.</p>
 <p>One final note is that exceptions don’t have to be handled where they are raised: in fact, their greatest strength is that they allow long-range error handling. If an exception occurs inside a function and there is no <code>except</code> for it there, Python checks to see if whoever called the function is willing to handle the error. It keeps working its way up through the call stack until it finds a matching <code>except</code>. If there isn’t one, Python takes care of the exception itself.</p>
-<p>This behavior is designed to support a pattern called “throw low, catch high[%i ”throw low, catch high” %]”: write most of your code without exception handlers, since there’s nothing useful you can do in the middle of a small utility function, but put a few handlers in the outermost functions of your program to catch and report all errors. This also makes libraries more reusable: different applications will want to handle errors in different ways, so the library should just report the problem.</p>
+<p>This behavior is designed to support a pattern called “throw low, catch high<!-- "throw low, catch
+high" -->”: write most of your code without exception handlers, since there’s nothing useful you can do in the middle of a small utility function, but put a few handlers in the outermost functions of your program to catch and report all errors. This also makes libraries more reusable: different applications will want to handle errors in different ways, so the library should just report the problem.</p>
 <div>
 <blockquote>
 <p><strong>Kinds of errors</strong></p>
 <p>The “<code>if</code> then <code>raise</code>” approach is sometimes referred to as, “Look before you leap,” while the <code>try/except</code> approach is, “It’s easier to ask for forgiveness than permission.” The first approach is more precise, but has the shortcoming that programmers can’t anticipate everything that can go wrong when running a program, so there should always be an <code>except</code> somewhere to deal with unexpected cases.</p>
-<p>The one rule we should <em>always</em> follow is to check for errors as early as possible[%i “exception!when to check” %] so that we don’t waste the user’s time. Few things are as frustrating as being told at the end of an hour-long calculation that the program doesn’t have permission to write to an output directory. It’s a little extra work to check things like this up front, but the larger your program or the longer it runs, the more useful those checks will be.</p>
+<p>The one rule we should <em>always</em> follow is to check for errors as early as possible<!-- "exception!when to check" --> so that we don’t waste the user’s time. Few things are as frustrating as being told at the end of an hour-long calculation that the program doesn’t have permission to write to an output directory. It’s a little extra work to check things like this up front, but the larger your program or the longer it runs, the more useful those checks will be.</p>
 </blockquote>
 </div>
 <h2 data-number="13.2" id="defensive-programming"><span class="header-section-number">13.2</span> Defensive Programming</h2>
-<p>The first step in building confidence in our programs is to assume that mistakes will happen and guard against them. This is called <a href="../glossary/index.html#defensive_programming">defensive programming</a>[%i “defensive programming” %], and the most common way to do it is to add <a href="../glossary/index.html#assertion">assertions</a>[%i “assertion” %] to our code so that it checks itself as it runs. An assertion is a statement that something must be true at a certain point in a program. When the program runs, it checks the assertion’s condition. If it’s true, the program does nothing; if it’s false, it halts and prints a user-defined error message. For example, this Python code halts as soon as the loop encounters a negative word frequency:</p>
-<p>[%inc assert.py %]</p>
+<p>The first step in building confidence in our programs is to assume that mistakes will happen and guard against them. This is called <a href="../glossary/index.html#defensive_programming">defensive programming</a><!-- "defensive programming" -->, and the most common way to do it is to add <a href="../glossary/index.html#assertion">assertions</a><!-- "assertion" --> to our code so that it checks itself as it runs. An assertion is a statement that something must be true at a certain point in a program. When the program runs, it checks the assertion’s condition. If it’s true, the program does nothing; if it’s false, it halts and prints a user-defined error message. For example, this Python code halts as soon as the loop encounters a negative word frequency:</p>
+<!--nc assert.py -->
 <p>Programs intended for widespread use are typically full of assertions: 10–20% of the code they contain is there to check that the other 80–90% is working correctly.</p>
 <h2 data-number="13.3" id="writing-useful-error-messages"><span class="header-section-number">13.3</span> Writing Useful Error Messages</h2>
 <p>This is not a useful error message:</p>
-<p>[%inc useless_error_msg.txt %]</p>
+<!--nc useless_error_msg.txt -->
 <p>It doesn’t provide any information on what went wrong, so it is difficult for the user to know what to change next time. A slightly better message is:</p>
-<p>[%inc better_error_msg.txt %]</p>
-<p>This message tells us the problem is with the type of file we’re trying to process, but it still doesn’t tell us what file types are supported, which means we have to rely on guesswork or read the source code. Telling the user that a file isn’t a <a href="../glossary/index.html#csv">CSV</a> file makes it clear that the program only works with files of that type, but since we don’t actually check the content of the file, this message could confuse someone who has comma-separated values saved in a <code>.txt</code> file. An even better message[%i “error message!writing helpful” %] would therefore be:</p>
-<p>[%inc helpful_error_msg.txt %]</p>
+<!--nc better_error_msg.txt -->
+<p>This message tells us the problem is with the type of file we’re trying to process, but it still doesn’t tell us what file types are supported, which means we have to rely on guesswork or read the source code. Telling the user that a file isn’t a <a href="../glossary/index.html#csv">CSV</a> file makes it clear that the program only works with files of that type, but since we don’t actually check the content of the file, this message could confuse someone who has comma-separated values saved in a <code>.txt</code> file. An even better message<!-- "error message!writing helpful" --> would therefore be:</p>
+<!--nc helpful_error_msg.txt -->
 <p>This message tells us exactly what the criteria are to avoid the error.</p>
 <p>Error messages are often the first thing people read about a piece of software, so they should be its most carefully written documentation. A web search for “writing good error messages” turns up hundreds of hits, but recommendations are often more like gripes than guidelines and are usually not backed up by evidence. What research there is gives us the following rules <span class="citation" data-cites="Becker2016">(<a href="../bibliography/index.html#ref-Becker2016" role="doc-biblioref">Becker et al. 2016</a>)</span>:</p>
 <dl>
@@ -103,41 +107,43 @@ This rule can be hard to enforce when error messages are written by several diff
 </dd>
 </dl>
 <p>That last suggestion deserves a little elaboration. Most people write error messages directly in their code:</p>
-<p>[%inc error_msg_in_code.py %]</p>
-<p>A better approach is to put all the error messages in a dictionary[%i “error message!internationalizing” %]:</p>
-<p>[%inc error_msg_in_dict.py %]</p>
+<!--nc error_msg_in_code.py -->
+<p>A better approach is to put all the error messages in a dictionary<!-- "error
+message!internationalizing" -->:</p>
+<!--nc error_msg_in_dict.py -->
 <p>and then only use messages from that dictionary:</p>
-<p>[%inc error_msg_use_dict.py %]</p>
+<!--nc error_msg_use_dict.py -->
 <p>Doing this makes it much easier to ensure that messages are consistent. It also makes it much easier to give messages in the user’s preferred language:</p>
-<p>[%inc error_msg_dictionary.py %]</p>
+<!--nc error_msg_dictionary.py -->
 <p>The error report is then looked up and formatted as:</p>
-<p>[%inc error_msg_fmt.py %]</p>
+<!--nc error_msg_fmt.py -->
 <p>where <code>user_language</code> is a two-letter code for the user’s preferred language.</p>
 <h2 data-number="13.4" id="logging"><span class="header-section-number">13.4</span> Logging</h2>
-<p>Something else you can design into your system to make your life easier later on is <a href="../glossary/index.html#logging">logging</a>[%i “logging” %]. Instead of writing <code>print</code> statements like this:</p>
-<p>[%inc print_msg.py %]</p>
+<p>Something else you can design into your system to make your life easier later on is <a href="../glossary/index.html#logging">logging</a><!-- "logging" -->. Instead of writing <code>print</code> statements like this:</p>
+<!--nc print_msg.py -->
 <p>you use your language’s logging library:</p>
-<p>[%inc log_msg.py %]</p>
+<!--nc log_msg.py -->
 <p>At first glance this is just more verbose. The benefit, though, is that your messages are now divided into categories. If you want to get all the messages you put:</p>
-<p>[%inc log_config.py %]</p>
-<p>somewhere near the start of your program. The <code>DEBUG</code> option identifies the lowest-level messages in your program—the ones you probably only want to see when you’re trying to figure out what’s gone wrong. In order, the more important levels[%i “logging!levels” %] in most logging libraries are <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, and <code>CRITICAL</code>. If you only want messages at the <code>WARNING</code> level and above, you change the configuration to:</p>
-<p>[%inc log_warning.py %]</p>
+<!--nc log_config.py -->
+<p>somewhere near the start of your program. The <code>DEBUG</code> option identifies the lowest-level messages in your program—the ones you probably only want to see when you’re trying to figure out what’s gone wrong. In order, the more important levels<!-- "logging!levels" --> in most logging libraries are <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, and <code>CRITICAL</code>. If you only want messages at the <code>WARNING</code> level and above, you change the configuration to:</p>
+<!--nc log_warning.py -->
 <p>so that <code>DEBUG</code> and <code>INFO</code> messages aren’t printed.</p>
 <p>A logging library allows you to control how much your program tells you about its execution by making one change, in one place. It also means that you can leave these messages in your code, even when you release it—there’s no more commenting out <code>print</code> statements only to add them back in later. (And no more embarrassment from inappropriately-worded messages that <em>weren’t</em> commented out but should have been before your demo…)</p>
 <p>Logging libraries also let you divide messages into groups by component, so that you can (for example) turn on debugging-level messages from the database interface but only see errors and above from the image processing functions. They also let you control where your messages are sent. By default, they go to the screen, but you can send them to a file instead simply by changing the configuration:</p>
-<p>[%inc log_basic_config.py %]</p>
+<!--nc log_basic_config.py -->
 <p>This is handy if it takes your program a while to get to the point where the error occurs. It’s also handy if you don’t know whether your program contains an error or not: if you leave logging turned on every time you run it, then whenever it does something unexpected (like crashing), you will have at least some idea of what it was doing beforehand.</p>
 <div>
 <blockquote>
 <p><strong>Logging for security</strong></p>
-<p>One of the recommendations in [%x security %] was to log actions[%i “logging!for security” %] to help you find suspicious activity. When you do this, make sure the log records who, what, and when; in particular, make sure you have a record of every time permissions were changed or new accounts were created.</p>
+<p>One of the recommendations in [%x security %] was to log actions<!-- "logging!for
+security" --> to help you find suspicious activity. When you do this, make sure the log records who, what, and when; in particular, make sure you have a record of every time permissions were changed or new accounts were created.</p>
 </blockquote>
 </div>
-<p>Most logging libraries also support <a href="../glossary/index.html#rotating_file">rotating files</a>[%i “logging!rotating files” %], i.e., they will write to <code>log.1</code> on the first day, <code>log.2</code> on the second day, and so on until they reach (for example) <code>log.7</code>, then wrap around and overwrite <code>log.1</code>. Web servers and other long-lived programs are usually set up to do this so that they don’t fill up the disk with log information. It’s all straightforward to set up, and once it’s in place, it gives you a lot more insight into what your program is actually doing.</p>
+<p>Most logging libraries also support <a href="../glossary/index.html#rotating_file">rotating files</a><!-- "logging!rotating files" -->, i.e., they will write to <code>log.1</code> on the first day, <code>log.2</code> on the second day, and so on until they reach (for example) <code>log.7</code>, then wrap around and overwrite <code>log.1</code>. Web servers and other long-lived programs are usually set up to do this so that they don’t fill up the disk with log information. It’s all straightforward to set up, and once it’s in place, it gives you a lot more insight into what your program is actually doing.</p>
 <div>
 <blockquote>
 <p><strong>Parsers as a sign of bad design</strong></p>
-<p>You will sometimes inspect logs yourself, but you will also frequently want to search them for patterns. All of the logs you produce should therefore be in a machine-readable format[%i “logging!output format” %] like CSV, JSON, or <a href="../glossary/index.html#yaml">YAML</a>; you can easily write a small program to pretty-print the data you want for manual inspection.</p>
+<p>You will sometimes inspect logs yourself, but you will also frequently want to search them for patterns. All of the logs you produce should therefore be in a machine-readable format<!-- "logging!output format" --> like CSV, JSON, or <a href="../glossary/index.html#yaml">YAML</a>; you can easily write a small program to pretty-print the data you want for manual inspection.</p>
 <p>This guideline is one instance of a more general design rule. The world has more data formats than it needs, so if anyone has to write a parser to analyze what your program produces, you should probably be producing something else.</p>
 </blockquote>
 </div>
