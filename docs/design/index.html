@@ -82,20 +82,28 @@ Workflows are almost always drawn as <a href="../glossary/index.html#fsm">finite
 </dd>
 <dt>Schemas or data models.</dt>
 <dd>
-These can be fairly literal pictures of the tables in a database, possibly augmented with arrows to show what’s a foreign key for what, or <a href="../glossary/index.html#er_diagram">entity-relationship diagrams</a><!-- "entity-relationship diagram" "diagrams!entity-relationship" --> that also show which relationships are one-to-one, one-to-many, and so on ([%f er-diagram %]).
+These can be fairly literal pictures of the tables in a database, possibly augmented with arrows to show what’s a foreign key for what, or <a href="../glossary/index.html#er_diagram">entity-relationship diagrams</a><!-- "entity-relationship diagram" "diagrams!entity-relationship" --> that also show which relationships are one-to-one, one-to-many, and so on (<a href="#fig-er-diagram" class="quarto-xref">Figure&nbsp;<span>11.1</span></a>).
 </dd>
 </dl>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img src="./er-diagram.svg" alt="Entity-relationship diagram"></p>
-<figcaption>An example of an entity-relationship diagram for students, instructors, and courses.</figcaption>
+<div id="fig-er-diagram" class="quarto-float quarto-figure quarto-figure-center" alt="Entity-relationship diagram">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-er-diagram-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./er-diagram.svg" alt="Entity-relationship diagram">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-er-diagram-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.1: An example of an entity-relationship diagram for students, instructors, and courses.
+</figcaption>
 </figure>
 </div>
-<p>The two kinds of diagram that I find most useful are ER diagrams and a combination of conceptual and <a href="../glossary/index.html#use_case_map">use-case maps</a><!-- "use-case map" "diagrams!use-case map" --> <span class="citation" data-cites="Reekie2006">(<a href="../bibliography/index.html#ref-Reekie2006" role="doc-biblioref">Reekie and McAdam 2006</a>)</span>. The background of a use-case map is the system’s conceptual architecture; the overlay traces what happens during a particular workflow ([%f use-case-map %]). I find these particularly useful for checking the behavior of systems built from lots of <a href="../glossary/index.html#microservice">microservices</a><!-- "microservice" -->.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img src="./use-case-map.png" alt="Use case maps"></p>
-<figcaption>An example of a use case map (from Reekie2006).</figcaption>
+<p>The two kinds of diagram that I find most useful are ER diagrams and a combination of conceptual and <a href="../glossary/index.html#use_case_map">use-case maps</a><!-- "use-case map" "diagrams!use-case map" --> <span class="citation" data-cites="Reekie2006">(<a href="../bibliography/index.html#ref-Reekie2006" role="doc-biblioref">Reekie and McAdam 2006</a>)</span>. The background of a use-case map is the system’s conceptual architecture; the overlay traces what happens during a particular workflow (<a href="#fig-use-case-map" class="quarto-xref">Figure&nbsp;<span>11.2</span></a>). I find these particularly useful for checking the behavior of systems built from lots of <a href="../glossary/index.html#microservice">microservices</a><!-- "microservice" -->.</p>
+<div id="fig-use-case-map" class="quarto-float quarto-figure quarto-figure-center" alt="Use case maps">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-use-case-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./use-case-map.png" alt="Use case maps">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-use-case-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.2: An example of a use case map (from Reekie2006).
+</figcaption>
 </figure>
 </div>
 <div>
@@ -239,13 +247,17 @@ If the application is written as a set of libraries, each with its own API, then
 <p>to create a package.</p>
 <h2 data-number="11.7" id="find-your-current-comfort-zone"><span class="header-section-number">11.7</span> Find Your Current Comfort Zone</h2>
 <p>When we use a low-level language, we incur the cognitive load of assembling micro-steps into something more meaningful (<a href="../thinking/index.html" class="quarto-xref"><span>Appendix A</span></a>) When we use a high-level language, we incur a similar load translating functions of functions of functions (or meta-classes templated on object factories) into actual operations on actual data.</p>
-<p>More experienced programmers are more capable at both ends of the curve, but that’s not the only thing that changes. [%f comprehension-curves %] compares a novice<!-- "code comprehension" "novice!code
+<p>More experienced programmers are more capable at both ends of the curve, but that’s not the only thing that changes. <a href="#fig-comprehension-curves" class="quarto-xref">Figure&nbsp;<span>11.3</span></a> compares a novice<!-- "code comprehension" "novice!code
 comprehension" -->’s comprehension curve with an expert<!-- "expert!code
 comprehension" -->’s. Experts don’t just understand more at all levels of abstraction; their <em>preferred</em> level has also shifted so that \(\) is actually more readable than the medieval expression “the side of the square whose area is the sum of the areas of the two squares whose sides are given by the first part and the second part”.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img src="./comprehension-curves.svg" alt="Comprehension curves"></p>
-<figcaption>How the relationship between abstraction and comprehension differs for novices and experts.</figcaption>
+<div id="fig-comprehension-curves" class="quarto-float quarto-figure quarto-figure-center" alt="Comprehension curves">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-comprehension-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./comprehension-curves.svg" alt="Comprehension curves">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-comprehension-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.3: How the relationship between abstraction and comprehension differs for novices and experts.
+</figcaption>
 </figure>
 </div>
 <p>This difference implies that the software that is quickest for a novice to comprehend will almost certainly be different from the software that an expert can understand most quickly, which is why design rules like <a href="../glossary/index.html#dry">Don't Repeat Yourself</a><!-- "Don't Repeat Yourself" --> should be followed by the word “however”. Duplicating some code so that it’s right in front of the reader may help people at one level of development, even if it makes long-term maintenance more difficult for people at another level. In the end, the only correct answer to the question, “What’s the best way to design this?” is, “For whom?”</p>

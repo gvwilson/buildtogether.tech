@@ -46,14 +46,14 @@ Because they're fun.
 :   At least, if they're done right.
 
 One goal of project courses is to move learners from left to right in
-[%f four-models-of-instruction %].
+@fig-four-models-of-instruction.
 The instructor's job is to mentor rather than to lecture;
 most of the learning will take place in the team or on your own.
 Using the terms of @sec-thinking,
 a project course is where your school starts treating you like a competent practitioner
 rather than like a novice.
 
-![Four models of instruction that shift control from instructors to learners.](./four-models-of-instruction.svg){fig-alt="Four models of instruction"}
+![Four models of instruction that shift control from instructors to learners.](./four-models-of-instruction.svg){#fig-four-models-of-instruction fig-alt="Four models of instruction"}
 
 There are as many ways to run a project course as there are instructors teaching them [@Fincher2001].
 The most important variable is whether your team has an actual customer or not.

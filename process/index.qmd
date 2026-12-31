@@ -22,10 +22,10 @@ fruitarian is secondary to eating better and exercising more.
 ## Process as Feedback Loops
 
 I think about process in terms of feedback loops<!-- "feedback loops" -->
-on different timescales ([%f feedback-loops %]).  Any particular team
+on different timescales (@fig-feedback-loops).  Any particular team
 emphasizes some of these and pays less attention to others.
 
-![Software development feedback loops on different timescales.](./feedback-loops.svg){fig-alt="Feedback loops"}
+![Software development feedback loops on different timescales.](./feedback-loops.svg){#fig-feedback-loops fig-alt="Feedback loops"}
 
 {{<g pair_programming "Pair programming" >}}<!-- "pair programming" -->.
 :   One programmer, the driver, does the typing, while the other, called the
@@ -150,7 +150,7 @@ meeting to stay organized and you will be in great shape.
 ## The Waterfall Model
 
 To start our exploration of the longer feedback loops in
-[%f feedback-loops %], let's look at a process that nobody uses, but which
+@fig-feedback-loops, let's look at a process that nobody uses, but which
 appears in almost every textbook. It's called the {{<g waterfall_model "waterfall model" >}}<!-- "waterfall model" "process!waterfall" -->,
 and it divides development into a series of discrete phases,
 each of which is completed before the next begins:
@@ -183,11 +183,11 @@ which shows the effort required to fix a bug based on when it is caught.
 
 In the 1970s and 1980s, Boehm showed that fixing bugs becomes more expensive as
 you move later and later in the development cycle [@Boehm1981]
-([%f boehms-curve %]).  Better tools and vastly more powerful computers have
+(@fig-boehms-curve).  Better tools and vastly more powerful computers have
 flattened Boehm's curve over the past thirty years, but it is still takes more
 effort to fix things later than earlier [@Dawson2010].
 
-![The cost of fixing bugs increases later in the development cycle.](./boehms-curve.svg){fig-alt="Boehm's Curve"}
+![The cost of fixing bugs increases later in the development cycle.](./boehms-curve.svg){#fig-boehms-curve fig-alt="Boehm's Curve"}
 
 Development teams deal with this in three ways.  The first is to ignore it.  If
 you're being paid a steady salary by a company that can survive delays and cost
@@ -476,13 +476,13 @@ users' needs that your original plan *wouldn't* satisfy could you help with?
 Figuring this out is one of a project manager's most important responsibilities
 [@Perri2018]; whatever you do, don't fall into the trap of thinking
 that you have to build something because you originally thought you should, or
-keep it because you have it.  As [%f feature-usage %] shows using data from
+keep it because you have it.  As @fig-feature-usage shows using data from
 [Neil Brown](@brown-neil)<!-- "Brown, Neil" --> and the [Blackbox](@blackbox) project<!-- "Blackbox
 project" -->, the frequency with which features
 are used drops off pretty quickly; sometimes only the tool's own developers use
 those in the {{<g long_tail "long tail" >}}.
 
-![Distribution of feature usage in BlueJ (data courtesy of Neil Brown).](./feature-usage.svg){fig-alt="Distribution of feature usage"}
+![Distribution of feature usage in BlueJ (data courtesy of Neil Brown).](./feature-usage.svg){#fig-feature-usage fig-alt="Distribution of feature usage"}
 
 ## Which Process Should You Use?
 

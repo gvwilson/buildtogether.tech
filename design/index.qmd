@@ -122,18 +122,18 @@ Schemas or data models.
 :   These can be fairly literal pictures of the tables in a database, possibly
     augmented with arrows to show what's a foreign key for what, or {{<g er_diagram "entity-relationship diagrams" >}}<!-- "entity-relationship diagram" "diagrams!entity-relationship" --> that also
     show which relationships are one-to-one, one-to-many, and so on
-    ([%f er-diagram %]).
+    (@fig-er-diagram).
 
-![An example of an entity-relationship diagram for students, instructors, and courses.](./er-diagram.svg){fig-alt="Entity-relationship diagram"}
+![An example of an entity-relationship diagram for students, instructors, and courses.](./er-diagram.svg){#fig-er-diagram fig-alt="Entity-relationship diagram"}
 
 The two kinds of diagram that I find most useful are ER diagrams and a
 combination of conceptual and {{<g use_case_map "use-case maps" >}}<!-- "use-case map" "diagrams!use-case map" --> [@Reekie2006].  The
 background of a use-case map is the system's conceptual architecture; the
 overlay traces what happens during a particular workflow
-([%f use-case-map %]).  I find these particularly useful for checking the behavior
+(@fig-use-case-map).  I find these particularly useful for checking the behavior
 of systems built from lots of {{<g microservice "microservices" >}}<!-- "microservice" -->.
 
-![An example of a use case map (from Reekie2006).](./use-case-map.png){fig-alt="Use case maps"}
+![An example of a use case map (from Reekie2006).](./use-case-map.png){#fig-use-case-map fig-alt="Use case maps"}
 
 <div class="callout" markdown="1">
 ### UML and why not
@@ -454,7 +454,7 @@ of functions (or meta-classes templated on object factories) into actual
 operations on actual data.
 
 More experienced programmers are more capable at both ends of the curve, but
-that's not the only thing that changes.  [%f comprehension-curves %]
+that's not the only thing that changes.  @fig-comprehension-curves
 compares a novice<!-- "code comprehension" "novice!code
 comprehension" -->'s comprehension curve with an expert<!-- "expert!code
 comprehension" -->'s.  Experts don't just understand more at all
@@ -463,7 +463,7 @@ levels of abstraction; their *preferred* level has also shifted so that
 side of the square whose area is the sum of the areas of the two squares whose
 sides are given by the first part and the second part".
 
-![How the relationship between abstraction and comprehension differs for novices and experts.](./comprehension-curves.svg){fig-alt="Comprehension curves"}
+![How the relationship between abstraction and comprehension differs for novices and experts.](./comprehension-curves.svg){#fig-comprehension-curves fig-alt="Comprehension curves"}
 
 This difference implies that the software that is quickest for a novice to
 comprehend will almost certainly be different from the software that an expert

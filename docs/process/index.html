@@ -46,11 +46,15 @@
 </blockquote>
 </div>
 <h2 data-number="17.1" id="process-as-feedback-loops"><span class="header-section-number">17.1</span> Process as Feedback Loops</h2>
-<p>I think about process in terms of feedback loops<!-- "feedback loops" --> on different timescales ([%f feedback-loops %]). Any particular team emphasizes some of these and pays less attention to others.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img src="./feedback-loops.svg" alt="Feedback loops"></p>
-<figcaption>Software development feedback loops on different timescales.</figcaption>
+<p>I think about process in terms of feedback loops<!-- "feedback loops" --> on different timescales (<a href="#fig-feedback-loops" class="quarto-xref">Figure&nbsp;<span>17.1</span></a>). Any particular team emphasizes some of these and pays less attention to others.</p>
+<div id="fig-feedback-loops" class="quarto-float quarto-figure quarto-figure-center" alt="Feedback loops">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-feedback-loops-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./feedback-loops.svg" alt="Feedback loops">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-feedback-loops-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;17.1: Software development feedback loops on different timescales.
+</figcaption>
 </figure>
 </div>
 <dl>
@@ -114,7 +118,7 @@ After checking everything in, you post a short message on the project’s Slack 
 </dl>
 <p>Three or four sessions a week like that from each person on the team plus a meeting to stay organized and you will be in great shape.</p>
 <h2 data-number="17.3" id="the-waterfall-model"><span class="header-section-number">17.3</span> The Waterfall Model</h2>
-<p>To start our exploration of the longer feedback loops in [%f feedback-loops %], let’s look at a process that nobody uses, but which appears in almost every textbook. It’s called the <a href="../glossary/index.html#waterfall_model">waterfall model</a><!-- "waterfall model" "process!waterfall" -->, and it divides development into a series of discrete phases, each of which is completed before the next begins:</p>
+<p>To start our exploration of the longer feedback loops in <a href="#fig-feedback-loops" class="quarto-xref">Figure&nbsp;<span>17.1</span></a>, let’s look at a process that nobody uses, but which appears in almost every textbook. It’s called the <a href="../glossary/index.html#waterfall_model">waterfall model</a><!-- "waterfall model" "process!waterfall" -->, and it divides development into a series of discrete phases, each of which is completed before the next begins:</p>
 <ol type="1">
 <li><p>Gather requirements.</p></li>
 <li><p>Analyze them to produce <a href="../glossary/index.html#schema">data schemas</a> and <a href="../glossary/index.html#business_rule">business rules</a>.</p></li>
@@ -126,11 +130,15 @@ After checking everything in, you post a short message on the project’s Slack 
 <p>This process was first described in <span class="citation" data-cites="Royce1970">(<a href="../bibliography/index.html#ref-Royce1970" role="doc-biblioref">Royce 1970</a>)</span> as something that couldn’t possibly work. In real life, we always learn things in later stages that we couldn’t reasonably have anticipated in earlier ones, which means we constantly have to go back and revise earlier decisions. If we <em>do</em> try to figure out every detail in advance, we quickly succumb to analysis paralysis<!-- "analysis
 paralysis" -->.</p>
 <p>Every real software development processes attempts to resolve the tension between doing things once and spending so much time on planning that we never actually do anything. In order to understand the differences between them it helps to look at the <a href="../glossary/index.html#boehm_curve">Boehm Curve</a><!-- "Boehm Curve" -->, which shows the effort required to fix a bug based on when it is caught.</p>
-<p>In the 1970s and 1980s, Boehm showed that fixing bugs becomes more expensive as you move later and later in the development cycle <span class="citation" data-cites="Boehm1981">(<a href="../bibliography/index.html#ref-Boehm1981" role="doc-biblioref">Boehm 1981</a>)</span> ([%f boehms-curve %]). Better tools and vastly more powerful computers have flattened Boehm’s curve over the past thirty years, but it is still takes more effort to fix things later than earlier <span class="citation" data-cites="Dawson2010">(<a href="../bibliography/index.html#ref-Dawson2010" role="doc-biblioref">Dawson et al. 2010</a>)</span>.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img src="./boehms-curve.svg" alt="Boehm's Curve"></p>
-<figcaption>The cost of fixing bugs increases later in the development cycle.</figcaption>
+<p>In the 1970s and 1980s, Boehm showed that fixing bugs becomes more expensive as you move later and later in the development cycle <span class="citation" data-cites="Boehm1981">(<a href="../bibliography/index.html#ref-Boehm1981" role="doc-biblioref">Boehm 1981</a>)</span> (<a href="#fig-boehms-curve" class="quarto-xref">Figure&nbsp;<span>17.2</span></a>). Better tools and vastly more powerful computers have flattened Boehm’s curve over the past thirty years, but it is still takes more effort to fix things later than earlier <span class="citation" data-cites="Dawson2010">(<a href="../bibliography/index.html#ref-Dawson2010" role="doc-biblioref">Dawson et al. 2010</a>)</span>.</p>
+<div id="fig-boehms-curve" class="quarto-float quarto-figure quarto-figure-center" alt="Boehm's Curve">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-boehms-curve-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./boehms-curve.svg" alt="Boehm's Curve">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-boehms-curve-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;17.2: The cost of fixing bugs increases later in the development cycle.
+</figcaption>
 </figure>
 </div>
 <p>Development teams deal with this in three ways. The first is to ignore it. If you’re being paid a steady salary by a company that can survive delays and cost overruns in your project, or if you’re willing to give up your evenings and weekends, then this approach still doesn’t make much sense, but a lot of people adopt it anyway.</p>
@@ -224,12 +232,16 @@ You can either do less testing (which is quickly self-defeating) or update the s
 <p>When disaster strikes, doctors do triage to determine who will survive without immediate treatment, who won’t even with treatment, and who can only be saved if they are treated right away. Similarly, one of a project manager’s main responsibilities is to <a href="../glossary/index.html#triage">triage</a><!-- "triage" --> the issues in a project’s issue tracker<!-- "issue tracker!helping triage" "triage!using issue
 tracker" --> (<a href="../communicate/index.html" class="quarto-xref"><span>Chapter 9</span></a>) periodically and adjust the schedule accordingly. The effort-importance grid<!-- "effort-importance grid!helping
 triage" --> that you drew at the start will help with this: by the time you are a few weeks into your project, you should be able to update the effort estimates, add newly-discovered issues, and draw up a more realistic plan.</p>
-<p>But as well as cutting features, you can use what you have learned about the users’ needs to revise the spec. What features do you now believe are unlikely to be used? Which ones could be consolidated? Most importantly, which of the users’ needs that your original plan <em>wouldn’t</em> satisfy could you help with? Figuring this out is one of a project manager’s most important responsibilities <span class="citation" data-cites="Perri2018">(<a href="../bibliography/index.html#ref-Perri2018" role="doc-biblioref">Perri 2018</a>)</span>; whatever you do, don’t fall into the trap of thinking that you have to build something because you originally thought you should, or keep it because you have it. As [%f feature-usage %] shows using data from <a href="https://twistedsquare.com/">Neil Brown</a><!-- "Brown, Neil" --> and the <a href="https://bluej.org/blackbox/">Blackbox</a> project<!-- "Blackbox
+<p>But as well as cutting features, you can use what you have learned about the users’ needs to revise the spec. What features do you now believe are unlikely to be used? Which ones could be consolidated? Most importantly, which of the users’ needs that your original plan <em>wouldn’t</em> satisfy could you help with? Figuring this out is one of a project manager’s most important responsibilities <span class="citation" data-cites="Perri2018">(<a href="../bibliography/index.html#ref-Perri2018" role="doc-biblioref">Perri 2018</a>)</span>; whatever you do, don’t fall into the trap of thinking that you have to build something because you originally thought you should, or keep it because you have it. As <a href="#fig-feature-usage" class="quarto-xref">Figure&nbsp;<span>17.3</span></a> shows using data from <a href="https://twistedsquare.com/">Neil Brown</a><!-- "Brown, Neil" --> and the <a href="https://bluej.org/blackbox/">Blackbox</a> project<!-- "Blackbox
 project" -->, the frequency with which features are used drops off pretty quickly; sometimes only the tool’s own developers use those in the <a href="../glossary/index.html#long_tail">long tail</a>.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img src="./feature-usage.svg" alt="Distribution of feature usage"></p>
-<figcaption>Distribution of feature usage in BlueJ (data courtesy of Neil Brown).</figcaption>
+<div id="fig-feature-usage" class="quarto-float quarto-figure quarto-figure-center" alt="Distribution of feature usage">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-feature-usage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./feature-usage.svg" alt="Distribution of feature usage">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-feature-usage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;17.3: Distribution of feature usage in BlueJ (data courtesy of Neil Brown).
+</figcaption>
 </figure>
 </div>
 <h2 data-number="17.8" id="which-process-should-you-use"><span class="header-section-number">17.8</span> Which Process Should You Use?</h2>

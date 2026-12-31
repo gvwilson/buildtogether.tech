@@ -164,9 +164,9 @@ Get a piece of paper and draw
 {{<g effort_importance_grid "a 3×3 grid" >}}<!-- "effort-importance grid" -->.
 The X axis is effort: label its divisions "minutes", "hours", and "days".
 The Y axis is time: label it "low", "medium", and "high".
-You should wind up with something like [%f effort-importance %].
+You should wind up with something like @fig-effort-importance.
 
-![An example of an effort/importance matrix.](./effort-importance.svg){fig-alt="Effort/importance matrix"}
+![An example of an effort/importance matrix.](./effort-importance.svg){#fig-effort-importance fig-alt="Effort/importance matrix"}
 
 Next,
 put everything you need to do somewhere on the grid,
