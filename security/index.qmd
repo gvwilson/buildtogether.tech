@@ -4,7 +4,7 @@ Companies, universities, and other institutions have mostly failed to protect us
 from online threats: nothing happens to them if they don't, and as
 Bruce Schneier[%i "Schneier, Bruce" %] has pointed out, their business models
 are designed to put the cost of security failures on users
-[%b Schneier2021 %]. As a result, much of what we are forced to go through
+[@Schneier2021]. As a result, much of what we are forced to go through
 is [%g security_theater "security theater" %][%i "security theater" %]
 intended to make us believe something is being done rather than to actually make
 us safer: forcing people to change passwords every three months encourages
@@ -12,10 +12,10 @@ people to choose memorable (and therefore easy-to-guess) passwords, while all
 that random searches of backpacks and bags at the entrance to the subway do is
 encourage a would-be attacker to go to another entrance.
 
-It doesn't have to be like this.  As [%b Schneier2019 %] points out, most
+It doesn't have to be like this.  As [@Schneier2019] points out, most
 security breaches are a result of poor design and rather than Hollywood-style
 hacking.  If we think about the threats people actually face, we can build
-systems that are safer to use [%b Smalls2021 %].
+systems that are safer to use [@Smalls2021].
 
 <div class="callout" markdown="1">
 ### Privacy is a right
@@ -45,7 +45,7 @@ this is to pay attention to what's happening and respond accordingly.  However,
 being on guard all the time is exhausting; Edward
 Snowden[%i "Snowden, Edward" %] and the journalists who worked with him took extraordinary
 measures to safeguard themselves against [%g state_level_actor "state-level
-actors" %] [%b Snowden2019 %], but most of us aren't involved in issues
+actors" %] [@Snowden2019], but most of us aren't involved in issues
 of national security and don't need to take those kinds of precautions.
 Instead, we typically face one of three kinds of threat:
 
@@ -59,7 +59,7 @@ Instead, we typically face one of three kinds of threat:
 
 -   [%g intimate_threat "Intimate threats" %][%i "intimate threat" "threat!intimate" %] come from people who know their targets' passwords or have a
     chance to install spyware on their targets' devices (which abusers
-    frequently do [%b Leitao2019 %]). For example, Elena has ended an
+    frequently do [@Leitao2019]). For example, Elena has ended an
     unhappy relationship and is rebuilding her life.  Her ex, Eric, is obsessed
     with the idea that she left him for someone else and is now stalking her.
     He knows the IDs she uses on social media, some of her old passwords, and
@@ -91,7 +91,7 @@ How can you help counter these threats?
 
 1.  Do code reviews to ensure that programmers aren't inserting
     [%g back_door "back doors" %][%i "code review!for security" %] in software
-    [%b Sharma2021 %] or accidentally leaving access points intended
+    [@Sharma2021] or accidentally leaving access points intended
     solely for testing.
 
 ## Authentication
@@ -267,7 +267,7 @@ information leakage.
 Here are some things you can do as a developer to support these rules:
 
 1.  Don't store any information you don't have to, or only store it in encrypted
-    form [%b Wayner2009 %].
+    form [@Wayner2009].
 
 1.  Charge people for your software or the service you provide rather than
     relying on ads or selling their data. You won't see the kind of growth that
@@ -389,7 +389,7 @@ the safer all of us will be. As a programmer, you can push for this:
 ## An Example Attack
 
 Dozens of books have been written about the mechanics of computer security
-[%b Easttom2019 McDonald2020 Seitz2021 %].  We won't try to cover all of
+[@Easttom2019;@McDonald2020;@Seitz2021].  We won't try to cover all of
 that here, but it wouldn't feel right to wrap up this chapter without showing
 you at least one software exploit that's unfortunately still quite common.
 

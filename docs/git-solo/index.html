@@ -40,12 +40,12 @@
 <li><p>In order to share files with other people (or to create a backup, which is really just a way to share files with your future self) people would [%g push_git “push” %] the contents of their copy to the main repository. To get other people’s work, they would [%g pull_git “pull” %] changes from the main repository and combine them with their own work.</p></li>
 </ol>
 <p>Centralized version control systems have largely been replaced by [%g decentralized_system “decentralized” %][%i “version control!decentralized” %] ones, and in particular by <a href="https://git-scm.com/">Git</a>[%i “version control!Git” “Git” %]. In theory, Git doesn’t need a main repository: developers can merge the contents of any repository into any other. In practice, almost every project designates one repository as the master copy so that people know where to look to find the current state of the project.</p>
-<p>Unfortunately, Git has a needlessly complicated interface. [%b PerezDeRosso2013 %] found that even experienced users have a [%g mental_model “mental model” %][%i “mental model!Git” %] of how it works that contradicts its actual operation in important ways, and each of those contradictions produces a steady stream of “what the hell?” moments. Other distributed version control systems like <a href="https://www.mercurial-scm.org/">Mercurial</a>[%i “version control!Mercurial” “Mercurial (version control)” %] are proof that this complexity and pain are unnecessary. The fact that most people don’t immediately realize that [the random Git manual page generator][git-man-page-generator] is a hoax[%i “Git!interface (indistinguishable from hoax)” %] says a lot as well.</p>
-<p>So why do people keep using Git[%i “Git!reasons for popularity” %]? The answer these days is, “Because it’s the tax they have to pay in order to use <a href="https://github.com/">GitHub</a>.” At the time of writing, GitHub has over 40 million users and hosts over 28 million public repositories, including those for many well-known open source projects. It is easily the most popular [%g software_portal “software portal” %][%i “software portal!GitHub” %] in existence, and offers all of the tools a small software team needs. Other portals exist, such as <a href="https://bitbucket.org/">Bitbucket</a>[%i “Bitbucket” “software portal!Bitbucket” %] and <a href="https://gitlab.com/">GitLab</a>[%i “GitLab” “software portal!GitLab” %], but GitHub’s share of the educational market is even larger than its share among professional developers. If you’re using anything in class, you’re almost certainly using it, and it’s probably helping you become a better programmer [%b Hsing2019 %].</p>
+<p>Unfortunately, Git has a needlessly complicated interface. <span class="citation" data-cites="PerezDeRosso2013">(<a href="../bibliography/index.html#ref-PerezDeRosso2013" role="doc-biblioref">Rosso and Jackson 2013</a>)</span> found that even experienced users have a [%g mental_model “mental model” %][%i “mental model!Git” %] of how it works that contradicts its actual operation in important ways, and each of those contradictions produces a steady stream of “what the hell?” moments. Other distributed version control systems like <a href="https://www.mercurial-scm.org/">Mercurial</a>[%i “version control!Mercurial” “Mercurial (version control)” %] are proof that this complexity and pain are unnecessary. The fact that most people don’t immediately realize that [the random Git manual page generator][git-man-page-generator] is a hoax[%i “Git!interface (indistinguishable from hoax)” %] says a lot as well.</p>
+<p>So why do people keep using Git[%i “Git!reasons for popularity” %]? The answer these days is, “Because it’s the tax they have to pay in order to use <a href="https://github.com/">GitHub</a>.” At the time of writing, GitHub has over 40 million users and hosts over 28 million public repositories, including those for many well-known open source projects. It is easily the most popular [%g software_portal “software portal” %][%i “software portal!GitHub” %] in existence, and offers all of the tools a small software team needs. Other portals exist, such as <a href="https://bitbucket.org/">Bitbucket</a>[%i “Bitbucket” “software portal!Bitbucket” %] and <a href="https://gitlab.com/">GitLab</a>[%i “GitLab” “software portal!GitLab” %], but GitHub’s share of the educational market is even larger than its share among professional developers. If you’re using anything in class, you’re almost certainly using it, and it’s probably helping you become a better programmer <span class="citation" data-cites="Hsing2019">(<a href="../bibliography/index.html#ref-Hsing2019" role="doc-biblioref">Hsing and Gennarelli 2019</a>)</span>.</p>
 <div>
 <blockquote>
 <p><strong>Why can’t we fix it?</strong></p>
-<p>If Git’s interface is a problem, why can’t we build a new one? [%b PerezDeRosso2016 %] tried, but as they report, the gravity of the existing interface is simply too powerful: as soon as people run into a problem and start searching online for solutions, they’re thrown back into the world of original Git.</p>
+<p>If Git’s interface is a problem, why can’t we build a new one? <span class="citation" data-cites="PerezDeRosso2016">(<a href="../bibliography/index.html#ref-PerezDeRosso2016" role="doc-biblioref">Rosso and Jackson 2016</a>)</span> tried, but as they report, the gravity of the existing interface is simply too powerful: as soon as people run into a problem and start searching online for solutions, they’re thrown back into the world of original Git.</p>
 </blockquote>
 </div>
 <p>This chapter won’t try to teach you Git from scratch: [GitHub’s guides][github-guides] and <a href="https://www.atlassian.com/git/tutorials">the Atlassian Git tutorial</a> do an excellent job of that, as does <a href="https://swcarpentry.github.io/git-novice/">the Carpentries lesson on Git</a>. Instead, we will review the basics that we hope you have learned previously, then look at how to use Git and GitHub to collaborate in [%x git-team %]. We will show the commands as if you were running them in the Unix shell, but we recommend that you use a graphical interface[%i “Git!graphical interface” %] like <a href="https://www.gitkraken.com/">GitKraken</a>, <a href="https://www.sourcetreeapp.com/">SourceTree</a>, or the one that comes with your IDE[%i “IDE” %] ([%x tooling %]). These are layered on top of the commands we are going to discuss, so they (should) all work the same way.</p>
@@ -64,7 +64,7 @@
 <div>
 <blockquote>
 <p><strong>Don’t mess</strong></p>
-<p>Don’t edit the files in your <code>.git</code> directory yourself—it will have the same unfortunate effect as editing a spreadsheet or an image as if it was a text file. If you’d like to know more about what they’re for and how Git uses them, please see [%b Chacon2014 %] or [%b Cook2019 %].</p>
+<p>Don’t edit the files in your <code>.git</code> directory yourself—it will have the same unfortunate effect as editing a spreadsheet or an image as if it was a text file. If you’d like to know more about what they’re for and how Git uses them, please see <span class="citation" data-cites="Chacon2014">(<a href="../bibliography/index.html#ref-Chacon2014" role="doc-biblioref">Chacon and Straub 2014</a>)</span> or <span class="citation" data-cites="Cook2019">(<a href="../bibliography/index.html#ref-Cook2019" role="doc-biblioref">Cook 2016</a>)</span>.</p>
 </blockquote>
 </div>
 <p>If your instructor or one of your teammates has already created a project, you won’t use <code>git init</code>. Instead, you will use <code>git clone</code> followed by the project’s URL to get a local copy called a [%g clone_git “clone” %][%i “Git!cloning project” %]. For example, if you want a clone of this book, you can do this:</p>
@@ -196,6 +196,23 @@
 </ol>
 <p>The hardest thing about using a branch-per-feature workflow is sticking to it for small changes. As the first point in the list above suggests, most people are pragmatic about this on small projects; on large ones, where dozens of people might be committing, even the smallest and most innocuous change needs to be in its own branch so that it can be reviewed (which we discuss below).</p>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Chacon2014" class="csl-entry" role="listitem">
+Chacon, Scott, and Ben Straub. 2014. <em>Pro Git</em>. Apress. ISBN 978-1484200773.
+</div>
+<div id="ref-Cook2019" class="csl-entry" role="listitem">
+Cook, Mary Rose. 2016. <em>Gitlet</em>. <a href="http://gitlet.maryrosecook.com/">http://gitlet.maryrosecook.com/</a>.
+</div>
+<div id="ref-Hsing2019" class="csl-entry" role="listitem">
+Hsing, Courtney, and Vanessa Gennarelli. 2019. <span>“Using GitHub in the Classroom Predicts Student Learning Outcomes and Classroom Experiences.”</span> <em>Proc. SIGCSE’19</em>. <a href="https://doi.org/10.1145/3287324.3287460">https://doi.org/10.1145/3287324.3287460</a>.
+</div>
+<div id="ref-PerezDeRosso2013" class="csl-entry" role="listitem">
+Rosso, Santiago Perez De, and Daniel Jackson. 2013. <span>“What’s Wrong with <span>Git</span>?”</span> <em>Proc. Onward!’13</em>. <a href="https://doi.org/10.1145/2509578.2509584">https://doi.org/10.1145/2509578.2509584</a>.
+</div>
+<div id="ref-PerezDeRosso2016" class="csl-entry" role="listitem">
+Rosso, Santiago Perez De, and Daniel Jackson. 2016. <span>“Purposes, Concepts, Misfits, and a Redesign of <span>Git</span>.”</span> <em>Proc. OOPSLA’16</em>. <a href="https://doi.org/10.1145/2983990.2984018">https://doi.org/10.1145/2983990.2984018</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

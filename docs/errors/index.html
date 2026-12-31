@@ -71,7 +71,7 @@
 <p>This message tells us the problem is with the type of file we’re trying to process, but it still doesn’t tell us what file types are supported, which means we have to rely on guesswork or read the source code. Telling the user that a file isn’t a [%g csv “CSV” %] file makes it clear that the program only works with files of that type, but since we don’t actually check the content of the file, this message could confuse someone who has comma-separated values saved in a <code>.txt</code> file. An even better message[%i “error message!writing helpful” %] would therefore be:</p>
 <p>[%inc helpful_error_msg.txt %]</p>
 <p>This message tells us exactly what the criteria are to avoid the error.</p>
-<p>Error messages are often the first thing people read about a piece of software, so they should be its most carefully written documentation. A web search for “writing good error messages” turns up hundreds of hits, but recommendations are often more like gripes than guidelines and are usually not backed up by evidence. What research there is gives us the following rules [%b Becker2016 %]:</p>
+<p>Error messages are often the first thing people read about a piece of software, so they should be its most carefully written documentation. A web search for “writing good error messages” turns up hundreds of hits, but recommendations are often more like gripes than guidelines and are usually not backed up by evidence. What research there is gives us the following rules <span class="citation" data-cites="Becker2016">(<a href="../bibliography/index.html#ref-Becker2016" role="doc-biblioref">Becker et al. 2016</a>)</span>:</p>
 <dl>
 <dt>Tell the user what they did, not what the program did.</dt>
 <dd>
@@ -142,6 +142,11 @@ This rule can be hard to enforce when error messages are written by several diff
 </blockquote>
 </div>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Becker2016" class="csl-entry" role="listitem">
+Becker, Brett A., Graham Glanville, Ricardo Iwashima, Claire McDonnell, Kyle Goslin, and Catherine Mooney. 2016. <span>“Effective Compiler Error Message Enhancement for Novice Programming Students.”</span> <em>CSE</em> 26 (2-3). <a href="https://doi.org/10.1080/08993408.2016.1225464">https://doi.org/10.1080/08993408.2016.1225464</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

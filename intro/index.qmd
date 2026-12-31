@@ -136,7 +136,7 @@ Any errors, omissions, or misunderstandings that remain are entirely our fault.
 [% thanks %]
 
 Some of this material originally appeared in 
-[%b Sholler2019 Wilson2019 Irving2021 Smalls2021 %];
+[@Sholler2019;@Wilson2019;@Irving2021;@Smalls2021];
 I'm grateful to [Taylor & Francis](@taylor-francis)[%i "Taylor & Francis" %],
 [PLoS](@plos)[%i "PLoS" %],
 and my co-authors for making available under open licenses.

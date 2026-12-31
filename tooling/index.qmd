@@ -16,7 +16,7 @@ the sections below discuss some other tools you might want in your toolbox.  You
 shouldn't try to adopt all of them in a single semester unless the focus of your
 project course is to try out as many tools as possible (which is actually a good
 theme for a project course).  If you'd rather not improve your tools, but are
-afraid that someone on your team might want to do so, [%b Farmer2006 %] is
+afraid that someone on your team might want to do so, [@Farmer2006] is
 a not-entirely-serious guide to preventing something new from being adopted.
 
 ## Programming Language
@@ -46,7 +46,7 @@ its speed has less effect than you'd think.
 That said, there are three things to keep in mind:
 
 Some languages are easier to learn[%i "programming language!ease of learning" %] than others.
-:   [%b Stefik2013 %] did a controlled experiment to see how quickly
+:   [@Stefik2013] did a controlled experiment to see how quickly
     people could learn to recognize correct and incorrect syntax in several
     different languages. They found that [%g curly_brace_language "curly-brace languages" %] like Java[%i "Java" %] and Perl[%i "Perl" %] were as hard for people
     to learn as a language with a randomly designed syntax. (They rolled
@@ -61,7 +61,7 @@ Static typing helps, but only a little.
     one like Python[%i "Python" %] doesn't require them, though you can add
     them if you want, while TypeScript[%i "TypeScript" %] adds types as
     a layer on top of JavaScript[%i "JavaScript" %].
-    [%b Endrikat2014 %] found that declaring types does add complexity to
+    [@Endrikat2014] found that declaring types does add complexity to
     programs, but it pays off fairly quickly by acting as documentation and by
     making [%g auto_completion "auto-completion" %][%i "auto-completion" %]
     more accurate.
@@ -70,10 +70,10 @@ The most important thing about a language is its community.
 :   Some programming communities work hard to welcome newcomers and treat
     everyone respectfully. Others are more likely to call naïve questions
     "stupid" or to make excuses when their
-    leaders harass people[%i "Linux!toxic leadership" %] [%b Cohen2018 %]. As a junior programmer,
+    leaders harass people[%i "Linux!toxic leadership" %] [@Cohen2018]. As a junior programmer,
     you will learn more from the former than from the latter.
 
-[%b Stefik2017 %] is a good short summary of what we know and why we
+[@Stefik2017] is a good short summary of what we know and why we
 believe it's true. If someone disagrees with it, ask them to show you their
 evidence.
 
@@ -215,13 +215,13 @@ yet—but it will make all of your front-end work a lot easier.
 
 After a debugger, the most under-appreciated power of most IDEs is their ability
 to [%g refactoring "refactor" %][%i "refactoring" %] code, i.e., to change
-its structure without changing what it does [%b Fowler2018 %].  It is just
+its structure without changing what it does [@Fowler2018].  It is just
 as much a part of programming as writing code in the first place: nobody gets
 things right the first time, and needs or insights can change over time
-[%b Brand1995 %].
+[@Brand1995].
 
 Some common refactoring patterns include "hoist repeated calculation out of
-loop" and "replace repeated test with flag". As [%b Kerievsky2004 %]
+loop" and "replace repeated test with flag". As [@Kerievsky2004]
 showed, many refactorings make code fit a design pattern or move code from one
 design pattern to another.  If you highlight a variable name in an IDE like VS
 Code and say, "Rename", it parses the code to find all uses of that variable and
@@ -292,7 +292,7 @@ something larger.
 
 If you want to go one big step further, you can start using modeling tools like
 [Alloy](@alloy)[%i "Alloy" "modeling tools!Alloy" %]
-[%b Jackson2016 %] and [TLA+](@tla-plus)[%i "TLA+" "modeling tools!TLA+" %] [%b Wayne2018 %].
+[@Jackson2016] and [TLA+](@tla-plus)[%i "TLA+" "modeling tools!TLA+" %] [@Wayne2018].
 Instead of analyzing source code,
 you use these tools to build and analyze a [%g model "model" %] of what the code is supposed to do
 so that you can look for flaws in your algorithms.

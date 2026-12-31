@@ -1,7 +1,7 @@
 # Teams
 
 Most people learn better together than they do on their own
-[%b Michaelson2004 %].  As long as their teams work well[%i "teams!learning
+[@Michaelson2004].  As long as their teams work well[%i "teams!learning
 benefits of" %], they achieve higher grades, retain information
 longer, are less likely to drop out of school, and graduate with better
 communication skills and a better understanding of what will be expected of them
@@ -47,7 +47,7 @@ more difficult.
 
 Many students prefer to select[%i "teams!selecting" %] their teammates,
 and students with high grades tend to want teammates with a similar profile.
-[%b Post2020 %] found that matching students by grade led to a small
+[@Post2020] found that matching students by grade led to a small
 improvement in outcomes, with a larger impact on team grades than on individual
 ones. The same study found that members of self-selected teams were more likely
 to already have friends[%i "teams!effect of having friends on" %] on
@@ -57,7 +57,7 @@ because people are less willing to hold friends accountable for missed work).
 One surprising finding is that having students with a range of grades[%i "teams!benefits of
 diverse ability levels" %] in the same team either has no
 effect or improves outcomes *for everyone*
-[%b Mosher2013 Donovan2018 Farland2019 Auvinen2020 %].  It's easy to see
+[@Mosher2013;@Donovan2018;@Farland2019;@Auvinen2020].  It's easy to see
 how this benefits teams of weak students: they are likely to get coaching from
 their stronger teammates. One theory for why it also helps stronger students is
 that the best way to learn something is to explain it to someone else; bringing
@@ -74,7 +74,7 @@ course with questions about the project work, your mark on it may depend on how
 much you know about your teammates' work ([%x delivery %]).
 
 The most powerful argument for instructors selecting teams, though, is that's
-how it works in the real world [%b Oakley2004 %].  You probably won't get
+how it works in the real world [@Oakley2004].  You probably won't get
 to pick your colleagues if you join a company or an academic research group.
 Instead, you'll be put on a project and expected to work well with whoever else
 is on it. Your performance will depend as much on your ability to get along with
@@ -87,7 +87,7 @@ minority groups are more likely to drop out of computer science than other
 students, particularly in first and second year, and one of the main reasons is
 feeling isolated or out of place. Research has shown that putting at-risk
 students together in the first couple of years can mitigate this problem
-[%b Margolis2002 %]. It is less necessary in upper years, since by then
+[@Margolis2002]. It is less necessary in upper years, since by then
 students have a stronger commitment to whatever program they're in, but it still
 helps to prevent some of the problems discussed in the next section.
 
@@ -155,8 +155,8 @@ programming—after all, why play a game that's unfair?
 
 Programming[%i "history of computing" %] was originally considered a
 female occupation, but as it became more lucrative it came to be viewed as
-"naturally" male.  [%b Abbate2012 %] and [%b Ensmenger2012 %]
-describe how this happened, while [%b Hicks2018 %] looks at how Britain
+"naturally" male.  [@Abbate2012] and [@Ensmenger2012]
+describe how this happened, while [@Hicks2018] looks at how Britain
 lost its early dominance in computing by systematically discriminating against
 its most qualified workers: women.  Some men become quite uncomfortable whenever
 this is brought up, but we need to learn how to discuss our own history if we
@@ -167,13 +167,13 @@ change society tomorrow.
 ## Division of Labor
 
 There are many ways to divide project work between team members, and as
-[%b Conway1968 %] observed, the software you get will reflect the division
-of labor, a phenomenon known as [%g conways_law "Conway's Law" %][%i "Conway's Law" %] or [%g sociotechnical_congruence "socio-technical congruence" %][%i "sociotechnical congruence" %] [%b Cataldo2008 %]. In a
+[@Conway1968] observed, the software you get will reflect the division
+of labor, a phenomenon known as [%g conways_law "Conway's Law" %][%i "Conway's Law" %] or [%g sociotechnical_congruence "socio-technical congruence" %][%i "sociotechnical congruence" %] [@Cataldo2008]. In a
 [%g modular_decomposition "modular decomposition" %][%i "modular decomposition" "allocating work!modular decomposition" %], each person is
 responsible for one part of the program. For example, one person might design
 and build the GUI, while another writes the database interface, and a third
 implements the business rules. Having people own parts of the code like this
-produces lower failure rates in industry [%b Bird2011 %], but is generally
+produces lower failure rates in industry [@Bird2011], but is generally
 a bad strategy in a course project:
 
 1.  It increases the risk of people from marginalized groups being assigned
@@ -208,11 +208,11 @@ well they work.
 <div class="callout" markdown="1">
 ### The Dunning-Kruger effect[%i "Dunning-Kruger effect" %]
 
-[%b Kruger1999 %] reported that people who know a subject well can usually
+[@Kruger1999] reported that people who know a subject well can usually
 estimate their knowledge accurately, but people who don't will often
 overestimate their competence because they don't know what they don't know.
 More recent work has cast doubt on this finding: it could simply be an artifact
-of the way the original researchers did their statistics [%b Jarry2020 %].
+of the way the original researchers did their statistics [@Jarry2020].
 Either way, you should never trust self-reported expertise, as there's no easy
 way to tell if someone really knows what they're talking about or if what
 they're actually reporting is their self-esteem.
@@ -248,7 +248,7 @@ there when you need it.
 ### Clarity
 
 No matter how you allocate work, make sure that everyone understands who is
-doing what, when. As [%b Barke2019 %] found, actual roles can be fluid;
+doing what, when. As [@Barke2019] found, actual roles can be fluid;
 what matters most is that team members understand and accept their
 responsibilities and everyone else's at any particular moment.
 </div>
@@ -338,7 +338,7 @@ Asking people on a team to rate their peers[%i "peer evaluation" %] is
 a common practice in industry.  Instructors sometimes shy away from it because
 they're afraid students will gives everyone in the team a high rating in order
 to boost grades. However, this actually occurs fairly infrequently
-[%b Kaufman2000 %].
+[@Kaufman2000].
 
 What's more, as long as evaluation is based on observables, rather than
 personality traits, peer assessment can actually be as accurate as assessment by
@@ -396,7 +396,7 @@ Not everything worth doing should be done.
 
 Success is a habit.
 :   The more you follow a routine, the more your brain will be able to focus on
-    the right things at the right time. [%b Gawande2011 %] found that
+    the right things at the right time. [@Gawande2011] found that
     checklists[%i "checklists!benefits of" %] improve results even for
     experts, and [%x important %] talked about the value of to-do lists for
     managing your time. Making these a habit reduce cognitive load[%i "cognitive

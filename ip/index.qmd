@@ -100,7 +100,7 @@ the project's long-term sustainability.
 Every creative work automatically has some sort of license; the only question is
 whether authors and users know what it is and choose to enforce it.  Choosing a
 license for a project can be complex, not least because the law hasn't kept up
-with everyday practice; [%b Lindberg2008 %] is a good exploration of these
+with everyday practice; [@Lindberg2008] is a good exploration of these
 issues if you want details.  Depending on country, institution, and job role,
 most creative works are automatically eligible for intellectual property
 protection.  However, members of the team may have different levels of copyright
@@ -122,7 +122,7 @@ users may wind up operating under different licensing structures.
 Don't write your own license.[%i "license!why not to write your own" %]
 Legalese is a highly technical language, and words don't mean what you think
 they do.  What's more, it's often hard to understand the interactions between
-multiple licenses on different kinds of material [%b Almeida2017 %].
+multiple licenses on different kinds of material [@Almeida2017].
 </div>
 
 Just as the project's Code of Conduct is usually placed in a root-level file
@@ -226,7 +226,7 @@ usually referred two using the two-letter abbreviations listed below:
 <div class="callout" markdown="1">
 ### Why be open?
 
-[%b Hippel2006 %] reports that 85% of all interesting innovations in all
+[@Hippel2006] reports that 85% of all interesting innovations in all
 industries come not from the suppliers but from the users.  The more open work
 is, the better able users are to tinker with it and do things that the first
 contributors would never have thought of trying.

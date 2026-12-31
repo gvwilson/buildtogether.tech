@@ -58,7 +58,7 @@
 <li><p>other issues that might be related.</p></li>
 </ul>
 <p>This is a lot more information than student projects require. In addition, students are almost always working on several courses at once, and it’s common for students to have to put their team project aside for a few days to work on assignments for other courses. For these reasons, I’ve found that most student teams won’t actually use anything more sophisticated than a web-base to-do list unless they’re forced to by the grading scheme. In that case, most come away with the impression that issues are something you only use when you have to.</p>
-<p>So what does a good issue look like? [%b Bettenburg2008 %] found that the information users supply when they file a bug report tends not to be that which the relevant developers need the most, and most importantly, it differs in fairly predictable ways and for understandable reasons. Here’s one I filed for the duplicate file finder reviewed in [%x git-team %]:</p>
+<p>So what does a good issue look like? <span class="citation" data-cites="Bettenburg2008">(<a href="../bibliography/index.html#ref-Bettenburg2008" role="doc-biblioref">Bettenburg et al. 2008</a>)</span> found that the information users supply when they file a bug report tends not to be that which the relevant developers need the most, and most importantly, it differs in fairly predictable ways and for understandable reasons. Here’s one I filed for the duplicate file finder reviewed in [%x git-team %]:</p>
 <p>[%inc bug-report.txt %]</p>
 <p>The ID on the first line is assigned by the issue tracker, an often serves as a shorthand name for the issue in conversation. (“Hey, is anyone working on number fifty-five yet?”) The date is in [%g utc “UTC” %][%i “issue!timestamps” %] so that it is unambiguous: while your team may all be in one place, it’s increasingly likely that you are scattered across several time zones.</p>
 <p>The title[%i “issue!good titles” %] on line 3 is probably the most important part of the issue. Projects will accumulate hundreds of issues over time; a good subject line makes it much easier to find the ones you need. The <code>type</code>, <code>severity</code>, and <code>labels</code> fields also improve [%g discoverability “discoverability” %][%i “discoverability!of issues” %]; while <code>type</code> and <code>severity</code> could be labels, having them in fields of their own makes it easier to sort and filter issues.</p>
@@ -135,7 +135,7 @@ This issue is a duplicate of one that’s already in the system. Issues marked t
 <p>Every email client allows you to set up [%g “mail_filter” “filters” %][%i “email!filters” %] that automatically flag messages matching certain patterns or file them in particular mailboxes. I have fourteen of these set up right now to organize messages belonging to particular projects; it only took a couple of minutes, and it means that when I check mail in the morning or after lunch, everything is set up for me to focus on one topic at a time.</p>
 </blockquote>
 </div>
-<p>Software portals[%i “software portal!communication tools” %] provide many other ways to communicate, which project members use in a wide variety of ways [%b Treude2011 %]. Wikis[%i “wiki” “communication!wiki” %] seem like a good way to keep notes, create documentation, and so on. Their main strength is the fact that content is automatically and immediately visible on the web. These days, you will probably get more mileage out of a bunch of Markdown[%i “Markdown” %] pages under version control—you have to set up a repository anyway, and version control systems are much better at reconciling conflicts between concurrent authors than wikis.</p>
+<p>Software portals[%i “software portal!communication tools” %] provide many other ways to communicate, which project members use in a wide variety of ways <span class="citation" data-cites="Treude2011">(<a href="../bibliography/index.html#ref-Treude2011" role="doc-biblioref">Treude and Storey 2011</a>)</span>. Wikis[%i “wiki” “communication!wiki” %] seem like a good way to keep notes, create documentation, and so on. Their main strength is the fact that content is automatically and immediately visible on the web. These days, you will probably get more mileage out of a bunch of Markdown[%i “Markdown” %] pages under version control—you have to set up a repository anyway, and version control systems are much better at reconciling conflicts between concurrent authors than wikis.</p>
 <p>Blogs[%i “communication!blog” “blog!as team journal” %], on the other hand, have proven more useful. One kind of project blog consists of articles written by the team’s members as a journal of their progress. This is most useful for people who are watching the project from the outside, like instructors.</p>
 <p>The second kind of blog[%i “blog!automatically generated” %] is one created automatically by tools. In many project management systems, every project has a blog. Every time someone checks code into version control, creates or closes an issue, or sends email, an entry is added to that blog. This allows the project’s members to see changes scroll by in their usual blog reader, which is a handy way to keep track of what their teammates are doing.</p>
 <p>If you are going to create a blog, use a [%g static_site_generator “static site generator” %][%i “static site generator” %] to format and publish content consistently. On GitHub, for example, you can create a site with <a href="https://pages.github.com/">GitHub Pages</a>[%i “GitHub Pages” %] using a tool called <a href="https://jekyllrb.com/">Jekyll</a>[%i “Jekyll” “static site generator!Jekyll” %]; lots of different themes are available, and there are many good tutorials online.</p>
@@ -213,7 +213,7 @@ Readers will have a much easier time figuring out if this question and its answe
 </dd>
 <dt>Tag, tag, tag.</dt>
 <dd>
-Keywords make everything from scientific papers to left-handed cellos easier to find. They are even more effective if the system encourages people to re-use tags so that they don’t proliferate [%b Lin2020 %].
+Keywords make everything from scientific papers to left-handed cellos easier to find. They are even more effective if the system encourages people to re-use tags so that they don’t proliferate <span class="citation" data-cites="Lin2020">(<a href="../bibliography/index.html#ref-Lin2020" role="doc-biblioref">Lin et al. 2020</a>)</span>.
 </dd>
 <dt>Use “I” and question words (how/what/when/where/why).</dt>
 <dd>
@@ -225,10 +225,24 @@ Break everything down into single-page steps, with half of that page devoted to 
 </dd>
 <dt>Allow for a chorus of explanations.</dt>
 <dd>
-Do not be afraid of providing multiple explanations to a single question that suggest different approaches or are written for different prior levels of understanding. This is one of the things that has made Stack Overflow so successful: if users are different from one another, they are best served by a chorus of explanations[%i “chorus of explanation” %] [%b Caulfield2016 %].
+Do not be afraid of providing multiple explanations to a single question that suggest different approaches or are written for different prior levels of understanding. This is one of the things that has made Stack Overflow so successful: if users are different from one another, they are best served by a chorus of explanations[%i “chorus of explanation” %] <span class="citation" data-cites="Caulfield2016">(<a href="../bibliography/index.html#ref-Caulfield2016" role="doc-biblioref">Caulfield 2016</a>)</span>.
 </dd>
 </dl>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Bettenburg2008" class="csl-entry" role="listitem">
+Bettenburg, Nicolas, Sascha Just, Adrian Schröter, Cathrin Weiss, Rahul Premraj, and Thomas Zimmermann. 2008. <span>“What Makes a Good Bug Report?”</span> <em>Proc. SIGSOFT’08</em>. <a href="https://doi.org/10.1145/1453101.1453146">https://doi.org/10.1145/1453101.1453146</a>.
+</div>
+<div id="ref-Caulfield2016" class="csl-entry" role="listitem">
+Caulfield, Mike. 2016. <em>Choral Explanations</em>. <a href="https://hapgood.us/2016/05/13/choral-explanations/">https://hapgood.us/2016/05/13/choral-explanations/</a>.
+</div>
+<div id="ref-Lin2020" class="csl-entry" role="listitem">
+Lin, Sarah, Ibraheem Ali, and Greg Wilson. 2020. <span>“Ten Quick Tips for Making Things Findable.”</span> <em><span>PLoS</span> Computational Biology</em> 16 (12). <a href="https://doi.org/10.1371/journal.pcbi.1008469">https://doi.org/10.1371/journal.pcbi.1008469</a>.
+</div>
+<div id="ref-Treude2011" class="csl-entry" role="listitem">
+Treude, Christoph, and Margaret-Anne Storey. 2011. <span>“Effective Communication of Software Development Knowledge Through Community Portals.”</span> <em>FSE’11</em>. <a href="https://doi.org/10.1145/2025113.2025129">https://doi.org/10.1145/2025113.2025129</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

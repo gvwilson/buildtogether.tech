@@ -52,7 +52,7 @@ For example, most Java editors and IDEs integrate with a build tool called <a hr
 </dd>
 <dt>Be very cautious about adding dependencies.</dt>
 <dd>
-“Reduce, re-use, recycle” is as important for software as it is for daily life, but every library you depend on is one more way for your project to accumulate technical debt[%i “technical debt” %]. Recent research shows that we are all biased toward solving problems by adding things instead of taking them away [%b Meyvis2021 %]; checking the packages your project depends on before every release and cutting any you can will prevent a lot of future headaches.
+“Reduce, re-use, recycle” is as important for software as it is for daily life, but every library you depend on is one more way for your project to accumulate technical debt[%i “technical debt” %]. Recent research shows that we are all biased toward solving problems by adding things instead of taking them away <span class="citation" data-cites="Meyvis2021">(<a href="../bibliography/index.html#ref-Meyvis2021" role="doc-biblioref">Meyvis and Yoon 2021</a>)</span>; checking the packages your project depends on before every release and cutting any you can will prevent a lot of future headaches.
 </dd>
 <dt>Always use the build manager—never compile or copy things by hand.</dt>
 <dd>
@@ -75,7 +75,7 @@ Yes, I’m repeating myself, but this time the reason is different. If you do so
 <p>Style checkers are just one kind of [%g static_analysis “static analysis” %][%i “static analysis” %] tool, since they work by parsing the source code for your program rather than by watching the program run. Compilers also do a lot of static analysis; the non-fatal warnings they produce are a lot more useful than many students realize, and a “zero warnings” policy can prevent a lot of subtle bugs. As we’ll see in [%x research %], requiring type definitions in code helps programmers understand software as well.</p>
 <h2 data-number="15.3" id="continuous-integration"><span class="header-section-number">15.3</span> Continuous Integration</h2>
 <p>Build tools will do a lot more for you if you adopt some kind of [%g ci “continuous integration” %][%i “continuous integration” %] system such as <a href="https://travis-ci.org/">Travis CI</a>[%i “Travis CI” “continuous integration!Travis CI” %] or [GitHub Actions][github-actions][%i “GitHub Actions” “continuous integration!GitHub Actions” %]. These can be set up to run either at regular intervals (e.g., every hour or at three a.m.), or every time someone checks into version control (which I find more useful). Each time they run, they check a fresh copy of the project out of version control, build it, re-run all the tests, and post the results to the project’s blog, web site, and mailing list.</p>
-<p>Research has proven the benefits of CI [%b Hilton2016 %]. It acts as a “heartbeat” for the project: as soon as anything goes wrong, everyone knows. It also encourages good development practices: if someone checks something in that doesn’t compile, run, or pass the project’s tests, everyone will know very quickly. (Funnily enough, after the system has shamed you a couple of times, you’ll stop checking in broken code…)</p>
+<p>Research has proven the benefits of CI <span class="citation" data-cites="Hilton2016">(<a href="../bibliography/index.html#ref-Hilton2016" role="doc-biblioref">Hilton et al. 2016</a>)</span>. It acts as a “heartbeat” for the project: as soon as anything goes wrong, everyone knows. It also encourages good development practices: if someone checks something in that doesn’t compile, run, or pass the project’s tests, everyone will know very quickly. (Funnily enough, after the system has shamed you a couple of times, you’ll stop checking in broken code…)</p>
 <p>For example, we can check every attempt to push changes to the repository for a Python project, and every pull request created for that repository, by putting these commands in a file called <code>.github/workflows/check.yml</code>:</p>
 <p>[%inc check.yml %]</p>
 <p>From top to bottom:</p>
@@ -86,7 +86,7 @@ Yes, I’m repeating myself, but this time the reason is different. If you do so
 <li><p>Similarly, we can use a pre-defined action to set up Python 3.9, and then use <code>pip</code> to install our project’s requirements (which are listed in a file called <code>requirements.txt</code>). This ensures that we have a brand-new environment every time we run our checks.</p></li>
 <li><p>We can now run our checks: <code>black</code> to check code style, <code>flake8</code> to look for common errors, and <code>pytest</code> to run our tests. If any of these fail (i.e., if any return a non-zero exit status), the overall action fails and the push or pull request doesn’t go through.</p></li>
 </ul>
-<p>Configuring actions like these is a programming task like any other, except for the fact that you specify what you want in YAML rather than in Python, JavaScript, or some other language. [%b Zampetti2020 %] looks at how <em>not</em> to use CI, and can serve as a good checklist of things to avoid.</p>
+<p>Configuring actions like these is a programming task like any other, except for the fact that you specify what you want in YAML rather than in Python, JavaScript, or some other language. <span class="citation" data-cites="Zampetti2020">(<a href="../bibliography/index.html#ref-Zampetti2020" role="doc-biblioref">Zampetti et al. 2020</a>)</span> looks at how <em>not</em> to use CI, and can serve as a good checklist of things to avoid.</p>
 <p>If you don’t want to go this far, you can add [%g pre_commit_hook “pre-commit” %][%i “pre-commit hook” “Git!pre-commit hook” %] or [%g post_commit_hook “post-commit hooks” %][%i “post-commit hook” “Git!post-commit hook” %] to your repository to specify actions to run on your machine before and after each commit. When I set these up, I almost always have them run commands via the build manager so that I can also run checks whenever I want.</p>
 <div>
 <blockquote>
@@ -95,6 +95,17 @@ Yes, I’m repeating myself, but this time the reason is different. If you do so
 </blockquote>
 </div>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Hilton2016" class="csl-entry" role="listitem">
+Hilton, Michael, Timothy Tunnell, Kai Huang, Darko Marinov, and Danny Dig. 2016. <span>“Usage, Costs, and Benefits of Continuous Integration in Open-Source Projects.”</span> <em>Proc. ASE’16</em>. <a href="https://doi.org/10.1145/2970276.2970358">https://doi.org/10.1145/2970276.2970358</a>.
+</div>
+<div id="ref-Meyvis2021" class="csl-entry" role="listitem">
+Meyvis, Tom, and Heeyoung Yoon. 2021. <span>“Adding Is Favoured over Subtracting in Problem Solving.”</span> <em>Nature</em> 592 (7853). <a href="https://doi.org/10.1038/d41586-021-00592-0">https://doi.org/10.1038/d41586-021-00592-0</a>.
+</div>
+<div id="ref-Zampetti2020" class="csl-entry" role="listitem">
+Zampetti, Fiorella, Carmine Vassallo, Sebastiano Panichella, Gerardo Canfora, Harald Gall, and Massimiliano Di Penta. 2020. <span>“An Empirical Characterization of Bad Practices in Continuous Integration.”</span> <em>ESE</em> 25 (2). <a href="https://doi.org/10.1007/s10664-019-09785-8">https://doi.org/10.1007/s10664-019-09785-8</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

@@ -34,7 +34,7 @@
 <main class="content"><header id="title-block-header" class="quarto-title-block"></header>
 <h1 class="title">Debugging</h1>
 <p>Finding errors is good; fixing them is better, so learning how to debug is as important as learning how to program in the first place. However, while most schools teach defensive programming and unit testing, only a handful offer a course on debugging[%i “debugging!why schools don’t teach” %], which is weird when you consider that most programmers spend anywhere from a quarter to three quarters of their time finding and fixing bugs. A single chapter can’t make up for that, but I hope the guidance below will help make you more efficient.</p>
-<p>Debugging depends on being able to read code, which is the single most effective way known to find bugs [%b Basili1987 Kemerer2009 Bacchelli2013 %]. However, most schools don’t offer courses on that either, and of the thousands of books that have been written about writing code, only a handful have been written about how to read[%i “reading code” %] it ([%b Spinellis2003 %] being my favorite). As [%x rules-joining %] says, reading other people’s code is one of the best ways to learn how to be a better programmer; tracking down a bug may not be when you want to broaden your knowledge, but if you’re there anyway, you might as well.</p>
+<p>Debugging depends on being able to read code, which is the single most effective way known to find bugs <span class="citation" data-cites="Basili1987 Kemerer2009 Bacchelli2013">(<a href="../bibliography/index.html#ref-Basili1987" role="doc-biblioref">Basili and Selby 1987</a>; <a href="../bibliography/index.html#ref-Kemerer2009" role="doc-biblioref">Kemerer and Paulk 2009</a>; <a href="../bibliography/index.html#ref-Bacchelli2013" role="doc-biblioref">Bacchelli and Bird 2013</a>)</span>. However, most schools don’t offer courses on that either, and of the thousands of books that have been written about writing code, only a handful have been written about how to read[%i “reading code” %] it (<span class="citation" data-cites="Spinellis2003">(<a href="../bibliography/index.html#ref-Spinellis2003" role="doc-biblioref">Spinellis 2003</a>)</span> being my favorite). As [%x rules-joining %] says, reading other people’s code is one of the best ways to learn how to be a better programmer; tracking down a bug may not be when you want to broaden your knowledge, but if you’re there anyway, you might as well.</p>
 <h2 data-number="14.1" id="build-habits"><span class="header-section-number">14.1</span> Build Habits</h2>
 <p>Software can fail in many different ways, but the process for diagnosing and fixing problems is consistent from one bug to the next. The first rule of debugging is therefore to make good practices a habit[%i “debugging!importance of good habits” %]. You are more likely to make mistakes or overlook things when you’re tired or under pressure; if writing assertions and unit testing aren’t automatic by then, the odds are that you’ll be at your worst when it matters most.</p>
 <p>What habits should you have?</p>
@@ -73,9 +73,9 @@ This is another place where version control helps: if you have made a change and
 </blockquote>
 </div>
 <h2 data-number="14.2" id="common-errors"><span class="header-section-number">14.2</span> Common Errors</h2>
-<p>What mistakes do programmers make most often[%i “common programming errors” “error!common” %]? The largest study of this for novices is [%b Brown2017 %], which found that mismatched quotes and parentheses are the most common type of errors in novice Java programs, but also the easiest to fix, while some mistakes (like putting the condition of an <code>if</code> in <code>{…}</code> instead of <code>(…)</code> are most often made only once. Unsurprisingly, mistakes that produce compiler errors are fixed much faster than ones that don’t. Some mistakes, however, are made many times, like invoking methods with the wrong arguments (e.g., passing a string instead of an integer).</p>
-<p>[%b Brown2017 %] also compared the mistakes novices actually make[%i “error!misperception of frequency” %] with what their teachers thought they made. They found that, “…educators formed only a weak consensus about which mistakes are most frequent, that their rankings bore only a moderate correspondence to the students in the…data, and that educators’ experience had no effect on this level of agreement.” For example, mistaking <code>=</code> (assignment) and <code>==</code> (equality) wasn’t nearly as common as most teachers believed.</p>
-<p>For experienced programmers, [%b Pritchard2015 %] reported that the most common errors in Python programs were (in order):</p>
+<p>What mistakes do programmers make most often[%i “common programming errors” “error!common” %]? The largest study of this for novices is <span class="citation" data-cites="Brown2017">(<a href="../bibliography/index.html#ref-Brown2017" role="doc-biblioref">Brown and Altadmri 2017</a>)</span>, which found that mismatched quotes and parentheses are the most common type of errors in novice Java programs, but also the easiest to fix, while some mistakes (like putting the condition of an <code>if</code> in <code>{…}</code> instead of <code>(…)</code> are most often made only once. Unsurprisingly, mistakes that produce compiler errors are fixed much faster than ones that don’t. Some mistakes, however, are made many times, like invoking methods with the wrong arguments (e.g., passing a string instead of an integer).</p>
+<p><span class="citation" data-cites="Brown2017">(<a href="../bibliography/index.html#ref-Brown2017" role="doc-biblioref">Brown and Altadmri 2017</a>)</span> also compared the mistakes novices actually make[%i “error!misperception of frequency” %] with what their teachers thought they made. They found that, “…educators formed only a weak consensus about which mistakes are most frequent, that their rankings bore only a moderate correspondence to the students in the…data, and that educators’ experience had no effect on this level of agreement.” For example, mistaking <code>=</code> (assignment) and <code>==</code> (equality) wasn’t nearly as common as most teachers believed.</p>
+<p>For experienced programmers, <span class="citation" data-cites="Pritchard2015">(<a href="../bibliography/index.html#ref-Pritchard2015" role="doc-biblioref">Pritchard 2015</a>)</span> reported that the most common errors in Python programs were (in order):</p>
 <ol type="1">
 <li>SyntaxError: invalid syntax</li>
 <li>NameError: name <em>name</em> is not defined</li>
@@ -110,9 +110,9 @@ Match not found; matching element not present; matching element just outside sea
 Empty; minimal non-empty (e.g.&nbsp;tree with just root); circular; self-referential (head points to head); circular sub-structure; depth greater than one.
 </dd>
 </dl>
-<p>As [%x git-team %] said, the longer list in [%b Stegeman2014 Stegeman2016 %] can be adapted for more advanced students’ programs.</p>
-<p>One of the most common errors programmers make is to assume that their first attempt at fixing a problem actually worked. [%b Yin2011 %] found that 14–25% of bug “fixes” released for major operating systems didn’t actually fix the bug (a figure that rose to 39% for concurrency-related bugs), while [%b Park2012 %] found that up to a third of bugs required more than one attempt to fix.</p>
-<p>But there is good news as well. [%b Pan2008 %] identified 27 patterns for bug fixes by inspecting the history of seven large open source Java projects and found that the five most common are:</p>
+<p>As [%x git-team %] said, the longer list in <span class="citation" data-cites="Stegeman2014 Stegeman2016">(<a href="../bibliography/index.html#ref-Stegeman2014" role="doc-biblioref">Stegeman et al. 2014</a>, <a href="../bibliography/index.html#ref-Stegeman2016" role="doc-biblioref">2016</a>)</span> can be adapted for more advanced students’ programs.</p>
+<p>One of the most common errors programmers make is to assume that their first attempt at fixing a problem actually worked. <span class="citation" data-cites="Yin2011">(<a href="../bibliography/index.html#ref-Yin2011" role="doc-biblioref">Yin et al. 2011</a>)</span> found that 14–25% of bug “fixes” released for major operating systems didn’t actually fix the bug (a figure that rose to 39% for concurrency-related bugs), while <span class="citation" data-cites="Park2012">(<a href="../bibliography/index.html#ref-Park2012" role="doc-biblioref">Park et al. 2012</a>)</span> found that up to a third of bugs required more than one attempt to fix.</p>
+<p>But there is good news as well. <span class="citation" data-cites="Pan2008">(<a href="../bibliography/index.html#ref-Pan2008" role="doc-biblioref">Pan et al. 2008</a>)</span> identified 27 patterns for bug fixes by inspecting the history of seven large open source Java projects and found that the five most common are:</p>
 <ol type="1">
 <li><p>changing the condition in an <code>if</code> statement (e.g., replacing <code>==</code> with <code>&gt;=</code> or vice versa);</p></li>
 <li><p>adding a pre-condition check to an <code>if</code> statement (e.g., checking that a variable is not <code>null</code> before comparing its value to a constant);</p></li>
@@ -120,7 +120,7 @@ Empty; minimal non-empty (e.g.&nbsp;tree with just root); circular; self-referen
 <li><p>changing the number of parameters to a method call (e.g., adding a non-default value for a parameter where the default value was previously being used); and</p></li>
 <li><p>changing the value assigned to a variable <em>without</em> changing the variable being assigned to.</p></li>
 </ol>
-<p>Wherever we find patterns we can try to write programs to spot them and act on them. The goal of research in [%g automated_program_repair “automated program repair” %][%i “automated program repair” %] is to build tools that can fix common bugs on their own [%b Monperrus2018 LeGoues2019 %]. These tools use several approaches:</p>
+<p>Wherever we find patterns we can try to write programs to spot them and act on them. The goal of research in [%g automated_program_repair “automated program repair” %][%i “automated program repair” %] is to build tools that can fix common bugs on their own <span class="citation" data-cites="Monperrus2018 LeGoues2019">(<a href="../bibliography/index.html#ref-Monperrus2018" role="doc-biblioref">Monperrus 2018</a>; <a href="../bibliography/index.html#ref-LeGoues2019" role="doc-biblioref">Goues et al. 2019</a>)</span>. These tools use several approaches:</p>
 <dl>
 <dt>Generate and validate.</dt>
 <dd>
@@ -136,8 +136,8 @@ Rather than a program on a particular set of inputs, a tool can simulate executi
 </dd>
 </dl>
 <p>[%inc find_longest.py %]</p>
-<p>Most <a href="https://program-repair.org/">program repair tools</a> are still research prototypes, but one particularly interesting use case is repairing student programs as a way of giving feedback on assignments [%b Hu2019 %]. If you are looking for an ambitious course project that might lead to graduate research, this is a good place to start.</p>
-<p>Another semi-automated technique for finding bugs is [%g delta_debugging “delta debugging” %][%i “delta debugging” %] [%b Zeller2009 Zeller2021 %]. Fuzz testing[%i “fuzz testing” %] can automatically generate inputs that make programs fail ([%x testing %]), but since those inputs are partly or entirely random, and can be quite long, it is sometimes hard to figure out why they make the software fail. Delta debugging repeatedly tests subsets of the original fixture, then subsets of those subsets, to produce a minimal reprex[%i “reproducible example (reprex)” %].</p>
+<p>Most <a href="https://program-repair.org/">program repair tools</a> are still research prototypes, but one particularly interesting use case is repairing student programs as a way of giving feedback on assignments <span class="citation" data-cites="Hu2019">(<a href="../bibliography/index.html#ref-Hu2019" role="doc-biblioref">Hu et al. 2019</a>)</span>. If you are looking for an ambitious course project that might lead to graduate research, this is a good place to start.</p>
+<p>Another semi-automated technique for finding bugs is [%g delta_debugging “delta debugging” %][%i “delta debugging” %] <span class="citation" data-cites="Zeller2009 Zeller2021">(<a href="../bibliography/index.html#ref-Zeller2009" role="doc-biblioref">Zeller 2009</a>, <a href="../bibliography/index.html#ref-Zeller2021" role="doc-biblioref">2021</a>)</span>. Fuzz testing[%i “fuzz testing” %] can automatically generate inputs that make programs fail ([%x testing %]), but since those inputs are partly or entirely random, and can be quite long, it is sometimes hard to figure out why they make the software fail. Delta debugging repeatedly tests subsets of the original fixture, then subsets of those subsets, to produce a minimal reprex[%i “reproducible example (reprex)” %].</p>
 <h2 data-number="14.3" id="using-a-debugger"><span class="header-section-number">14.3</span> Using a Debugger</h2>
 <p>The tools described above will make you more productive, but sooner or later you’re going to have to track a bug down yourself. A [%g symbolic_debugger “symbolic debugger” %][%i “debugging!symbolic debugger” “symbolic debugger” %] is a program that allows you to control and inspect the execution of another program. Some, like <a href="https://www.gnu.org/software/gdb/">GDB</a>, are standalone programs; others are built into IDEs, but they all have the same basic capabilities. (Depending on the language you’re using, you may have to compile or run your program with specific options to make it debuggable.)</p>
 <dl>
@@ -159,11 +159,64 @@ Rather than requiring you to set breakpoints on several successive lines, the de
 <div>
 <blockquote>
 <p><strong>If it was important, it would be on the exam</strong></p>
-<p>Over the years I’ve been surprised by how few programmers know how to use a debugger [%b Beller2018 %]. The reason can’t be the five or ten minutes it takes to learn how to use one—that pays for itself almost immediately. The best explanation I’ve been able to come up with relates to <a href="https://en.wikipedia.org/wiki/Goodhart%27s_law">Goodhart’s Law</a>[%i “Goodhart’s Law” %], which says that as soon as you use some measure to evaluate people it ceases to be a good measure because people will start to game the system.</p>
+<p>Over the years I’ve been surprised by how few programmers know how to use a debugger <span class="citation" data-cites="Beller2018">(<a href="../bibliography/index.html#ref-Beller2018" role="doc-biblioref">Beller et al. 2018</a>)</span>. The reason can’t be the five or ten minutes it takes to learn how to use one—that pays for itself almost immediately. The best explanation I’ve been able to come up with relates to <a href="https://en.wikipedia.org/wiki/Goodhart%27s_law">Goodhart’s Law</a>[%i “Goodhart’s Law” %], which says that as soon as you use some measure to evaluate people it ceases to be a good measure because people will start to game the system.</p>
 <p>The inverse of that is that if something <em>isn’t</em> being evaluated, it isn’t important—or rather, if you’re juggling five or six courses, you can’t afford to put time into things that aren’t going to affect your grades. Most students have to learn version control because it’s the only way to submit their work, but “show that you can use the debugger” is (almost) never part of gradable work. As a result, there’s no point at which students have to master it. I think this could now be fixed by having students submit screencasts of themselves setting breakpoints, inspecting variables, and so on; if you ever try this in your class, please let me know how it goes.</p>
 </blockquote>
 </div>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Bacchelli2013" class="csl-entry" role="listitem">
+Bacchelli, Alberto, and Christian Bird. 2013. <span>“Expectations, Outcomes, and Challenges of Modern Code Review.”</span> <em>Proc. ICSE’13</em>.
+</div>
+<div id="ref-Basili1987" class="csl-entry" role="listitem">
+Basili, Victor R., and Richard W. Selby. 1987. <span>“Comparing the Effectiveness of Software Testing Strategies.”</span> <em>TSE</em> SE-13 (12). <a href="https://doi.org/10.1109/tse.1987.232881">https://doi.org/10.1109/tse.1987.232881</a>.
+</div>
+<div id="ref-Beller2018" class="csl-entry" role="listitem">
+Beller, Moritz, Niels Spruit, Diomidis Spinellis, and Andy Zaidman. 2018. <span>“On the Dichotomy of Debugging Behavior Among Programmers.”</span> <em>Proc. ICSE’18</em>. <a href="https://doi.org/10.1145/3180155.3180175">https://doi.org/10.1145/3180155.3180175</a>.
+</div>
+<div id="ref-Brown2017" class="csl-entry" role="listitem">
+Brown, Neil C. C., and Amjad Altadmri. 2017. <span>“Novice Java Programming Mistakes.”</span> <em>TCE</em> 17 (2). <a href="https://doi.org/10.1145/2994154">https://doi.org/10.1145/2994154</a>.
+</div>
+<div id="ref-LeGoues2019" class="csl-entry" role="listitem">
+Goues, Claire Le, Michael Pradel, and Abhik Roychoudhury. 2019. <span>“Automated Program Repair.”</span> <em>CACM</em> 62 (12). <a href="https://doi.org/10.1145/3318162">https://doi.org/10.1145/3318162</a>.
+</div>
+<div id="ref-Hu2019" class="csl-entry" role="listitem">
+Hu, Yang, Umair Z. Ahmed, Sergey Mechtaev, Ben Leong, and Abhik Roychoudhury. 2019. <span>“Re-Factoring Based Program Repair Applied to Programming Assignments.”</span> <em>Proc. ASE’19</em>.
+</div>
+<div id="ref-Kemerer2009" class="csl-entry" role="listitem">
+Kemerer, Chris F., and Mark C. Paulk. 2009. <span>“The Impact of Design and Code Reviews on Software Quality: <span>An</span> Empirical Study Based on PSP Data.”</span> <em>TSE</em> 35 (4). <a href="https://doi.org/10.1109/tse.2009.27">https://doi.org/10.1109/tse.2009.27</a>.
+</div>
+<div id="ref-Monperrus2018" class="csl-entry" role="listitem">
+Monperrus, Martin. 2018. <span>“Automatic Software Repair.”</span> <em>ACM Computing Surveys</em> 51 (1). <a href="https://doi.org/10.1145/3105906">https://doi.org/10.1145/3105906</a>.
+</div>
+<div id="ref-Pan2008" class="csl-entry" role="listitem">
+Pan, Kai, Sunghun Kim, and E. James Whitehead. 2008. <span>“Toward an Understanding of Bug Fix Patterns.”</span> <em>ESE</em> 14 (3). <a href="https://doi.org/10.1007/s10664-008-9077-5">https://doi.org/10.1007/s10664-008-9077-5</a>.
+</div>
+<div id="ref-Park2012" class="csl-entry" role="listitem">
+Park, Jihun, Miryung Kim, Baishakhi Ray, and Doo-Hwan Bae. 2012. <span>“An Empirical Study of Supplementary Bug Fixes.”</span> <em>Proc. MSR’12</em>. <a href="https://doi.org/10.1109/msr.2012.6224298">https://doi.org/10.1109/msr.2012.6224298</a>.
+</div>
+<div id="ref-Pritchard2015" class="csl-entry" role="listitem">
+Pritchard, David. 2015. <span>“Frequency Distribution of Error Messages.”</span> <em>Proc. PLATEAU’15</em>. <a href="https://doi.org/10.1145/2846680.2846681">https://doi.org/10.1145/2846680.2846681</a>.
+</div>
+<div id="ref-Spinellis2003" class="csl-entry" role="listitem">
+Spinellis, Diomidis. 2003. <em>Code Reading: The Open Source Perspective</em>. Addison-Wesley Professional. ISBN 978-0201799408.
+</div>
+<div id="ref-Stegeman2014" class="csl-entry" role="listitem">
+Stegeman, Martijn, Erik Barendsen, and Sjaak Smetsers. 2014. <span>“Towards an Empirically Validated Model for Assessment of Code Quality.”</span> <em>Proc. Koli’14</em>. <a href="https://doi.org/10.1145/2674683.2674702">https://doi.org/10.1145/2674683.2674702</a>.
+</div>
+<div id="ref-Stegeman2016" class="csl-entry" role="listitem">
+Stegeman, Martijn, Erik Barendsen, and Sjaak Smetsers. 2016. <span>“Designing a Rubric for Feedback on Code Quality in Programming Courses.”</span> <em>Proc. Koli’16</em>. <a href="https://doi.org/10.1145/2999541.2999555">https://doi.org/10.1145/2999541.2999555</a>.
+</div>
+<div id="ref-Yin2011" class="csl-entry" role="listitem">
+Yin, Zuoning, Ding Yuan, Yuanyuan Zhou, Shankar Pasupathy, and Lakshmi Bairavasundaram. 2011. <span>“How Do Fixes Become Bugs?”</span> <em>Proc. SIGSOFT/FSE’11</em>. <a href="https://doi.org/10.1145/2025113.2025121">https://doi.org/10.1145/2025113.2025121</a>.
+</div>
+<div id="ref-Zeller2009" class="csl-entry" role="listitem">
+Zeller, Andreas. 2009. <em>Why Programs Fail: A Guide to Systematic Debugging</em>. Morgan Kaufmann. ISBN 978-0080923000.
+</div>
+<div id="ref-Zeller2021" class="csl-entry" role="listitem">
+Zeller, Andreas. 2021. <em>The <span>Debugging</span> <span>Book</span></em>. <a href="https://www.debuggingbook.org/">https://www.debuggingbook.org/</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

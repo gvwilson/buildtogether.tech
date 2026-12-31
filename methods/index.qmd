@@ -33,7 +33,7 @@ Spreadsheets are intrinsically more error-prone than scripting languages
     actually being done, or they themselves are buggier than scripting
     languages' math libraries.  These are all plausible, but may all be red
     herrings.  Yes, it's hard to write unit tests for spreadsheets, but it's
-    possible: [%b Hermans2016 %] found that 8% of spreadsheets included
+    possible: [@Hermans2016] found that 8% of spreadsheets included
     tests like `if(A1<>5, "ERROR", "OK")`.  I'd be surprised if more than 8% of
     people who do statistics in Python or R regularly write unit tests for their
     scripts, so the fact that they *could* is irrelevant.
@@ -53,7 +53,7 @@ normal) and a [%g treatment_group "treatment group" %][%i "treatment group" %] (
 the groups is large enough statistically, the experimenter can say that the
 treatment probably has an effect on outcomes.
 
-There are several traps in this for the unwary [%b DeOliveiraNeto2019 %]:
+There are several traps in this for the unwary [@DeOliveiraNeto2019]:
 
 Experimenter bias[%i "experimenter bias" %].
 :   People have many biases, both conscious and unconscious.  In order to make
@@ -69,7 +69,7 @@ Significance hacking[%i "significance hacking" %].
     almost certainly find *something* that passes a test for statistical
     significance. For example, there is a strong correlation between the number
     of letters in winning words in spelling competitions and the number of
-    people killed by venomous spiders [%b Vigen2015 %]. To guard against
+    people killed by venomous spiders [@Vigen2015]. To guard against
     this, researchers should [%g pre_registration "pre-register" %][%i "pre-registration of experiments" %] their analyses, i.e., say in advance what
     they're going to compare against what, and then use various statistical
     techniques that require a higher standard of proof when they are checking
@@ -102,9 +102,9 @@ does that difference skew the results?
 Quasi-experiments blend into the second major research approach, which uses
 statistics and machine learning to find patterns in whatever data the researcher
 can get her hands on. Doing this is called [%g data_mining "data mining" %][%i "data mining" %], and most studies of this kind make use of the wealth
-of information available online at sites like [GitHub]](@github) and [Stack
+of information available online at sites like [GitHub](@github) and [Stack
 Overflow][stack-overflow] or from millions of crash reports collected online
-[%b Glerum2009 %].  Data mining has produced many valuable insights, but
+[@Glerum2009].  Data mining has produced many valuable insights, but
 has challenges of its own.  The largest of these is that people who work in the
 open aren't typical, so any results we get from studying them must be
 interpreted cautiously.
@@ -118,15 +118,15 @@ most of our industry, and just as the matter we can see is vanishingly atypical,
 so too are developers who radiate information.
 
 One reason for this is that the web ranges from unwelcoming to actively hostile
-for people from under-represented groups [%b Ford2016 May2019 %].
+for people from under-represented groups [@Ford2016;@May2019].
 Unfortunately, in-person workplaces are often no better: many are filled with
-small signs that make many people feel out of place [%b Cheryan2009 %].
+small signs that make many people feel out of place [@Cheryan2009].
 [%x fairness %] takes a closer look at these issues.
 
 <div class="callout" markdown="1">
 ### A cautionary tale
 
-[%b Zeller2011 %] did what too many researchers in too many fields do on a
+[@Zeller2011] did what too many researchers in too many fields do on a
 regular basis: throw some data at some machine learning algorithms and then
 claim that whatever comes out the other end is significant. Luckily for us, they
 did it on purpose to make a point.
@@ -145,7 +145,7 @@ statistics. Before you read too much research, make sure to read this.
 
 The third set of approaches are called [%g qualitative_method "qualitative methods" %][%i "qualitative methods" %], and involve close analysis
 of a small number of cases to tease out common patterns.  Articles like
-[%b Sharp2016 %] do an excellent job of explaining how these methods work
+[@Sharp2016] do an excellent job of explaining how these methods work
 and what their strengths and limitations are.
 
 <div class="callout" markdown="1">
@@ -158,7 +158,7 @@ that the "fuzzy" methods of the social sciences were just as rigorous when used
 properly, and the only ones that could produce certain valuable insights.
 </div>
 
-[%b Washburn2016 %] demonstrates the kinds of insights these methods can
+[@Washburn2016] demonstrates the kinds of insights these methods can
 produce. They analyzed 155 postmortem reviews of game projects to identify
 characteristics of game development, link the characteristics to positive and
 negative experiences, and distill a set of best practices and pitfalls for game
@@ -192,7 +192,7 @@ development. Their description of their method is worth repeating in full:
 >
 > — Tom Lehrer[%i "Lehrer, Tom" %]
 
-[%b Tedre2008 %] describes three traditions that have shaped how we think
+[@Tedre2008] describes three traditions that have shaped how we think
 about computing: the mathematical[%i "mathematical tradition in
 computing" %], which focuses on algorithms and proofs; the
 scientific[%i "scientific tradition in computing" %], which studies

@@ -57,18 +57,18 @@
 <div>
 <blockquote>
 <p><strong>Fuzzing</strong></p>
-<p>In 1988, a professor teaching a class on operating systems decided to throw randomly-generated strings at standard Unix command-line utilities [%b Miller1990 %]. To their surprise, the students were able to crash almost a third of the programs they tested, some of which had been in daily use for two decades.</p>
-<p>While they weren’t the first people to test with random data, their results sparked interest in [%g fuzz_testing “fuzz testing” %][%i “fuzz testing” “unit test!fuzzing” %] (or “fuzzing” for short), which is now a standard part of most testers’ repertoire [%b Zeller2019 %]. Despite this, [%b Miller2020 %] found that thirty years later, programs are still failing at about the same rate and for the same reasons. [%x debugging %] discusses a technique for making fuzz testing even more useful.</p>
+<p>In 1988, a professor teaching a class on operating systems decided to throw randomly-generated strings at standard Unix command-line utilities <span class="citation" data-cites="Miller1990">(<a href="../bibliography/index.html#ref-Miller1990" role="doc-biblioref">Miller et al. 1990</a>)</span>. To their surprise, the students were able to crash almost a third of the programs they tested, some of which had been in daily use for two decades.</p>
+<p>While they weren’t the first people to test with random data, their results sparked interest in [%g fuzz_testing “fuzz testing” %][%i “fuzz testing” “unit test!fuzzing” %] (or “fuzzing” for short), which is now a standard part of most testers’ repertoire <span class="citation" data-cites="Zeller2019">(<a href="../bibliography/index.html#ref-Zeller2019" role="doc-biblioref">Zeller et al. 2019</a>)</span>. Despite this, <span class="citation" data-cites="Miller2020">(<a href="../bibliography/index.html#ref-Miller2020" role="doc-biblioref">Miller et al. 2020</a>)</span> found that thirty years later, programs are still failing at about the same rate and for the same reasons. [%x debugging %] discusses a technique for making fuzz testing even more useful.</p>
 </blockquote>
 </div>
 <h2 data-number="10.2" id="design-for-testability"><span class="header-section-number">10.2</span> Design for Testability</h2>
 <p>When most developers hear the word “design”, they think about either the application’s structure or its user interface. If you don’t think about how you’re going to test your application while you’re designing it, though, the odds are very good that you’ll build something that cannot (or cannot easily) be tested. Conversely, if you [%g design_for_test “design for test” %][%i “design for test” “unit test!influence on software design” %], it’ll be a lot easier to check whether your finished application actually does what it’s supposed to.</p>
-<p>Thinking about testability from the start turns out to be a good [%g heuristic “heuristic” %][%i “software design!influence of testability” “testability!influence on software design” %] for design in general [%b Feathers2004 %], since it forces you to think in terms of small components with well-defined interfaces. Not only can these be tested more easily, they can also be modified or replaced in isolation, which significantly reduces the probability of requiring rework in the naïve model presented at the start of this chapter.</p>
+<p>Thinking about testability from the start turns out to be a good [%g heuristic “heuristic” %][%i “software design!influence of testability” “testability!influence on software design” %] for design in general <span class="citation" data-cites="Feathers2004">(<a href="../bibliography/index.html#ref-Feathers2004" role="doc-biblioref">Feathers 2004</a>)</span>, since it forces you to think in terms of small components with well-defined interfaces. Not only can these be tested more easily, they can also be modified or replaced in isolation, which significantly reduces the probability of requiring rework in the naïve model presented at the start of this chapter.</p>
 <p>For example, let’s consider a typical three-tier web site that uses the [%g mvc “Model-View-Controller” %][%i “model-view-controller architecture” %] (MVC) [%g design_pattern “design pattern” %][%i “design pattern!model-view-controller” %]. The model, which is stored in a relational database, is the data that the application manipulates, such as purchase orders and game states. The controller encapsulates the application’s business rules: who’s allowed to cancel games while they’re in progress, how much interest to add on out-of-province orders, and so on. Finally, the view translates the application’s state into HTML for display and handles the button clicks and form submissions that drive the system from one state to another.</p>
 <div>
 <blockquote>
 <p><strong>Design patterns help</strong></p>
-<p>Design patterns were a hot topic in the 1990s and early 2000s, and while there isn’t as much excitement about them now, their value has not diminished. Knowing some design patterns is like knowing chord progressions in music: it gives you a larger mental toolkit to work with. [%b Tichy2010 %] summarizes some of the evidence, more recent studies like [%b Krein2016 %] confirm it, and books like [%b Olsen2007 Nystrom2014 Casciaro2020 %] are great places to get started.</p>
+<p>Design patterns were a hot topic in the 1990s and early 2000s, and while there isn’t as much excitement about them now, their value has not diminished. Knowing some design patterns is like knowing chord progressions in music: it gives you a larger mental toolkit to work with. <span class="citation" data-cites="Tichy2010">(<a href="../bibliography/index.html#ref-Tichy2010" role="doc-biblioref">Tichy 2010</a>)</span> summarizes some of the evidence, more recent studies like <span class="citation" data-cites="Krein2016">(<a href="../bibliography/index.html#ref-Krein2016" role="doc-biblioref">Krein et al. 2016</a>)</span> confirm it, and books like <span class="citation" data-cites="Olsen2007 Nystrom2014 Casciaro2020">(<a href="../bibliography/index.html#ref-Olsen2007" role="doc-biblioref">Olsen 2007</a>; <a href="../bibliography/index.html#ref-Nystrom2014" role="doc-biblioref">Nystrom 2014</a>; <a href="../bibliography/index.html#ref-Casciaro2020" role="doc-biblioref">Casciaro and Mammino 2020</a>)</span> are great places to get started.</p>
 </blockquote>
 </div>
 <p>The MVC architecture presents several challenges for testing[%i “model-view-controller architecture!testing” %]:</p>
@@ -132,6 +132,35 @@ In order to ensure that tests are independent, you have to create an entirely ne
 <p>Computer graphics, data science, and anything else that uses floating-point arithmetic[%i “floating-point arithmetic!difficulty of testing” “unit test!floating-point arithmetic” %] is also hard to test. One problem is that floating-point numbers are approximations, just as 0.33333333 is an approximation to 1/3. When we work with them, we have to think in terms of error bars, just as scientists working in a lab do; rather than checking if the actual result is exactly the same as the expected result, we have to ask, “Are they close enough that I don’t have to worry?” To answer that question, we have to decide what is “close enough”. One part in a thousand? One part in a million? Any two programmers will probably answer this question differently; if nothing else, writing tests forces us to be explicit about our tolerances.</p>
 <p>Another challenge when testing numerical software is that we often don’t know what the right answer is. If your program is supposed to simulate the gravitational effects of a rapidly-rotating black hole, there isn’t a formula that tells you what the answer should be—if there was, you’d use it instead of writing a program. Similarly, if you are using machine learning to cluster people according to their medical histories, there is no “right” answer: slightly different parameters can produce slightly different clusters, and if there was an easy way to predict the result, you’d be using that. Again, one of the benefits of writing tests is that it forces us to be explicit about what we think the right and wrong answers are so that we can have more productive conversations with our colleagues.</p>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Casciaro2020" class="csl-entry" role="listitem">
+Casciaro, Mario, and Luciano Mammino. 2020. <em>Node.js Design Patterns</em>. Packt. ISBN 978-1839214110.
+</div>
+<div id="ref-Feathers2004" class="csl-entry" role="listitem">
+Feathers, Michael C. 2004. <em>Working Effectively with Legacy Code</em>. Prentice-Hall. ISBN 978-0131177055.
+</div>
+<div id="ref-Krein2016" class="csl-entry" role="listitem">
+Krein, Jonathan L., Lutz Prechelt, Natalia Juristo, et al. 2016. <span>“A Multi-Site Joint Replication of a Design Patterns Experiment Using Moderator Variables to Generalize Across Contexts.”</span> <em>TSE</em> 42 (4). <a href="https://doi.org/10.1109/tse.2015.2488625">https://doi.org/10.1109/tse.2015.2488625</a>.
+</div>
+<div id="ref-Miller1990" class="csl-entry" role="listitem">
+Miller, Barton P., Louis Fredriksen, and Bryan So. 1990. <span>“An Empirical Study of the Reliability of UNIX Utilities.”</span> <em>CACM</em> 33 (12). <a href="https://doi.org/10.1145/96267.96279">https://doi.org/10.1145/96267.96279</a>.
+</div>
+<div id="ref-Miller2020" class="csl-entry" role="listitem">
+Miller, Barton, Mengxiao Zhang, and Elisa Heymann. 2020. <span>“The Relevance of Classic Fuzz Testing: <span>Have</span> We Solved This One?”</span> <em>TSE</em>, ahead of print. <a href="https://doi.org/10.1109/tse.2020.3047766">https://doi.org/10.1109/tse.2020.3047766</a>.
+</div>
+<div id="ref-Nystrom2014" class="csl-entry" role="listitem">
+Nystrom, Robert. 2014. <em>Game Programming Patterns</em>. Genever Benning. ISBN 978-0990582908.
+</div>
+<div id="ref-Olsen2007" class="csl-entry" role="listitem">
+Olsen, Russ. 2007. <em>Design Patterns in Ruby</em>. Addison-Wesley Professional. ISBN 978-0321490452.
+</div>
+<div id="ref-Tichy2010" class="csl-entry" role="listitem">
+Tichy, Walter. 2010. <span>“The Evidence for Design Patterns.”</span> In <em>Making Software</em>, edited by Andy Oram and Greg Wilson.
+</div>
+<div id="ref-Zeller2019" class="csl-entry" role="listitem">
+Zeller, Andreas, Rahul Gopinath, Marcel Böhme, Gordon Fraser, and Christian Holler. 2019. <em>The <span>Fuzzing</span> <span>Book</span></em>. <a href="https://www.fuzzingbook.org/">https://www.fuzzingbook.org/</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

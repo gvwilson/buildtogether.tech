@@ -55,12 +55,12 @@
 <div>
 <blockquote>
 <p><strong>Learning by example</strong></p>
-<p>The best way to learn design in any field is to study examples [%b Schon1984 Petre2016 %], and some of the best examples of software design come from the tools programmers use in their own work. [%b Kernighan1979 Kernighan1981 Kernighan1983 %] introduced the Unix philosophy to an entire generation of programmers; [%b Brown2011 Brown2012 Brown2016 %] and [Mary Rose Cook][cook-mary-rose]’s <a href="http://gitlet.maryrosecook.com/">Gitlet</a> take this approach as well. There is also <em><a href="https://third-bit.com/sdxjs/">Software Design by Example</a></em>, which was developed in tandem with this material and can be used as a starting point for many different class projects.</p>
+<p>The best way to learn design in any field is to study examples <span class="citation" data-cites="Schon1984 Petre2016">(<a href="../bibliography/index.html#ref-Schon1984" role="doc-biblioref">Schon 1984</a>; <a href="../bibliography/index.html#ref-Petre2016" role="doc-biblioref">Petre and Hoek 2016</a>)</span>, and some of the best examples of software design come from the tools programmers use in their own work. <span class="citation" data-cites="Kernighan1979 Kernighan1981 Kernighan1983">(<a href="../bibliography/index.html#ref-Kernighan1979" role="doc-biblioref">Kernighan and Plauger 1979</a>, <a href="../bibliography/index.html#ref-Kernighan1981" role="doc-biblioref">1981</a>; <a href="../bibliography/index.html#ref-Kernighan1983" role="doc-biblioref">Kernighan and Pike 1983</a>)</span> introduced the Unix philosophy to an entire generation of programmers; <span class="citation" data-cites="Brown2011 Brown2012 Brown2016">(<a href="../bibliography/index.html#ref-Brown2011" role="doc-biblioref">Brown and Wilson 2011</a>, <a href="../bibliography/index.html#ref-Brown2012" role="doc-biblioref">2012</a>; <a href="../bibliography/index.html#ref-Brown2016" role="doc-biblioref">Brown and DiBernardo 2016</a>)</span> and [Mary Rose Cook][cook-mary-rose]’s <a href="http://gitlet.maryrosecook.com/">Gitlet</a> take this approach as well. There is also <em><a href="https://third-bit.com/sdxjs/">Software Design by Example</a></em>, which was developed in tandem with this material and can be used as a starting point for many different class projects.</p>
 <p>The discussion of how to design for test in [%x testing %] is another example of teaching by example. A general rule like, “Building components that can easily be replaced makes testing easier,” would only have been meaningful if you already understand the point; explaining it with a specific example (testing an MVC application) made it more relatable.</p>
 </blockquote>
 </div>
 <h2 data-number="11.1" id="describing-designs"><span class="header-section-number">11.1</span> Describing Designs</h2>
-<p>[%b Cherubini2007 %] found that developers usually don’t draw diagrams[%i “software design!role of diagrams” %] to create a permanent record of design. Instead, they use diagrams as an aid to conversation in the moment—essentially, as a temporary store for ideas that they wouldn’t otherwise be able to keep track of ([%x thinking %]). In many cases, the people who drew the diagrams couldn’t make sense of them a day later; it could be that the benefit of diagrams therefore comes from the act of drawing, not from having them to study.</p>
+<p><span class="citation" data-cites="Cherubini2007">(<a href="../bibliography/index.html#ref-Cherubini2007" role="doc-biblioref">Cherubini et al. 2007</a>)</span> found that developers usually don’t draw diagrams[%i “software design!role of diagrams” %] to create a permanent record of design. Instead, they use diagrams as an aid to conversation in the moment—essentially, as a temporary store for ideas that they wouldn’t otherwise be able to keep track of ([%x thinking %]). In many cases, the people who drew the diagrams couldn’t make sense of them a day later; it could be that the benefit of diagrams therefore comes from the act of drawing, not from having them to study.</p>
 <p>When experienced developers <em>do</em> draw something for later use, they generally draw the following:</p>
 <dl>
 <dt>Data structures[%i “diagrams!data structure” “data structure diagrams” %].</dt>
@@ -85,14 +85,14 @@ These can be fairly literal pictures of the tables in a database, possibly augme
 </dd>
 </dl>
 <p>[% figure slug=“er-diagram” img=“er-diagram.svg” alt=“Entity-relationship diagram” caption=“An example of an entity-relationship diagram for students, instructors, and courses.” %]</p>
-<p>The two kinds of diagram that I find most useful are ER diagrams and a combination of conceptual and [%g use_case_map “use-case maps” %][%i “use-case map” “diagrams!use-case map” %] [%b Reekie2006 %]. The background of a use-case map is the system’s conceptual architecture; the overlay traces what happens during a particular workflow ([%f use-case-map %]). I find these particularly useful for checking the behavior of systems built from lots of [%g microservice “microservices” %][%i “microservice” %].</p>
+<p>The two kinds of diagram that I find most useful are ER diagrams and a combination of conceptual and [%g use_case_map “use-case maps” %][%i “use-case map” “diagrams!use-case map” %] <span class="citation" data-cites="Reekie2006">(<a href="../bibliography/index.html#ref-Reekie2006" role="doc-biblioref">Reekie and McAdam 2006</a>)</span>. The background of a use-case map is the system’s conceptual architecture; the overlay traces what happens during a particular workflow ([%f use-case-map %]). I find these particularly useful for checking the behavior of systems built from lots of [%g microservice “microservices” %][%i “microservice” %].</p>
 <p>[% figure slug=“use-case-map” img=“use-case-map.png” alt=“Use case maps” caption=“An example of a use case map (from Reekie2006).” %]</p>
 <div>
 <blockquote>
 <p><strong>UML and why not</strong></p>
-<p>I’m not a fan of the [%g uml “Unified &gt; Modeling Language” %][%i “Unified Modeling Language” %] (UML). It defines over a dozen different types of diagrams for showing the relationships between classes, the order in which things happen when methods are invoked, the states a system goes through when performing an action, and so on. Hundreds of books and thousands of articles have been written about UML, but in all the years I’ve been programming, I’ve only ever met one person who drew UML diagrams of his own free will on a regular basis. I’ve known a handful of other people who occasionally sketched class diagrams as part of a larger description of a design, and that’s pretty much it. Unlike blueprints in architecture or flow diagrams in chemical engineering, UML doesn’t actually seem to help practitioners very much [%b Petre2013 %].</p>
+<p>I’m not a fan of the [%g uml “Unified &gt; Modeling Language” %][%i “Unified Modeling Language” %] (UML). It defines over a dozen different types of diagrams for showing the relationships between classes, the order in which things happen when methods are invoked, the states a system goes through when performing an action, and so on. Hundreds of books and thousands of articles have been written about UML, but in all the years I’ve been programming, I’ve only ever met one person who drew UML diagrams of his own free will on a regular basis. I’ve known a handful of other people who occasionally sketched class diagrams as part of a larger description of a design, and that’s pretty much it. Unlike blueprints in architecture or flow diagrams in chemical engineering, UML doesn’t actually seem to help practitioners very much <span class="citation" data-cites="Petre2013">(<a href="../bibliography/index.html#ref-Petre2013" role="doc-biblioref">Petre 2013</a>)</span>.</p>
 <p>If you have to use UML because it’s a course requirement, <a href="https://plantuml.com/">PlantUML</a> will convert specially-formatted text into diagrams for you, and the former are much easier for version control systems to work with. In my opinion, though, you’ll get more out of investing time in the modeling tools described at the end of [%x tooling %].</p>
-<p>One often-overlooked finding about visualization is that people understand flowcharts better than pseudocode <em>if both are equally well structured</em> [%b Scanlan1989 %]. Earlier work showing that pseudocode outperformed flowcharts used structured pseudocode and tangled flowcharts; when the playing field was leveled, novices did better with the graphical representation.</p>
+<p>One often-overlooked finding about visualization is that people understand flowcharts better than pseudocode <em>if both are equally well structured</em> <span class="citation" data-cites="Scanlan1989">(<a href="../bibliography/index.html#ref-Scanlan1989" role="doc-biblioref">Scanlan 1989</a>)</span>. Earlier work showing that pseudocode outperformed flowcharts used structured pseudocode and tangled flowcharts; when the playing field was leveled, novices did better with the graphical representation.</p>
 </blockquote>
 </div>
 <h2 data-number="11.2" id="getting-started"><span class="header-section-number">11.2</span> Getting Started</h2>
@@ -121,7 +121,7 @@ These can be fairly literal pictures of the tables in a database, possibly augme
 <div>
 <blockquote>
 <p><strong>How experts do it</strong></p>
-<p>One of the biggest differences between experts[%i “expert” %] and non-experts in any field is how quickly experts can rule out possibilities [%b Schon1984 %]. Whether it is software design, chess, or medical diagnosis, novices[%i “novice” %] check to see if their plan will work; experts, on the other hand, search for a refutation—a reason why it won’t—so that they can narrow their focus as early as possible. One way to do this is to jump back and forth between a high-level plan and its low-level consequences; if one of those consequences reveals a flaw in the plan, they go back to the high level and make a correction. Doing this efficiently depends on having experience of past failures so that you know how a good idea might fail in practice.</p>
+<p>One of the biggest differences between experts[%i “expert” %] and non-experts in any field is how quickly experts can rule out possibilities <span class="citation" data-cites="Schon1984">(<a href="../bibliography/index.html#ref-Schon1984" role="doc-biblioref">Schon 1984</a>)</span>. Whether it is software design, chess, or medical diagnosis, novices[%i “novice” %] check to see if their plan will work; experts, on the other hand, search for a refutation—a reason why it won’t—so that they can narrow their focus as early as possible. One way to do this is to jump back and forth between a high-level plan and its low-level consequences; if one of those consequences reveals a flaw in the plan, they go back to the high level and make a correction. Doing this efficiently depends on having experience of past failures so that you know how a good idea might fail in practice.</p>
 </blockquote>
 </div>
 <h2 data-number="11.3" id="design-for-evolution"><span class="header-section-number">11.3</span> Design for Evolution</h2>
@@ -154,10 +154,10 @@ This rule ensures that the new function can’t produce anything that the old fu
 <p>A programming language called <a href="https://www.eiffel.org/">Eiffel</a>[%i “Eiffel” %] demonstrated how powerful design by contract can be. Most other languages don’t support it directly; we can emulate it by putting assertions at the start and end of our functions and methods, but there’s no guarantee they’ll be checked or enforced in derived versions.</p>
 <h2 data-number="11.4" id="design-for-accessibility"><span class="header-section-number">11.4</span> Design for Accessibility</h2>
 <p>Close your eyes and try to navigate this website. Now imagine having to do that all day, every day. Imagine trying to use a computer when your hands are crippled by arthritis. Better yet, don’t imagine it: have one of your teammates tape some popsicle sticks to your fingers so you can’t bend them and then see how easy it is to use something like Slack.</p>
-<p>Making software accessible[%i “accessibility” “software design!accessibility” %] doesn’t just help people with obvious disabilities: as [%b Johnson2017 %] points out, the population is aging, and everything you do to help people who are deaf also helps people who are gradually losing their hearing.</p>
+<p>Making software accessible[%i “accessibility” “software design!accessibility” %] doesn’t just help people with obvious disabilities: as <span class="citation" data-cites="Johnson2017">(<a href="../bibliography/index.html#ref-Johnson2017" role="doc-biblioref">Johnson and Finn 2017</a>)</span> points out, the population is aging, and everything you do to help people who are deaf also helps people who are gradually losing their hearing.</p>
 <p>The best short guide I have found for accessible design is [this set of posters from the UK Home Office][uk-home-office-a11y]. Each one lays out a few simple do’s and don’ts that will help make your software accessible to people who are neurodivergent, use screen readers, are dyslexic, have physical or motor challenges, or are hard of hearing. You can also use tools like <a href="https://wave.webaim.org/">WebAIM WAVE</a>[%i “accessibility!WebAIM WAVE” “WebAIM WAVE” %] to check for common problems, most of which are easy to fix. It only takes a few minutes, it’s the compassionate thing to do, and almost every change you make will also make the software easier to test and maintain.</p>
 <h2 data-number="11.5" id="scriptability"><span class="header-section-number">11.5</span> Scriptability</h2>
-<p>Rule #3 of [%b Taschuk2017 %] is, “Make common operations easy to control.” Like testing, it’s a lot easier to do if you design programs with this goal in mind, and programs that are designed to do this tend to be easier to understand, test, and extend.</p>
+<p>Rule #3 of <span class="citation" data-cites="Taschuk2017">(<a href="../bibliography/index.html#ref-Taschuk2017" role="doc-biblioref">Taschuk and Wilson 2017</a>)</span> is, “Make common operations easy to control.” Like testing, it’s a lot easier to do if you design programs with this goal in mind, and programs that are designed to do this tend to be easier to understand, test, and extend.</p>
 <p>You can make programs controllable in at least three different ways:</p>
 <dl>
 <dt>Command-line options.</dt>
@@ -195,6 +195,50 @@ If the application is written as a set of libraries, each with its own API, then
 <p>[% figure slug=“comprehension-curves” img=“comprehension-curves.svg” alt=“Comprehension curves” caption=“How the relationship between abstraction and comprehension differs for novices and experts.” %]</p>
 <p>This difference implies that the software that is quickest for a novice to comprehend will almost certainly be different from the software that an expert can understand most quickly, which is why design rules like [%g dry “Don’t Repeat Yourself” %][%i “Don’t Repeat Yourself” %] should be followed by the word “however”. Duplicating some code so that it’s right in front of the reader may help people at one level of development, even if it makes long-term maintenance more difficult for people at another level. In the end, the only correct answer to the question, “What’s the best way to design this?” is, “For whom?”</p>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Brown2016" class="csl-entry" role="listitem">
+Brown, Amy, and Michael DiBernardo, eds. 2016. <em>500 Lines or Less: Experienced Programmers Solve Interesting Problems</em>. Lulu. ISBN 978-1329871274.
+</div>
+<div id="ref-Brown2011" class="csl-entry" role="listitem">
+Brown, Amy, and Greg Wilson, eds. 2011. <em>The Architecture of Open Source Applications: Elegance, Evolution, and a Few Fearless Hacks</em>. Lulu. ISBN 978-1257638017.
+</div>
+<div id="ref-Brown2012" class="csl-entry" role="listitem">
+Brown, Amy, and Greg Wilson, eds. 2012. <em>The Architecture of Open Source Applications: Structure, Scale, and a Few More Fearless Hacks</em>. Lulu. ISBN 978-0201103427.
+</div>
+<div id="ref-Cherubini2007" class="csl-entry" role="listitem">
+Cherubini, Mauro, Gina Venolia, Rob DeLine, and Amy J. Ko. 2007. <span>“Let’s Go to the Whiteboard: <span>How</span> and Why Software Developers Use Drawings.”</span> <em>Proc. CHI’07</em>. <a href="https://doi.org/10.1145/1240624.1240714">https://doi.org/10.1145/1240624.1240714</a>.
+</div>
+<div id="ref-Johnson2017" class="csl-entry" role="listitem">
+Johnson, Jeff, and Kate Finn. 2017. <em>Designing User Interfaces for an Aging Population: Towards Universal Design</em>. Morgan Kaufmann. ISBN 978-0128044674.
+</div>
+<div id="ref-Kernighan1983" class="csl-entry" role="listitem">
+Kernighan, Brian W., and Rob Pike. 1983. <em>The Unix Programming Environment</em>. Prentice-Hall. ISBN 978-0139376818.
+</div>
+<div id="ref-Kernighan1979" class="csl-entry" role="listitem">
+Kernighan, Brian W., and P. J. Plauger. 1979. <em>The Elements of Programming Style</em>. McGraw-Hill. ISBN 978-0070342071.
+</div>
+<div id="ref-Kernighan1981" class="csl-entry" role="listitem">
+Kernighan, Brian W., and P. J. Plauger. 1981. <em>Software Tools in Pascal</em>. Addison-Wesley Professional. ISBN 978-0201103427.
+</div>
+<div id="ref-Petre2013" class="csl-entry" role="listitem">
+Petre, Marian. 2013. <span>“<span>UML</span> in Practice.”</span> <em>Proc. ICSE’13</em>. <a href="https://doi.org/10.1109/icse.2013.6606618">https://doi.org/10.1109/icse.2013.6606618</a>.
+</div>
+<div id="ref-Petre2016" class="csl-entry" role="listitem">
+Petre, Marian, and André van der Hoek. 2016. <em>Software Design Decoded: 66 Ways Experts Think</em>. MIT Press. ISBN 978-0262035187.
+</div>
+<div id="ref-Reekie2006" class="csl-entry" role="listitem">
+Reekie, John, and Rohan McAdam. 2006. <em>A Software Architecture Primer</em>. Angophora Press. ISBN 978-0646458410.
+</div>
+<div id="ref-Scanlan1989" class="csl-entry" role="listitem">
+Scanlan, David A. 1989. <span>“Structured Flowcharts Outperform Pseudocode: <span>An</span> Experimental Comparison.”</span> <em>IEEE Software</em> 6 (5). <a href="https://doi.org/10.1109/52.35587">https://doi.org/10.1109/52.35587</a>.
+</div>
+<div id="ref-Schon1984" class="csl-entry" role="listitem">
+Schon, Donald A. 1984. <em>The Reflective Practitioner: How Professionals Think in Action</em>. Basic Books. ISBN 978-0465068784.
+</div>
+<div id="ref-Taschuk2017" class="csl-entry" role="listitem">
+Taschuk, Morgan, and Greg Wilson. 2017. <span>“Ten Simple Rules for Making Research Software More Robust.”</span> <em><span>PLoS</span> Computational Biology</em> 13 (4). <a href="https://doi.org/10.1371/journal.pcbi.1005412">https://doi.org/10.1371/journal.pcbi.1005412</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

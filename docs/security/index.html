@@ -36,8 +36,8 @@
 </header>
 <main class="content"><header id="title-block-header" class="quarto-title-block"></header>
 <h1 class="title">Security</h1>
-<p>Companies, universities, and other institutions have mostly failed to protect us from online threats: nothing happens to them if they don’t, and as Bruce Schneier[%i “Schneier, Bruce” %] has pointed out, their business models are designed to put the cost of security failures on users [%b Schneier2021 %]. As a result, much of what we are forced to go through is [%g security_theater “security theater” %][%i “security theater” %] intended to make us believe something is being done rather than to actually make us safer: forcing people to change passwords every three months encourages people to choose memorable (and therefore easy-to-guess) passwords, while all that random searches of backpacks and bags at the entrance to the subway do is encourage a would-be attacker to go to another entrance.</p>
-<p>It doesn’t have to be like this. As [%b Schneier2019 %] points out, most security breaches are a result of poor design and rather than Hollywood-style hacking. If we think about the threats people actually face, we can build systems that are safer to use [%b Smalls2021 %].</p>
+<p>Companies, universities, and other institutions have mostly failed to protect us from online threats: nothing happens to them if they don’t, and as Bruce Schneier[%i “Schneier, Bruce” %] has pointed out, their business models are designed to put the cost of security failures on users <span class="citation" data-cites="Schneier2021">(<a href="../bibliography/index.html#ref-Schneier2021" role="doc-biblioref">Schneier 2021</a>)</span>. As a result, much of what we are forced to go through is [%g security_theater “security theater” %][%i “security theater” %] intended to make us believe something is being done rather than to actually make us safer: forcing people to change passwords every three months encourages people to choose memorable (and therefore easy-to-guess) passwords, while all that random searches of backpacks and bags at the entrance to the subway do is encourage a would-be attacker to go to another entrance.</p>
+<p>It doesn’t have to be like this. As <span class="citation" data-cites="Schneier2019">(<a href="../bibliography/index.html#ref-Schneier2019" role="doc-biblioref">Schneier 2019</a>)</span> points out, most security breaches are a result of poor design and rather than Hollywood-style hacking. If we think about the threats people actually face, we can build systems that are safer to use <span class="citation" data-cites="Smalls2021">(<a href="../bibliography/index.html#ref-Smalls2021" role="doc-biblioref">Smalls and Wilson 2021</a>)</span>.</p>
 <div>
 <blockquote>
 <p><strong>Privacy is a right</strong></p>
@@ -46,10 +46,10 @@
 </div>
 <h2 data-number="12.1" id="threat-models"><span class="header-section-number">12.1</span> Threat Models</h2>
 <p>The first step is to realize that digital security is usually not the weakest link. At an airport several years ago, I heard a professor of computer science try to reset an online account over the phone. In just a couple of minutes, everyone within a few meters knew their full name, their date of birth, their credit card number (including three-digit verification code on the back), and what was almost certainly their mother’s maiden name.</p>
-<p>[%g social_engineering “Social engineering” %][%i “social engineering” %] is far more common than hacking: it is much easier to trick someone into giving you their password than to break into their devices digitally. The defense against this is to pay attention to what’s happening and respond accordingly. However, being on guard all the time is exhausting; Edward Snowden[%i “Snowden, Edward” %] and the journalists who worked with him took extraordinary measures to safeguard themselves against [%g state_level_actor “state-level actors” %] [%b Snowden2019 %], but most of us aren’t involved in issues of national security and don’t need to take those kinds of precautions. Instead, we typically face one of three kinds of threat:</p>
+<p>[%g social_engineering “Social engineering” %][%i “social engineering” %] is far more common than hacking: it is much easier to trick someone into giving you their password than to break into their devices digitally. The defense against this is to pay attention to what’s happening and respond accordingly. However, being on guard all the time is exhausting; Edward Snowden[%i “Snowden, Edward” %] and the journalists who worked with him took extraordinary measures to safeguard themselves against [%g state_level_actor “state-level actors” %] <span class="citation" data-cites="Snowden2019">(<a href="../bibliography/index.html#ref-Snowden2019" role="doc-biblioref">Snowden 2019</a>)</span>, but most of us aren’t involved in issues of national security and don’t need to take those kinds of precautions. Instead, we typically face one of three kinds of threat:</p>
 <ul>
 <li><p>[%g casual_threat “Casual threats” %][%i “casual threat” “threat!casual” %] are opportunistic. For example, Monica, a professor, is targeted by Mohan, an undergraduate who spends hours every day in online echo chambers complaining about how “SJW bullshit” is ruining tech. He thinks it would be a laugh to make her the target of anonymous abuse online; he is unlikely to invest significant effort in his attack, but his attack may be backed up by more knowledgeable allies in online forums.</p></li>
-<li><p>[%g intimate_threat “Intimate threats” %][%i “intimate threat” “threat!intimate” %] come from people who know their targets’ passwords or have a chance to install spyware on their targets’ devices (which abusers frequently do [%b Leitao2019 %]). For example, Elena has ended an unhappy relationship and is rebuilding her life. Her ex, Eric, is obsessed with the idea that she left him for someone else and is now stalking her. He knows the IDs she uses on social media, some of her old passwords, and the PIN for phone.</p></li>
+<li><p>[%g intimate_threat “Intimate threats” %][%i “intimate threat” “threat!intimate” %] come from people who know their targets’ passwords or have a chance to install spyware on their targets’ devices (which abusers frequently do <span class="citation" data-cites="Leitao2019">(<a href="../bibliography/index.html#ref-Leitao2019" role="doc-biblioref">Leitão 2019</a>)</span>). For example, Elena has ended an unhappy relationship and is rebuilding her life. Her ex, Eric, is obsessed with the idea that she left him for someone else and is now stalking her. He knows the IDs she uses on social media, some of her old passwords, and the PIN for phone.</p></li>
 <li><p>[%g insider_threat “Insider threats” %][%i “insider threat” “threat!insider” %] come from people who abuse legitimate access to accounts and devices. For example, Boris, a professor, has agreed to serve as an expert witness in an upcoming lawsuit; Bethany, a sys admin in his department, has been asked by a former colleague to find out what he is going to say in order to discredit his testimony.</p></li>
 </ul>
 <p>How can you help counter these threats?</p>
@@ -57,7 +57,7 @@
 <li><p>Have and enforce a Code of Conduct ([%x important %]) for any site you build so that people who are abusing the system can be shut down quickly. Requiring a 24-hour waiting period for creation of new accounts helps as well: if casual abusers can’t get their kicks right away, many of them will move on.</p></li>
 <li><p>Notify a device’s owner when you send data from their device to someone else. (Doing this should be required by law for the same reason that everyone who manufactures packaged food is required to list its ingredients.)</p></li>
 <li><p>Keep a log[%i “logging!for security” %] of every administrative action ([%x errors %]) so that there will be a record if someone uses their privileges inappropriately. They might be able to delete that record, but if it is [%g digital_signature “digitally signed” %][%i “digital signature!for activity logs” %] there will still be evidence of tampering.</p></li>
-<li><p>Do code reviews to ensure that programmers aren’t inserting [%g back_door “back doors” %][%i “code review!for security” %] in software [%b Sharma2021 %] or accidentally leaving access points intended solely for testing.</p></li>
+<li><p>Do code reviews to ensure that programmers aren’t inserting [%g back_door “back doors” %][%i “code review!for security” %] in software <span class="citation" data-cites="Sharma2021">(<a href="../bibliography/index.html#ref-Sharma2021" role="doc-biblioref">Sharma 2021</a>)</span> or accidentally leaving access points intended solely for testing.</p></li>
 </ol>
 <h2 data-number="12.2" id="authentication"><span class="header-section-number">12.2</span> Authentication</h2>
 <p>Using a weak password is a good way to ensure that your account will eventually be compromised, in part because [%g dictionary_attack “dictionary attacks” %][%i “dictionary attack” %] can be run offline against stored passwords to find ones that match common patterns. Using a clever password scheme, such as the name of the site plus a word only you know, does not make you more secure: whatever scheme you have thought of, attackers have seen before. And since people are often identified on multiple sites by the same email address, as soon as one site where you’ve used that scheme is compromised, attackers can guess the scheme and use it elsewhere.</p>
@@ -102,7 +102,7 @@
 <p>Since social media is a fact of life for most of us, you should check your settings periodically, just as you would take your car in for an oil change. (I do these things at the same time in order to remember both.) Turn off everything you can and then use a tracking blocker such as <a href="https://www.ghostery.com/">Ghostery</a> to reduce information leakage.</p>
 <p>Here are some things you can do as a developer to support these rules:</p>
 <ol type="1">
-<li><p>Don’t store any information you don’t have to, or only store it in encrypted form [%b Wayner2009 %].</p></li>
+<li><p>Don’t store any information you don’t have to, or only store it in encrypted form <span class="citation" data-cites="Wayner2009">(<a href="../bibliography/index.html#ref-Wayner2009" role="doc-biblioref">Wayner 2009</a>)</span>.</p></li>
 <li><p>Charge people for your software or the service you provide rather than relying on ads or selling their data. You won’t see the kind of growth that Facebook did in its early days, but on the other hand, you won’t be [fueling genocide][facebook-rohingya].</p></li>
 <li><p>Make your terms of service as clear as possible, and provide a translation into everyday language. For example, look up the license for your favorite social media site on <a href="https://tldrlegal.com/">TLDRlegal</a> and compare the legal language to the plain English description.</p></li>
 <li><p>Allow people to actually delete personal information.</p></li>
@@ -148,7 +148,7 @@ Social media sites have done everything they can to avoid legal accountability f
 <p>— <a href="https://webdevlaw.uk/2021/03/21/privacy-curriculum-developers/">Heather Burns</a>[%i “Burns, Heather” %]</p>
 </blockquote>
 <h2 data-number="12.6" id="an-example-attack"><span class="header-section-number">12.6</span> An Example Attack</h2>
-<p>Dozens of books have been written about the mechanics of computer security [%b Easttom2019 McDonald2020 Seitz2021 %]. We won’t try to cover all of that here, but it wouldn’t feel right to wrap up this chapter without showing you at least one software exploit that’s unfortunately still quite common.</p>
+<p>Dozens of books have been written about the mechanics of computer security <span class="citation" data-cites="Easttom2019 McDonald2020 Seitz2021">(<a href="../bibliography/index.html#ref-Easttom2019" role="doc-biblioref">Easttom 2019</a>; <a href="../bibliography/index.html#ref-McDonald2020" role="doc-biblioref">McDonald 2020</a>; <a href="../bibliography/index.html#ref-Seitz2021" role="doc-biblioref">Seitz and Arnold 2021</a>)</span>. We won’t try to cover all of that here, but it wouldn’t feel right to wrap up this chapter without showing you at least one software exploit that’s unfortunately still quite common.</p>
 <p>Suppose your application lets the user type in their ID, then uses that to look up their account details in a database:</p>
 <p>[%inc get_account.py %]</p>
 <p>It’s simple, and the programmer has even remembered to wrap the username in quotes. But suppose a malicious user enters this as their username:</p>
@@ -161,6 +161,38 @@ Social media sites have done everything they can to avoid legal accountability f
 <p>The database connection library will escape special characters like the quotes and semi-colons in the user’s input and then use the result in place of the question mark <code>?</code> in the query.</p>
 <p>A [%g xss “cross-site scripting” %] attack works in the same way. Suppose an online chat system displays whatever the user types as a message. If the user types in something that looks like a <code>&lt;script&gt;</code> tag containing some JavaScript, then whoever views the message will run that JavaScript in their browser. Again, the defense is to sanitize input; as with SQL, use a well-tested library (preferably one whose source code you can check) rather than trying to figure out the details yourself.</p>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Easttom2019" class="csl-entry" role="listitem">
+Easttom, Chuck. 2019. <em>Computer Security Fundamentals</em>. Pearson. ISBN 978-0135774779.
+</div>
+<div id="ref-Leitao2019" class="csl-entry" role="listitem">
+Leitão, Roxanne. 2019. <span>“Technology-Facilitated Intimate Partner Abuse: <span>A</span> Qualitative Analysis of Data from Online Domestic Abuse Forums.”</span> <em>Human–Computer Interaction</em>, ahead of print. <a href="https://doi.org/10.1080/07370024.2019.1685883">https://doi.org/10.1080/07370024.2019.1685883</a>.
+</div>
+<div id="ref-McDonald2020" class="csl-entry" role="listitem">
+McDonald, Malcolm. 2020. <em>Web Security for Developers: Real Threats, Practical Defense</em>. No Starch Press. ISBN 978-1593279943.
+</div>
+<div id="ref-Schneier2019" class="csl-entry" role="listitem">
+Schneier, Bruce. 2019. <em>Click Here to Kill Everybody: Security and Survival in a Hyper-Connected World</em>. WW Norton. ISBN 978-0393357448.
+</div>
+<div id="ref-Schneier2021" class="csl-entry" role="listitem">
+Schneier, Bruce. 2021. <em>National Security Risks of Late-Stage Capitalism</em>. <a href="https://www.schneier.com/blog/archives/2021/03/national-security-risks-of-late-stage-capitalism.html">https://www.schneier.com/blog/archives/2021/03/national-security-risks-of-late-stage-capitalism.html</a>.
+</div>
+<div id="ref-Seitz2021" class="csl-entry" role="listitem">
+Seitz, Justin, and Tim Arnold. 2021. <em>Black Hat Python: Python Programming for Hackers and Pentesters</em>. No Starch Press. ISBN 978-1718501126.
+</div>
+<div id="ref-Sharma2021" class="csl-entry" role="listitem">
+Sharma, Ax. 2021. <em><span>PHP</span>’s <span>Git</span> Server Hacked to Add Backdoors to <span>PHP</span> Source Code</em>. <a href="https://www.bleepingcomputer.com/news/security/phps-git-server-hacked-to-add-backdoors-to-php-source-code/">https://www.bleepingcomputer.com/news/security/phps-git-server-hacked-to-add-backdoors-to-php-source-code/</a>.
+</div>
+<div id="ref-Smalls2021" class="csl-entry" role="listitem">
+Smalls, Danielle, and Greg Wilson. 2021. <span>“Ten Quick Tips for Staying Safe Online.”</span> <em><span>PLoS</span> Computational Biology</em> 17 (3). <a href="https://doi.org/10.1371/journal.pcbi.1008563">https://doi.org/10.1371/journal.pcbi.1008563</a>.
+</div>
+<div id="ref-Snowden2019" class="csl-entry" role="listitem">
+Snowden, Edward. 2019. <em>Permanent Record</em>. Metropolitan Books. ISBN 978-1250237231.
+</div>
+<div id="ref-Wayner2009" class="csl-entry" role="listitem">
+Wayner, Peter. 2009. <em>Translucent Databases</em>. CreateSpace. ISBN 978-1441421340.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">

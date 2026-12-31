@@ -33,7 +33,7 @@
 </header>
 <main class="content"><header id="title-block-header" class="quarto-title-block"></header>
 <h1 class="title">Using Git Together</h1>
-<p>Version control[%i “version control!collaboration” %] really comes into its own when we are working with other people. People can share work through a Git repository in one of two ways [%b Irving2021 %]:</p>
+<p>Version control[%i “version control!collaboration” %] really comes into its own when we are working with other people. People can share work through a Git repository in one of two ways <span class="citation" data-cites="Irving2021">(<a href="../bibliography/index.html#ref-Irving2021" role="doc-biblioref">Irving et al. 2019</a>)</span>:</p>
 <ol type="1">
 <li><p>Everyone has read and write access to a single shared repository[%i “version control!using a shared repository” %].</p></li>
 <li><p>Everyone can read from the project’s main repository, but only a few people can commit changes to it. The project’s other contributors [%g fork_git “fork” %][%i “version control!using forked repositories” %] the main repository to create one that they own, do their work in that, and then submit their changes to the main repository.</p></li>
@@ -82,11 +82,11 @@
 <p>[%inc commit_message.txt %]</p>
 <p>The most important thing to remember when writing a commit message is that its purpose is to make work easier to find and understand in the future. You shouldn’t transcribe large chunks of code or duplicate whatever documentation or tests you wrote for the feature you added; instead, you should give people enough information to figure out whether this is the commit they’re looking for or not.</p>
 <h2 data-number="7.3" id="code-reviews"><span class="header-section-number">7.3</span> Code Reviews</h2>
-<p>There’s no point creating PRs if they are all merged as-is. The reason they exist is to allow [%g code_review “code review” %][%i “code review!effectiveness of” %]. One study after another since the mid-1970s has proven that code review is the most cost-effective way to find bugs in software [%b Cohen2010 %]. It is also the most effective way to share knowledge between team members: if you read someone else’s code, you have a chance to learn all the things that you didn’t know to ask and they didn’t realize they should tell you.</p>
+<p>There’s no point creating PRs if they are all merged as-is. The reason they exist is to allow [%g code_review “code review” %][%i “code review!effectiveness of” %]. One study after another since the mid-1970s has proven that code review is the most cost-effective way to find bugs in software <span class="citation" data-cites="Cohen2010">(<a href="../bibliography/index.html#ref-Cohen2010" role="doc-biblioref">Cohen 2010</a>)</span>. It is also the most effective way to share knowledge between team members: if you read someone else’s code, you have a chance to learn all the things that you didn’t know to ask and they didn’t realize they should tell you.</p>
 <div>
 <blockquote>
 <p><strong>Do more eyes make for fewer bugs?</strong></p>
-<p>Some people have claimed that many eyes make all bugs shallow (i.e., easy to find), but the evidence doesn’t support that claim: [%b Meneely2014 %] reports that, “…source code files reviewed by more developers are, counter-intuitively, more likely to be vulnerable (even after accounting for file size). However, files are less likely to be vulnerable if they were reviewed by developers who had experience participating on prior vulnerability-fixing reviews.” In short, <em>whose</em> eyes matters more than how many.</p>
+<p>Some people have claimed that many eyes make all bugs shallow (i.e., easy to find), but the evidence doesn’t support that claim: <span class="citation" data-cites="Meneely2014">(<a href="../bibliography/index.html#ref-Meneely2014" role="doc-biblioref">Meneely et al. 2014</a>)</span> reports that, “…source code files reviewed by more developers are, counter-intuitively, more likely to be vulnerable (even after accounting for file size). However, files are less likely to be vulnerable if they were reviewed by developers who had experience participating on prior vulnerability-fixing reviews.” In short, <em>whose</em> eyes matters more than how many.</p>
 </blockquote>
 </div>
 <p>There are lots of guides online for doing code reviews, most of them based on their authors’ personal experience. A notable exception is the [SmartBear guide][smartbear-code-review], which draws on a large study of code review in industry. The rules below[%i “code review!procedure” %] present some of their findings with modifications for students’ situations.</p>
@@ -105,7 +105,7 @@ The SmartBear guide recommends reviewing at most 400 lines at a time, which shou
 </dd>
 <dt>Use checklists.</dt>
 <dd>
-[%b Gawande2011 %] popularized the idea that using checklists[%i “checklists!use in code review” %] improves results even for experts. While [%b Hatton2008 %] found no evidence that they made a difference to code reviews by professionals, I have found them very useful as a starter for students. If you are new to code reviews, ask the instructor for a list of the dozen most common problems to check for, since anything more than that is likely to be overwhelming. (The code quality rubric developed in [%b Stegeman2014 Stegeman2016 %] is a good starting point.) If you and your teammates have been working together for a while, look at your own code reviews and make a list of the things that keep coming up. Having the list will make you more aware of the issues while you’re coding, which in turn will make you less likely to keep making the same mistakes.
+<span class="citation" data-cites="Gawande2011">(<a href="../bibliography/index.html#ref-Gawande2011" role="doc-biblioref">Gawande 2011</a>)</span> popularized the idea that using checklists[%i “checklists!use in code review” %] improves results even for experts. While <span class="citation" data-cites="Hatton2008">(<a href="../bibliography/index.html#ref-Hatton2008" role="doc-biblioref">Hatton 2008</a>)</span> found no evidence that they made a difference to code reviews by professionals, I have found them very useful as a starter for students. If you are new to code reviews, ask the instructor for a list of the dozen most common problems to check for, since anything more than that is likely to be overwhelming. (The code quality rubric developed in <span class="citation" data-cites="Stegeman2014 Stegeman2016">(<a href="../bibliography/index.html#ref-Stegeman2014" role="doc-biblioref">Stegeman et al. 2014</a>, <a href="../bibliography/index.html#ref-Stegeman2016" role="doc-biblioref">2016</a>)</span> is a good starting point.) If you and your teammates have been working together for a while, look at your own code reviews and make a list of the things that keep coming up. Having the list will make you more aware of the issues while you’re coding, which in turn will make you less likely to keep making the same mistakes.
 </dd>
 <dt>Look for algorithmic problems first.</dt>
 <dd>
@@ -151,6 +151,29 @@ If someone has taken the time to read your code carefully, thank them for doing 
 <p>[%inc dup.py %]</p>
 <p>[% table slug=collaborate-code-review tbl=code-review.tbl caption=“Code Review” %]</p>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-Cohen2010" class="csl-entry" role="listitem">
+Cohen, Jason. 2010. <span>“Modern Code Review.”</span> In <em>Making Software</em>, edited by Andy Oram and Greg Wilson.
+</div>
+<div id="ref-Gawande2011" class="csl-entry" role="listitem">
+Gawande, Atul. 2011. <em>The Checklist Manifesto: How to Get Things Right</em>. Picador. ISBN 978-0312430009.
+</div>
+<div id="ref-Hatton2008" class="csl-entry" role="listitem">
+Hatton, Les. 2008. <span>“Testing the Value of Checklists in Code Inspections.”</span> <em>IEEE Software</em> 25 (4). <a href="https://doi.org/10.1109/ms.2008.100">https://doi.org/10.1109/ms.2008.100</a>.
+</div>
+<div id="ref-Irving2021" class="csl-entry" role="listitem">
+Irving, Damien, Kate Hertweck, Luke Johnston, Joel Ostblom, Charlotte Wickham, and Greg Wilson. 2019. <em>Research Software Engineering with Python: Building Software That Makes Research Possible</em>. Chapman &amp; Hall/CRC Press. ISBN 978-0367698348.
+</div>
+<div id="ref-Meneely2014" class="csl-entry" role="listitem">
+Meneely, Andrew, Alberto C. Rodriguez Tejeda, Brian Spates, et al. 2014. <span>“An Empirical Investigation of Socio-Technical Code Review Metrics and Security Vulnerabilities.”</span> <em>Proc. SSE’14</em>. <a href="https://doi.org/10.1145/2661685.2661687">https://doi.org/10.1145/2661685.2661687</a>.
+</div>
+<div id="ref-Stegeman2014" class="csl-entry" role="listitem">
+Stegeman, Martijn, Erik Barendsen, and Sjaak Smetsers. 2014. <span>“Towards an Empirically Validated Model for Assessment of Code Quality.”</span> <em>Proc. Koli’14</em>. <a href="https://doi.org/10.1145/2674683.2674702">https://doi.org/10.1145/2674683.2674702</a>.
+</div>
+<div id="ref-Stegeman2016" class="csl-entry" role="listitem">
+Stegeman, Martijn, Erik Barendsen, and Sjaak Smetsers. 2016. <span>“Designing a Rubric for Feedback on Code Quality in Programming Courses.”</span> <em>Proc. Koli’16</em>. <a href="https://doi.org/10.1145/2999541.2999555">https://doi.org/10.1145/2999541.2999555</a>.
+</div>
+</div>
 </main>
 <footer class="page-footer">
   <nav class="pager">
