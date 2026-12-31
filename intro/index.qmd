@@ -133,7 +133,49 @@ Where those don't have answers,
 I have drawn on the experience of the students and programmers mentioned below.
 Any errors, omissions, or misunderstandings that remain are entirely our fault.
 
-[% thanks %]
+- Bram Adams
+- Rohan Alexander
+- Tavish Armstrong
+- Titus Barik
+- Robert Beghian
+- Yanina Bellini Saibene
+- Neil Brown
+- Jordi Cabot
+- Silvia Canelón
+- Francisco Canas
+- Mike Conley
+- Michael DiBernardo
+- Isaac Ezer
+- Ian Flores Siaca
+- Adam Goucher
+- Mustafa Haddara
+- Johan Harjono
+- Kate Hertweck
+- Daniel Jackson
+- Jacob Kaplan-Moss
+- Ritu Kapur
+- Zain Kazmi
+- Laurie MacDougall Sookraj
+- Darren McElligott
+- Kim Moir
+- Natalia Morandeira
+- Meiyappan Nagappan
+- Iain Parris
+- Elizabeth Patitsas
+- Andrew Petersen
+- Andrey Petrov
+- Andrew Potapov
+- Lutz Prechelt
+- Yim Register
+- Evan Schultz
+- Alex Serebrenik
+- Naaz Sibia
+- Andreas Stefik
+- Rory Tulk
+- Blake Winton
+- Andy Zaidman
+- Andreas Zeller
+
 
 Some of this material originally appeared in 
 [@Sholler2019;@Wilson2019;@Irving2021;@Smalls2021];
