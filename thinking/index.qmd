@@ -56,12 +56,7 @@ this explains why they can solve problems at a glance, but also why they have
 trouble explaining their thinking: they can't tell someone else how they did it
 any more than we can explain how we recognize faces.
 
-[% figure
-   slug="thinking-models"
-   img="thinking-models.svg"
-   alt="Mental models"
-   caption="The differences between novice, competent, and expert mental models."
-%]
+![The differences between novice, competent, and expert mental models.](./thinking-models.svg){fig-alt="Mental models"}
 
 <div class="callout" markdown="1">
 ### Learning styles aren't a thing
@@ -190,12 +185,7 @@ the things we didn't.
 
 ## Cognitive Load
 
-[% figure
-   slug="thinking-cognitive-architecture"
-   img="cognitive-architecture.svg"
-   alt="Cognitive architecture"
-   caption="The cognitive architecture of the human mind (simplified)."
-%]
+![The cognitive architecture of the human mind (simplified).](./cognitive-architecture.svg){fig-alt="Cognitive architecture"}
 
 [%f thinking-cognitive-architecture %] shows a very (very) simple model of
 the cognitive architecture of the human brain. On the left is {{<g long_term_memory "long-term memory" >}}<!-- "long-term memory" --> (LTM), which
@@ -240,12 +230,7 @@ and more accurately if the words are all in the same font, no matter what that
 font is, than you will if your brain is wondering whether the difference is
 significant.
 
-[% figure
-   slug="thinking-frisian"
-   img="thinking-frisian.svg"
-   alt="Translating a sentence"
-   caption="Reducing germane load while increasing extraneous load."
-%]
+![Reducing germane load while increasing extraneous load.](./thinking-frisian.svg){fig-alt="Translating a sentence"}
 
 Cognitive load theory explains why tools like [Scratch](@scratch)<!-- "Scratch" --> work so well: they reduce germane load by
 getting rid of the commas, curly braces, and other distractions so that learners

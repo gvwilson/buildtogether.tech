@@ -85,9 +85,19 @@ Workflows are almost always drawn as <a href="../glossary/index.html#fsm">finite
 These can be fairly literal pictures of the tables in a database, possibly augmented with arrows to show what’s a foreign key for what, or <a href="../glossary/index.html#er_diagram">entity-relationship diagrams</a><!-- "entity-relationship diagram" "diagrams!entity-relationship" --> that also show which relationships are one-to-one, one-to-many, and so on ([%f er-diagram %]).
 </dd>
 </dl>
-<p>[% figure slug=“er-diagram” img=“er-diagram.svg” alt=“Entity-relationship diagram” caption=“An example of an entity-relationship diagram for students, instructors, and courses.” %]</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="./er-diagram.svg" alt="Entity-relationship diagram"></p>
+<figcaption>An example of an entity-relationship diagram for students, instructors, and courses.</figcaption>
+</figure>
+</div>
 <p>The two kinds of diagram that I find most useful are ER diagrams and a combination of conceptual and <a href="../glossary/index.html#use_case_map">use-case maps</a><!-- "use-case map" "diagrams!use-case map" --> <span class="citation" data-cites="Reekie2006">(<a href="../bibliography/index.html#ref-Reekie2006" role="doc-biblioref">Reekie and McAdam 2006</a>)</span>. The background of a use-case map is the system’s conceptual architecture; the overlay traces what happens during a particular workflow ([%f use-case-map %]). I find these particularly useful for checking the behavior of systems built from lots of <a href="../glossary/index.html#microservice">microservices</a><!-- "microservice" -->.</p>
-<p>[% figure slug=“use-case-map” img=“use-case-map.png” alt=“Use case maps” caption=“An example of a use case map (from Reekie2006).” %]</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="./use-case-map.png" alt="Use case maps"></p>
+<figcaption>An example of a use case map (from Reekie2006).</figcaption>
+</figure>
+</div>
 <div>
 <blockquote>
 <p><strong>UML and why not</strong></p>
@@ -196,7 +206,12 @@ If the application is written as a set of libraries, each with its own API, then
 <p>More experienced programmers are more capable at both ends of the curve, but that’s not the only thing that changes. [%f comprehension-curves %] compares a novice<!-- "code comprehension" "novice!code
 comprehension" -->’s comprehension curve with an expert<!-- "expert!code
 comprehension" -->’s. Experts don’t just understand more at all levels of abstraction; their <em>preferred</em> level has also shifted so that \(\) is actually more readable than the medieval expression “the side of the square whose area is the sum of the areas of the two squares whose sides are given by the first part and the second part”.</p>
-<p>[% figure slug=“comprehension-curves” img=“comprehension-curves.svg” alt=“Comprehension curves” caption=“How the relationship between abstraction and comprehension differs for novices and experts.” %]</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="./comprehension-curves.svg" alt="Comprehension curves"></p>
+<figcaption>How the relationship between abstraction and comprehension differs for novices and experts.</figcaption>
+</figure>
+</div>
 <p>This difference implies that the software that is quickest for a novice to comprehend will almost certainly be different from the software that an expert can understand most quickly, which is why design rules like <a href="../glossary/index.html#dry">Don't Repeat Yourself</a><!-- "Don't Repeat Yourself" --> should be followed by the word “however”. Duplicating some code so that it’s right in front of the reader may help people at one level of development, even if it makes long-term maintenance more difficult for people at another level. In the end, the only correct answer to the question, “What’s the best way to design this?” is, “For whom?”</p>
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">

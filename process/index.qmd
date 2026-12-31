@@ -25,12 +25,7 @@ I think about process in terms of feedback loops<!-- "feedback loops" -->
 on different timescales ([%f feedback-loops %]).  Any particular team
 emphasizes some of these and pays less attention to others.
 
-[% figure
-   slug="feedback-loops"
-   img="feedback-loops.svg"
-   alt="Feedback loops"
-   caption="Software development feedback loops on different timescales."
-%]
+![Software development feedback loops on different timescales.](./feedback-loops.svg){fig-alt="Feedback loops"}
 
 {{<g pair_programming "Pair programming" >}}<!-- "pair programming" -->.
 :   One programmer, the driver, does the typing, while the other, called the
@@ -192,12 +187,7 @@ you move later and later in the development cycle [@Boehm1981]
 flattened Boehm's curve over the past thirty years, but it is still takes more
 effort to fix things later than earlier [@Dawson2010].
 
-[% figure
-   slug="boehms-curve"
-   img="boehms-curve.svg"
-   alt="Boehm's Curve"
-   caption="The cost of fixing bugs increases later in the development cycle."
-%]
+![The cost of fixing bugs increases later in the development cycle.](./boehms-curve.svg){fig-alt="Boehm's Curve"}
 
 Development teams deal with this in three ways.  The first is to ignore it.  If
 you're being paid a steady salary by a company that can survive delays and cost
@@ -492,12 +482,7 @@ project" -->, the frequency with which features
 are used drops off pretty quickly; sometimes only the tool's own developers use
 those in the {{<g long_tail "long tail" >}}.
 
-[% figure
-   slug="feature-usage"
-   img="feature-usage.svg"
-   alt="Distribution of feature usage"
-   caption="Distribution of feature usage in BlueJ (data courtesy of Neil Brown)."
-%]
+![Distribution of feature usage in BlueJ (data courtesy of Neil Brown).](./feature-usage.svg){fig-alt="Distribution of feature usage"}
 
 ## Which Process Should You Use?
 

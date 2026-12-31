@@ -53,12 +53,7 @@ Using the terms of [%x thinking %],
 a project course is where your school starts treating you like a competent practitioner
 rather than like a novice.
 
-[% figure
-   slug="four-models-of-instruction"
-   img="four-models-of-instruction.svg"
-   alt="Four models of instruction"
-   caption="Four models of instruction that shift control from instructors to learners."
-%]
+![Four models of instruction that shift control from instructors to learners.](./four-models-of-instruction.svg){fig-alt="Four models of instruction"}
 
 There are as many ways to run a project course as there are instructors teaching them [@Fincher2001].
 The most important variable is whether your team has an actual customer or not.

@@ -47,7 +47,12 @@
 </div>
 <h2 data-number="17.1" id="process-as-feedback-loops"><span class="header-section-number">17.1</span> Process as Feedback Loops</h2>
 <p>I think about process in terms of feedback loops<!-- "feedback loops" --> on different timescales ([%f feedback-loops %]). Any particular team emphasizes some of these and pays less attention to others.</p>
-<p>[% figure slug=“feedback-loops” img=“feedback-loops.svg” alt=“Feedback loops” caption=“Software development feedback loops on different timescales.” %]</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="./feedback-loops.svg" alt="Feedback loops"></p>
+<figcaption>Software development feedback loops on different timescales.</figcaption>
+</figure>
+</div>
 <dl>
 <dt><a href="../glossary/index.html#pair_programming">Pair programming</a><!-- "pair programming" -->.</dt>
 <dd>
@@ -122,7 +127,12 @@ After checking everything in, you post a short message on the project’s Slack 
 paralysis" -->.</p>
 <p>Every real software development processes attempts to resolve the tension between doing things once and spending so much time on planning that we never actually do anything. In order to understand the differences between them it helps to look at the <a href="../glossary/index.html#boehm_curve">Boehm Curve</a><!-- "Boehm Curve" -->, which shows the effort required to fix a bug based on when it is caught.</p>
 <p>In the 1970s and 1980s, Boehm showed that fixing bugs becomes more expensive as you move later and later in the development cycle <span class="citation" data-cites="Boehm1981">(<a href="../bibliography/index.html#ref-Boehm1981" role="doc-biblioref">Boehm 1981</a>)</span> ([%f boehms-curve %]). Better tools and vastly more powerful computers have flattened Boehm’s curve over the past thirty years, but it is still takes more effort to fix things later than earlier <span class="citation" data-cites="Dawson2010">(<a href="../bibliography/index.html#ref-Dawson2010" role="doc-biblioref">Dawson et al. 2010</a>)</span>.</p>
-<p>[% figure slug=“boehms-curve” img=“boehms-curve.svg” alt=“Boehm’s Curve” caption=“The cost of fixing bugs increases later in the development cycle.” %]</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="./boehms-curve.svg" alt="Boehm's Curve"></p>
+<figcaption>The cost of fixing bugs increases later in the development cycle.</figcaption>
+</figure>
+</div>
 <p>Development teams deal with this in three ways. The first is to ignore it. If you’re being paid a steady salary by a company that can survive delays and cost overruns in your project, or if you’re willing to give up your evenings and weekends, then this approach still doesn’t make much sense, but a lot of people adopt it anyway.</p>
 <p>The second strategy is to do a lot of planning and design to catch as many errors as possible during the early phases of the project. This is the classical engineering mindset: when you’re building a dam, fixing mistakes means moving several million tons of earth around, so it’s the only one that makes sense. The third strategy is to move in many short steps with frequent course corrections. If we can get accurate feedback at each step (and that’s a big “if”) this approach lets us adapt to changing circumstances and new realizations more easily.</p>
 <h2 data-number="17.4" id="agile"><span class="header-section-number">17.4</span> Agile</h2>
@@ -216,7 +226,12 @@ tracker" --> ([%x communicate %]) periodically and adjust the schedule according
 triage" --> that you drew at the start will help with this: by the time you are a few weeks into your project, you should be able to update the effort estimates, add newly-discovered issues, and draw up a more realistic plan.</p>
 <p>But as well as cutting features, you can use what you have learned about the users’ needs to revise the spec. What features do you now believe are unlikely to be used? Which ones could be consolidated? Most importantly, which of the users’ needs that your original plan <em>wouldn’t</em> satisfy could you help with? Figuring this out is one of a project manager’s most important responsibilities <span class="citation" data-cites="Perri2018">(<a href="../bibliography/index.html#ref-Perri2018" role="doc-biblioref">Perri 2018</a>)</span>; whatever you do, don’t fall into the trap of thinking that you have to build something because you originally thought you should, or keep it because you have it. As [%f feature-usage %] shows using data from <a href="https://twistedsquare.com/">Neil Brown</a><!-- "Brown, Neil" --> and the <a href="https://bluej.org/blackbox/">Blackbox</a> project<!-- "Blackbox
 project" -->, the frequency with which features are used drops off pretty quickly; sometimes only the tool’s own developers use those in the <a href="../glossary/index.html#long_tail">long tail</a>.</p>
-<p>[% figure slug=“feature-usage” img=“feature-usage.svg” alt=“Distribution of feature usage” caption=“Distribution of feature usage in BlueJ (data courtesy of Neil Brown).” %]</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="./feature-usage.svg" alt="Distribution of feature usage"></p>
+<figcaption>Distribution of feature usage in BlueJ (data courtesy of Neil Brown).</figcaption>
+</figure>
+</div>
 <h2 data-number="17.8" id="which-process-should-you-use"><span class="header-section-number">17.8</span> Which Process Should You Use?</h2>
 <p>In practice, the differences between these processes are a lot smaller than their advocates would have you believe. Regardless of what which one they’re officially using, most developers do some long-range planning at the start of the project (if only because customers and instructors are usually not willing to sign a blank check) and then revise their plans and aims as they go along.</p>
 <p>Which process makes the most sense for an undergraduate course project? The odds are that the question won’t even come up: your instructor will probably tell you to follow the analyze-design-code-test-deploy cycle of the classical (sturdy) model or to work in two- or three-week agile iterations. I usually use the former in courses, since:</p>
